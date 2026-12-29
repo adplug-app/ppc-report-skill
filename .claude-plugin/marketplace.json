@@ -1,0 +1,18 @@
+{
+  "name": "ppc-report-skill",
+  "owner": {
+    "name": "AdPlug",
+    "url": "https://adplug.app"
+  },
+  "metadata": {
+    "description": "The PPC report skill by AdPlug."
+  },
+  "plugins": [
+    {
+      "name": "ppc-report",
+      "source": "./plugins/ppc-report",
+      "description": "PPC report skill by AdPlug: reads Google Ads, Microsoft Ads, Meta Ads, LinkedIn Ads and Reddit Ads through AdPlug's hosted connector, or your exports, and makes a client dashboard with the text to go with it. The skill only reads.",
+      "category": "productivity"
+    }
+  ]
+}

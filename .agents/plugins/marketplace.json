@@ -1,0 +1,17 @@
+{
+  "name": "ppc-report-skill",
+  "plugins": [
+    {
+      "name": "ppc-report",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ppc-report"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

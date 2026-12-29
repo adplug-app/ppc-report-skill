@@ -1,0 +1,211 @@
+{
+ "label": "Example data, not a client account",
+ "client": "Northwind Dental",
+ "period": {"name": "March 2026", "short": "March", "start": "2026-03-01", "days": 31},
+ "before": {"name": "February 2026", "short": "February", "start": "2026-02-01", "days": 28},
+ "sameMonthLastYear": null,
+ "pulled": "3 April 2026",
+ "timeZone": "US Pacific time",
+ "currency": {"code": "USD", "symbol": "$"},
+ "result": {"one": "booking", "many": "bookings", "countedIn": "Northwind's booking system"},
+ "targets": {"leads": 80, "costPerLead": 65, "qualified": 45},
+ "channels": [
+  {
+   "id": "google",
+   "name": "Google Ads",
+   "counts": "booking forms and calls",
+   "budget": 3450,
+   "crm": {"leads": 61, "qualified": 40},
+   "crmBefore": {"leads": 51, "qualified": 33}
+  },
+  {
+   "id": "meta",
+   "name": "Meta Ads",
+   "counts": "booking forms",
+   "budget": 1500,
+   "crm": {"leads": 17, "qualified": 5},
+   "crmBefore": {"leads": 25, "qualified": 9}
+  }
+ ],
+ "campaigns": [
+  {
+   "channel": "google",
+   "name": "Search | Brand",
+   "short": "Google brand search",
+   "type": "Search, brand",
+   "now": {"spend": 420, "impressions": 2100, "clicks": 520, "conversions": 36},
+   "before": {"spend": 390, "impressions": 1980, "clicks": 495, "conversions": 34},
+   "budget": 450,
+   "crm": {"leads": 28, "qualified": 19},
+   "crmBefore": {"leads": 27, "qualified": 18},
+   "searchShare": {"won": 88, "lostToBudget": 3, "lostToRank": 9},
+   "searchShareBefore": {"won": 87, "lostToBudget": 4, "lostToRank": 9},
+   "verdict": "keep",
+   "reason": "28 booked visits at $15 each, and it wins 88% of the searches for the clinic's name.",
+   "line": "One more booking than February.",
+   "daily": [8, 17, 17, 17, 15, 15, 8, 8, 17, 17, 17, 15, 15, 8, 8, 17, 17, 16, 14, 14, 8, 8, 16, 16, 16, 14, 14, 8, 8, 16, 16]
+  },
+  {
+   "channel": "google",
+   "name": "Search | Implants",
+   "short": "Google implant search",
+   "type": "Search, non-brand",
+   "now": {"spend": 3180, "impressions": 9400, "clicks": 610, "conversions": 41},
+   "before": {"spend": 2740, "impressions": 8300, "clicks": 540, "conversions": 30},
+   "budget": 3000,
+   "crm": {"leads": 33, "qualified": 21},
+   "crmBefore": {"leads": 24, "qualified": 15},
+   "searchShare": {"won": 46, "lostToBudget": 22, "lostToRank": 32},
+   "searchShareBefore": {"won": 44, "lostToBudget": 26, "lostToRank": 30},
+   "verdict": "keep",
+   "reason": "33 bookings at $96, down from $114. The conversion rate rose from 5.6% to 6.7%.",
+   "line": "9 more bookings for $440 more.",
+   "daily": [66, 122, 122, 122, 111, 111, 66, 66, 122, 122, 122, 111, 111, 66, 66, 122, 122, 121, 110, 110, 66, 66, 121, 121, 121, 110, 110, 66, 66, 121, 121]
+  },
+  {
+   "channel": "meta",
+   "name": "Whitening offer | Local",
+   "short": "Meta whitening offer",
+   "type": "Leads",
+   "now": {"spend": 1500, "impressions": 118000, "clicks": 1060, "conversions": 38, "frequency": 3.9},
+   "before": {"spend": 1460, "impressions": 109000, "clicks": 1310, "conversions": 52, "frequency": 2.6},
+   "budget": 1500,
+   "crm": {"leads": 17, "qualified": 5},
+   "crmBefore": {"leads": 25, "qualified": 9},
+   "verdict": "fix",
+   "reason": "People saw the ads 3.9 times each, up from 2.6, and bookings fell from 25 to 17.",
+   "line": "8 fewer bookings on the same money.",
+   "daily": [31, 58, 58, 58, 53, 53, 31, 31, 58, 58, 57, 52, 52, 31, 31, 57, 57, 57, 52, 52, 31, 31, 57, 57, 57, 52, 52, 31, 31, 57, 57]
+  }
+ ],
+ "daily": {
+  "now": {
+   "google": {
+    "spend": [75, 138, 138, 138, 126, 126, 75, 75, 138, 138, 137, 125, 125, 75, 75, 137, 137, 137, 125, 125, 75, 75, 137, 137, 137, 125, 125, 75, 75, 137, 137],
+    "impressions": [239, 440, 440, 440, 400, 400, 239, 239, 440, 440, 440, 400, 400, 239, 239, 440, 439, 439, 399, 399, 239, 239, 439, 439, 439, 399, 399, 239, 239, 439, 439],
+    "clicks": [23, 44, 44, 44, 40, 40, 23, 23, 44, 44, 44, 40, 39, 23, 23, 43, 43, 43, 39, 39, 23, 23, 43, 43, 43, 39, 39, 23, 23, 43, 43],
+    "conversions": [1, 4, 4, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 1, 1, 3, 3],
+    "leads": [1, 3, 3, 3, 3, 3, 1, 1, 3, 3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 1, 1, 2, 2],
+    "qualified": [0, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 1, 1, 0, 0, 1, 1]
+   },
+   "meta": {
+    "spend": [31, 58, 58, 58, 53, 53, 31, 31, 58, 58, 57, 52, 52, 31, 31, 57, 57, 57, 52, 52, 31, 31, 57, 57, 57, 52, 52, 31, 31, 57, 57],
+    "impressions": [2458, 4507, 4507, 4507, 4098, 4098, 2458, 2458, 4507, 4507, 4507, 4098, 4098, 2458, 2458, 4507, 4507, 4507, 4098, 4098, 2458, 2458, 4507, 4507, 4507, 4097, 4097, 2458, 2458, 4506, 4506],
+    "clicks": [22, 41, 41, 41, 37, 37, 22, 22, 41, 41, 41, 37, 37, 22, 22, 41, 41, 41, 37, 36, 22, 22, 40, 40, 40, 36, 36, 22, 22, 40, 40],
+    "conversions": [0, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 2, 0, 0, 2, 1, 1, 1, 1, 0, 0, 1, 1],
+    "leads": [0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0],
+    "qualified": [0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   }
+  },
+  "before": {
+   "google": {
+    "spend": [72, 133, 133, 133, 121, 121, 72, 72, 133, 133, 133, 121, 121, 72, 72, 132, 132, 132, 120, 120, 72, 72, 132, 132, 132, 120, 120, 72],
+    "impressions": [237, 435, 435, 435, 396, 396, 237, 237, 435, 435, 435, 396, 396, 237, 237, 435, 435, 435, 396, 396, 237, 237, 435, 434, 434, 395, 395, 237],
+    "clicks": [23, 45, 45, 45, 40, 40, 23, 23, 44, 44, 44, 40, 40, 23, 23, 44, 44, 44, 40, 40, 23, 23, 44, 44, 44, 40, 40, 23],
+    "conversions": [1, 3, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 1, 1, 3, 2, 2, 2, 2, 1],
+    "leads": [1, 3, 3, 3, 2, 2, 1, 1, 3, 3, 3, 2, 2, 1, 1, 3, 2, 2, 1, 1, 1, 1, 2, 2, 2, 1, 1, 1],
+    "qualified": [0, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0]
+   },
+   "meta": {
+    "spend": [33, 62, 62, 62, 57, 57, 33, 33, 62, 62, 62, 57, 57, 33, 33, 62, 62, 62, 57, 57, 33, 33, 62, 61, 61, 56, 56, 33],
+    "impressions": [2515, 4612, 4612, 4612, 4193, 4193, 2515, 2515, 4612, 4612, 4612, 4193, 4193, 2515, 2515, 4612, 4612, 4611, 4192, 4192, 2515, 2515, 4611, 4611, 4611, 4192, 4192, 2515],
+    "clicks": [30, 56, 56, 56, 51, 51, 30, 30, 56, 56, 56, 51, 51, 30, 30, 55, 55, 55, 50, 50, 30, 30, 55, 55, 55, 50, 50, 30],
+    "conversions": [1, 3, 3, 3, 3, 2, 1, 1, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 1],
+    "leads": [0, 2, 2, 2, 1, 1, 0, 0, 2, 2, 2, 1, 1, 0, 0, 2, 2, 2, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0],
+    "qualified": [0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   }
+  }
+ },
+ "months": {
+  "names": ["2025-12", "2026-01", "2026-02", "2026-03"],
+  "google": {
+   "spend": [2610, 2980, 3130, 3600],
+   "impressions": [8200, 9600, 10280, 11500],
+   "clicks": [830, 980, 1035, 1130],
+   "conversions": [48, 59, 64, 77],
+   "leads": [40, 48, 51, 61],
+   "qualified": [25, 31, 33, 40],
+   "budget": [3000, 3000, 3450, 3450]
+  },
+  "meta": {
+   "spend": [null, 1380, 1460, 1500],
+   "impressions": [null, 96000, 109000, 118000],
+   "clicks": [null, 1240, 1310, 1060],
+   "conversions": [null, 49, 52, 38],
+   "leads": [null, 24, 25, 17],
+   "qualified": [null, 9, 9, 5],
+   "budget": [null, 1500, 1500, 1500]
+  }
+ },
+ "changes": [
+  {"campaign": "Google implant search", "metric": "costPerLead"},
+  {"campaign": "Meta whitening offer", "metric": "frequency"},
+  {"channel": "meta", "metric": "leads"}
+ ],
+ "move": {"from": "Meta whitening offer", "to": "Google implant search", "amount": 500},
+ "notes": {
+  "happened": "78 bookings at $65 each. We spent $510 more than in February for 2 more. 45 qualified.",
+  "why": [
+   {"channel": "google", "title": "Implant search improved", "body": "9 more bookings, and each cost $96 instead of $114."},
+   {"channel": "meta", "title": "The whitening ads wore out", "body": "People saw them 3.9 times each. Bookings fell from 25 to 17."}
+  ],
+  "next": [
+   {"what": "Put two new ads into the whitening campaign", "who": "Agency", "by": "9 April"}
+  ],
+  "ask": "Move $500 a month from the whitening ads to implant search",
+  "askBy": "8 April",
+  "askWhy": "Implant search loses 22% of its searches because the budget runs out.",
+  "counting": "Bookings come from Northwind's booking system. Google and Meta each count their own conversions, so we never add those up."
+ },
+ "reports": {
+  "google": {
+   "actions": [
+    {"name": "Booking form", "conversions": 52},
+    {"name": "Calls from ads", "conversions": 25}
+   ],
+   "terms": [
+    {"name": "dental implants near me", "campaign": "Google implant search", "status": "Added", "spend": 940, "impressions": 2450, "clicks": 171, "conversions": 14},
+    {"name": "free dental implants", "campaign": "Google implant search", "status": "Not added", "spend": 210, "impressions": 690, "clicks": 48, "conversions": 0}
+   ],
+   "devices": [
+    {"name": "Phones", "spend": 2510, "impressions": 8300, "clicks": 835, "conversions": 54},
+    {"name": "Computers", "spend": 1090, "impressions": 3200, "clicks": 295, "conversions": 23}
+   ]
+  },
+  "meta": {
+   "placements": [
+    {"name": "Instagram Feed", "spend": 820, "impressions": 61000, "clicks": 590, "conversions": 24},
+    {"name": "Facebook Feed", "spend": 680, "impressions": 57000, "clicks": 470, "conversions": 14}
+   ],
+   "people": [
+    {
+     "name": "25 to 44",
+     "sides": [
+      {"spend": 560, "impressions": 43000, "clicks": 420, "conversions": 17},
+      {"spend": 330, "impressions": 27000, "clicks": 230, "conversions": 8}
+     ]
+    },
+    {
+     "name": "45 and over",
+     "sides": [
+      {"spend": 370, "impressions": 29000, "clicks": 250, "conversions": 9},
+      {"spend": 240, "impressions": 19000, "clicks": 160, "conversions": 4}
+     ]
+    }
+   ]
+  }
+ },
+ "text": {
+  "summary": "Ads brought Northwind 78 bookings in March at $65 each. The target was 80 at $65, and February had 76 at $60. Implant search brought 9 more, and the whitening ads on Meta brought 8 fewer.",
+  "findings": [
+   {"title": "Implant search got cheaper", "body": "33 bookings at $96, against 24 at $114. More of the people who clicked went on to book: 6.7%, up from 5.6%."},
+   {"title": "The whitening ads wore out", "body": "People saw them 3.9 times each, up from 2.6. Bookings fell from 25 to 17 on the same money."}
+  ],
+  "next": [
+   {"what": "Put two new ads into the whitening campaign", "who": "Agency", "by": "9 April"}
+  ],
+  "ask": "Northwind: please approve moving $500 a month to implant search by 8 April.",
+  "note": "Google and Meta each count their own conversions, so the same booking can be in both. LinkedIn and Microsoft aren't used.",
+  "season": ""
+ }
+}

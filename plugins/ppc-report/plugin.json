@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ppc-report",
+  "version": "1.0.0",
+  "description": "PPC report skill by AdPlug: reads Google Ads, Microsoft Ads, Meta Ads, LinkedIn Ads and Reddit Ads through AdPlug's hosted connector, or your exports, and makes a client dashboard with the text to go with it. The skill only reads."
+}

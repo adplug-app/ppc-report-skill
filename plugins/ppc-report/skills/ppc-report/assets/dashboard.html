@@ -1,0 +1,2873 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PPC report dashboard</title>
+<!--
+  HOW TO PUT YOUR NUMBERS IN
+  Change only the block between REPORT DATA STARTS and REPORT DATA ENDS. It's JSON: plain numbers, no $ signs or commas.
+  - Type in spend, impressions, clicks, conversions, budgets and the client's own leads. Every rate, share, total and
+    change on the page is worked out from those, so don't add them.
+  - "now" is the month you're reporting, "before" is the month you compare it with. Use null for a campaign that didn't run.
+  - "crm" is the client's own count of leads or sales from ads. "conversions" is each ad platform's count.
+  - "daily" has one number per day for each channel. Leave a list empty, [], if you don't have it.
+  - "searchShare" is for Google and Microsoft search campaigns only, in whole percents that add up to 100.
+  - "verdict" is keep, fix, watch or early.
+  - "months", "changes", "move", "notes" and "reports" are optional. Leave one out and its part of the page isn't there.
+  - "text" is the written part. Rewrite all of it. Set "label" to "" when the numbers are real.
+  Open the file in a browser to see it. Print it to save every view as a PDF. Free from adplug.app/ppc-report-template
+-->
+<script type="application/json" id="report-data">
+/* REPORT DATA STARTS */
+{
+  "label": "Example data, not a client account",
+  "client": "Northwind Dental",
+  "period": {
+    "name": "March 2026",
+    "short": "March",
+    "start": "2026-03-01",
+    "days": 31
+  },
+  "before": {
+    "name": "February 2026",
+    "short": "February",
+    "start": "2026-02-01",
+    "days": 28
+  },
+  "sameMonthLastYear": null,
+  "pulled": "3 April 2026",
+  "timeZone": "US Pacific time",
+  "currency": {
+    "code": "USD",
+    "symbol": "$"
+  },
+  "result": {
+    "one": "booking",
+    "many": "bookings",
+    "countedIn": "Northwind's booking system"
+  },
+  "targets": {
+    "leads": 80,
+    "costPerLead": 65,
+    "qualified": 45
+  },
+  "channels": [
+    {
+      "id": "google",
+      "name": "Google Ads",
+      "counts": "booking forms and calls",
+      "budget": 3450,
+      "crm": {
+        "leads": 61,
+        "qualified": 40
+      },
+      "crmBefore": {
+        "leads": 51,
+        "qualified": 33
+      }
+    },
+    {
+      "id": "meta",
+      "name": "Meta Ads",
+      "counts": "booking forms",
+      "budget": 1500,
+      "crm": {
+        "leads": 17,
+        "qualified": 5
+      },
+      "crmBefore": {
+        "leads": 25,
+        "qualified": 9
+      }
+    }
+  ],
+  "campaigns": [
+    {
+      "channel": "google",
+      "name": "Search | Brand",
+      "short": "Google brand search",
+      "type": "Search, brand",
+      "now": {
+        "spend": 420,
+        "impressions": 2100,
+        "clicks": 520,
+        "conversions": 36
+      },
+      "before": {
+        "spend": 390,
+        "impressions": 1980,
+        "clicks": 495,
+        "conversions": 34
+      },
+      "budget": 450,
+      "crm": {
+        "leads": 28,
+        "qualified": 19
+      },
+      "crmBefore": {
+        "leads": 27,
+        "qualified": 18
+      },
+      "searchShare": {
+        "won": 88,
+        "lostToBudget": 3,
+        "lostToRank": 9
+      },
+      "searchShareBefore": {
+        "won": 87,
+        "lostToBudget": 4,
+        "lostToRank": 9
+      },
+      "verdict": "keep",
+      "reason": "28 booked visits at $15 each, and it wins 88% of the searches for the clinic's name.",
+      "line": "One more booking than February.",
+      "daily": [
+        8,
+        17,
+        17,
+        17,
+        15,
+        15,
+        8,
+        8,
+        17,
+        17,
+        17,
+        15,
+        15,
+        8,
+        8,
+        17,
+        17,
+        16,
+        14,
+        14,
+        8,
+        8,
+        16,
+        16,
+        16,
+        14,
+        14,
+        8,
+        8,
+        16,
+        16
+      ]
+    },
+    {
+      "channel": "google",
+      "name": "Search | Implants",
+      "short": "Google implant search",
+      "type": "Search, non-brand",
+      "now": {
+        "spend": 3180,
+        "impressions": 9400,
+        "clicks": 610,
+        "conversions": 41
+      },
+      "before": {
+        "spend": 2740,
+        "impressions": 8300,
+        "clicks": 540,
+        "conversions": 30
+      },
+      "budget": 3000,
+      "crm": {
+        "leads": 33,
+        "qualified": 21
+      },
+      "crmBefore": {
+        "leads": 24,
+        "qualified": 15
+      },
+      "searchShare": {
+        "won": 46,
+        "lostToBudget": 22,
+        "lostToRank": 32
+      },
+      "searchShareBefore": {
+        "won": 44,
+        "lostToBudget": 26,
+        "lostToRank": 30
+      },
+      "verdict": "keep",
+      "reason": "33 bookings at $96, down from $114. The conversion rate rose from 5.6% to 6.7%.",
+      "line": "9 more bookings for $440 more.",
+      "daily": [
+        66,
+        122,
+        122,
+        122,
+        111,
+        111,
+        66,
+        66,
+        122,
+        122,
+        122,
+        111,
+        111,
+        66,
+        66,
+        122,
+        122,
+        121,
+        110,
+        110,
+        66,
+        66,
+        121,
+        121,
+        121,
+        110,
+        110,
+        66,
+        66,
+        121,
+        121
+      ]
+    },
+    {
+      "channel": "meta",
+      "name": "Whitening offer | Local",
+      "short": "Meta whitening offer",
+      "type": "Leads",
+      "now": {
+        "spend": 1500,
+        "impressions": 118000,
+        "clicks": 1060,
+        "conversions": 38,
+        "frequency": 3.9
+      },
+      "before": {
+        "spend": 1460,
+        "impressions": 109000,
+        "clicks": 1310,
+        "conversions": 52,
+        "frequency": 2.6
+      },
+      "budget": 1500,
+      "crm": {
+        "leads": 17,
+        "qualified": 5
+      },
+      "crmBefore": {
+        "leads": 25,
+        "qualified": 9
+      },
+      "verdict": "fix",
+      "reason": "People saw the ads 3.9 times each, up from 2.6, and bookings fell from 25 to 17.",
+      "line": "8 fewer bookings on the same money.",
+      "daily": [
+        31,
+        58,
+        58,
+        58,
+        53,
+        53,
+        31,
+        31,
+        58,
+        58,
+        57,
+        52,
+        52,
+        31,
+        31,
+        57,
+        57,
+        57,
+        52,
+        52,
+        31,
+        31,
+        57,
+        57,
+        57,
+        52,
+        52,
+        31,
+        31,
+        57,
+        57
+      ]
+    }
+  ],
+  "daily": {
+    "now": {
+      "google": {
+        "spend": [
+          75,
+          138,
+          138,
+          138,
+          126,
+          126,
+          75,
+          75,
+          138,
+          138,
+          137,
+          125,
+          125,
+          75,
+          75,
+          137,
+          137,
+          137,
+          125,
+          125,
+          75,
+          75,
+          137,
+          137,
+          137,
+          125,
+          125,
+          75,
+          75,
+          137,
+          137
+        ],
+        "impressions": [
+          239,
+          440,
+          440,
+          440,
+          400,
+          400,
+          239,
+          239,
+          440,
+          440,
+          440,
+          400,
+          400,
+          239,
+          239,
+          440,
+          439,
+          439,
+          399,
+          399,
+          239,
+          239,
+          439,
+          439,
+          439,
+          399,
+          399,
+          239,
+          239,
+          439,
+          439
+        ],
+        "clicks": [
+          23,
+          44,
+          44,
+          44,
+          40,
+          40,
+          23,
+          23,
+          44,
+          44,
+          44,
+          40,
+          39,
+          23,
+          23,
+          43,
+          43,
+          43,
+          39,
+          39,
+          23,
+          23,
+          43,
+          43,
+          43,
+          39,
+          39,
+          23,
+          23,
+          43,
+          43
+        ],
+        "conversions": [
+          1,
+          4,
+          4,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3
+        ],
+        "leads": [
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "qualified": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "meta": {
+        "spend": [
+          31,
+          58,
+          58,
+          58,
+          53,
+          53,
+          31,
+          31,
+          58,
+          58,
+          57,
+          52,
+          52,
+          31,
+          31,
+          57,
+          57,
+          57,
+          52,
+          52,
+          31,
+          31,
+          57,
+          57,
+          57,
+          52,
+          52,
+          31,
+          31,
+          57,
+          57
+        ],
+        "impressions": [
+          2458,
+          4507,
+          4507,
+          4507,
+          4098,
+          4098,
+          2458,
+          2458,
+          4507,
+          4507,
+          4507,
+          4098,
+          4098,
+          2458,
+          2458,
+          4507,
+          4507,
+          4507,
+          4098,
+          4098,
+          2458,
+          2458,
+          4507,
+          4507,
+          4507,
+          4097,
+          4097,
+          2458,
+          2458,
+          4506,
+          4506
+        ],
+        "clicks": [
+          22,
+          41,
+          41,
+          41,
+          37,
+          37,
+          22,
+          22,
+          41,
+          41,
+          41,
+          37,
+          37,
+          22,
+          22,
+          41,
+          41,
+          41,
+          37,
+          36,
+          22,
+          22,
+          40,
+          40,
+          40,
+          36,
+          36,
+          22,
+          22,
+          40,
+          40
+        ],
+        "conversions": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "leads": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "qualified": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "before": {
+      "google": {
+        "spend": [
+          72,
+          133,
+          133,
+          133,
+          121,
+          121,
+          72,
+          72,
+          133,
+          133,
+          133,
+          121,
+          121,
+          72,
+          72,
+          132,
+          132,
+          132,
+          120,
+          120,
+          72,
+          72,
+          132,
+          132,
+          132,
+          120,
+          120,
+          72
+        ],
+        "impressions": [
+          237,
+          435,
+          435,
+          435,
+          396,
+          396,
+          237,
+          237,
+          435,
+          435,
+          435,
+          396,
+          396,
+          237,
+          237,
+          435,
+          435,
+          435,
+          396,
+          396,
+          237,
+          237,
+          435,
+          434,
+          434,
+          395,
+          395,
+          237
+        ],
+        "clicks": [
+          23,
+          45,
+          45,
+          45,
+          40,
+          40,
+          23,
+          23,
+          44,
+          44,
+          44,
+          40,
+          40,
+          23,
+          23,
+          44,
+          44,
+          44,
+          40,
+          40,
+          23,
+          23,
+          44,
+          44,
+          44,
+          40,
+          40,
+          23
+        ],
+        "conversions": [
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "leads": [
+          1,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "qualified": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "meta": {
+        "spend": [
+          33,
+          62,
+          62,
+          62,
+          57,
+          57,
+          33,
+          33,
+          62,
+          62,
+          62,
+          57,
+          57,
+          33,
+          33,
+          62,
+          62,
+          62,
+          57,
+          57,
+          33,
+          33,
+          62,
+          61,
+          61,
+          56,
+          56,
+          33
+        ],
+        "impressions": [
+          2515,
+          4612,
+          4612,
+          4612,
+          4193,
+          4193,
+          2515,
+          2515,
+          4612,
+          4612,
+          4612,
+          4193,
+          4193,
+          2515,
+          2515,
+          4612,
+          4612,
+          4611,
+          4192,
+          4192,
+          2515,
+          2515,
+          4611,
+          4611,
+          4611,
+          4192,
+          4192,
+          2515
+        ],
+        "clicks": [
+          30,
+          56,
+          56,
+          56,
+          51,
+          51,
+          30,
+          30,
+          56,
+          56,
+          56,
+          51,
+          51,
+          30,
+          30,
+          55,
+          55,
+          55,
+          50,
+          50,
+          30,
+          30,
+          55,
+          55,
+          55,
+          50,
+          50,
+          30
+        ],
+        "conversions": [
+          1,
+          3,
+          3,
+          3,
+          3,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "leads": [
+          0,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "qualified": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "months": {
+    "names": [
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03"
+    ],
+    "google": {
+      "spend": [
+        2610,
+        2980,
+        3130,
+        3600
+      ],
+      "impressions": [
+        8200,
+        9600,
+        10280,
+        11500
+      ],
+      "clicks": [
+        830,
+        980,
+        1035,
+        1130
+      ],
+      "conversions": [
+        48,
+        59,
+        64,
+        77
+      ],
+      "leads": [
+        40,
+        48,
+        51,
+        61
+      ],
+      "qualified": [
+        25,
+        31,
+        33,
+        40
+      ],
+      "budget": [
+        3000,
+        3000,
+        3450,
+        3450
+      ]
+    },
+    "meta": {
+      "spend": [
+        null,
+        1380,
+        1460,
+        1500
+      ],
+      "impressions": [
+        null,
+        96000,
+        109000,
+        118000
+      ],
+      "clicks": [
+        null,
+        1240,
+        1310,
+        1060
+      ],
+      "conversions": [
+        null,
+        49,
+        52,
+        38
+      ],
+      "leads": [
+        null,
+        24,
+        25,
+        17
+      ],
+      "qualified": [
+        null,
+        9,
+        9,
+        5
+      ],
+      "budget": [
+        null,
+        1500,
+        1500,
+        1500
+      ]
+    }
+  },
+  "changes": [
+    {
+      "campaign": "Google implant search",
+      "metric": "costPerLead"
+    },
+    {
+      "campaign": "Meta whitening offer",
+      "metric": "frequency"
+    },
+    {
+      "channel": "meta",
+      "metric": "leads"
+    }
+  ],
+  "move": {
+    "from": "Meta whitening offer",
+    "to": "Google implant search",
+    "amount": 500
+  },
+  "notes": {
+    "happened": "78 bookings at $65 each. We spent $510 more than in February for 2 more. 45 qualified.",
+    "why": [
+      {
+        "channel": "google",
+        "title": "Implant search improved",
+        "body": "9 more bookings, and each cost $96 instead of $114."
+      },
+      {
+        "channel": "meta",
+        "title": "The whitening ads wore out",
+        "body": "People saw them 3.9 times each. Bookings fell from 25 to 17."
+      }
+    ],
+    "next": [
+      {
+        "what": "Put two new ads into the whitening campaign",
+        "who": "Agency",
+        "by": "9 April"
+      }
+    ],
+    "ask": "Move $500 a month from the whitening ads to implant search",
+    "askBy": "8 April",
+    "askWhy": "Implant search loses 22% of its searches because the budget runs out.",
+    "counting": "Bookings come from Northwind's booking system. Google and Meta each count their own conversions, so we never add those up."
+  },
+  "reports": {
+    "google": [
+      {
+        "id": "types",
+        "title": "Spend by campaign type",
+        "kind": "types"
+      },
+      {
+        "id": "actions",
+        "title": "What Google counted as a conversion",
+        "kind": "split",
+        "half": true,
+        "dim": "Conversion",
+        "cols": [
+          "conversions"
+        ],
+        "note": "One person who asks twice counts twice here.",
+        "rows": [
+          {
+            "name": "Booking form",
+            "conversions": 52
+          },
+          {
+            "name": "Calls from ads",
+            "conversions": 25
+          }
+        ]
+      },
+      {
+        "id": "share",
+        "title": "Search impression share",
+        "kind": "share",
+        "note": "Lost to budget: the money ran out. Lost to rank: bids, ads and pages weren't strong enough."
+      },
+      {
+        "id": "terms",
+        "title": "Search terms",
+        "kind": "table",
+        "dim": "What people typed",
+        "cols": [
+          "campaign",
+          "status",
+          "clicks",
+          "spend",
+          "conversions",
+          "costPerConversion"
+        ],
+        "of": [
+          "Search"
+        ],
+        "search": true,
+        "top": 8,
+        "note": "Google leaves out searches that very few people made.",
+        "rows": [
+          {
+            "name": "dental implants near me",
+            "campaign": "Google implant search",
+            "status": "Added",
+            "spend": 940,
+            "impressions": 2450,
+            "clicks": 171,
+            "conversions": 14
+          },
+          {
+            "name": "free dental implants",
+            "campaign": "Google implant search",
+            "status": "Not added",
+            "spend": 210,
+            "impressions": 690,
+            "clicks": 48,
+            "conversions": 0
+          }
+        ]
+      },
+      {
+        "id": "devices",
+        "title": "Devices",
+        "kind": "split",
+        "half": true,
+        "dim": "Device",
+        "cols": [
+          "spend",
+          "clicks",
+          "conversions",
+          "costPerConversion"
+        ],
+        "rows": [
+          {
+            "name": "Phones",
+            "spend": 2510,
+            "impressions": 8300,
+            "clicks": 835,
+            "conversions": 54
+          },
+          {
+            "name": "Computers",
+            "spend": 1090,
+            "impressions": 3200,
+            "clicks": 295,
+            "conversions": 23
+          }
+        ]
+      }
+    ],
+    "meta": [
+      {
+        "id": "placements",
+        "title": "Placements",
+        "kind": "bars",
+        "dim": "Placement",
+        "cols": [
+          "spend",
+          "clicks",
+          "ctr",
+          "conversions",
+          "costPerConversion"
+        ],
+        "rows": [
+          {
+            "name": "Instagram Feed",
+            "spend": 820,
+            "impressions": 61000,
+            "clicks": 590,
+            "conversions": 24
+          },
+          {
+            "name": "Facebook Feed",
+            "spend": 680,
+            "impressions": 57000,
+            "clicks": 470,
+            "conversions": 14
+          }
+        ]
+      },
+      {
+        "id": "people",
+        "title": "Age and gender",
+        "kind": "pairs",
+        "half": true,
+        "groups": [
+          "Women",
+          "Men"
+        ],
+        "dim": "Age",
+        "rows": [
+          {
+            "name": "25 to 44",
+            "sides": [
+              {
+                "spend": 560,
+                "impressions": 43000,
+                "clicks": 420,
+                "conversions": 17
+              },
+              {
+                "spend": 330,
+                "impressions": 27000,
+                "clicks": 230,
+                "conversions": 8
+              }
+            ]
+          },
+          {
+            "name": "45 and over",
+            "sides": [
+              {
+                "spend": 370,
+                "impressions": 29000,
+                "clicks": 250,
+                "conversions": 9
+              },
+              {
+                "spend": 240,
+                "impressions": 19000,
+                "clicks": 160,
+                "conversions": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "text": {
+    "summary": "Ads brought Northwind 78 bookings in March at $65 each. The target was 80 at $65, and February had 76 at $60. Implant search brought 9 more, and the whitening ads on Meta brought 8 fewer.",
+    "findings": [
+      {
+        "title": "Implant search got cheaper",
+        "body": "33 bookings at $96, against 24 at $114. More of the people who clicked went on to book: 6.7%, up from 5.6%."
+      },
+      {
+        "title": "The whitening ads wore out",
+        "body": "People saw them 3.9 times each, up from 2.6. Bookings fell from 25 to 17 on the same money."
+      }
+    ],
+    "next": [
+      {
+        "what": "Put two new ads into the whitening campaign",
+        "who": "Agency",
+        "by": "9 April"
+      }
+    ],
+    "ask": "Northwind: please approve moving $500 a month to implant search by 8 April.",
+    "note": "Google and Meta each count their own conversions, so the same booking can be in both. LinkedIn and Microsoft aren't used.",
+    "season": ""
+  }
+}
+/* REPORT DATA ENDS */
+</script>
+<style>
+@page { margin: 10mm; }
+body { margin: 0; background: #fbf9f4; padding: 24px 14px; }
+main { max-width: 1280px; margin: 0 auto; }
+/* The PPC report dashboard (core.mjs). Everything is scoped under .ppcd so the same file goes into the download.
+   Cards are white on the parchment, with no lines around them. The five channel colours are AdPlug's clay and teal with a
+   blue, a plum and an ochre at the same weight. The dataviz palette check passes on white for every pair of them, colour
+   blindness included. Green and red mean better and worse, and always come with an arrow or a word. */
+.ppcd {
+  --ppcd-ink: #1b1c19;
+  --ppcd-soft: #55433d;
+  --ppcd-mute: #6f5e58;
+  --ppcd-track: #ece8e2;
+  --ppcd-hair: #ebe7e1;
+  --ppcd-google: #b4532f;
+  --ppcd-microsoft: #31a6a0;
+  --ppcd-meta: #385db8;
+  --ppcd-linkedin: #7b3660;
+  --ppcd-reddit: #be9a2a;
+  --ppcd-other: #8b7f79;
+  --ppcd-all: #6b5148;
+  --c: var(--ppcd-all);
+  --ppcd-gutter: 50px;
+  container-type: inline-size;
+  color: var(--ppcd-ink);
+  font: 400 14px/1.5 var(--font-inter, Inter), Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f5f3ee;
+  border-radius: 14px;
+  padding: 20px;
+  scroll-margin-top: 80px;
+}
+.ppcd *, .ppcd *::before { box-sizing: border-box; }
+:where(.ppcd) :is(p, ul, ol, dl, dd, h3, h4, small) { margin: 0; padding: 0; }
+:where(.ppcd) :is(ul, ol) { list-style: none; }
+:where(.ppcd) :is(i, em) { font-style: normal; }
+:where(.ppcd) :is(s, u) { text-decoration: none; }
+.ppcd b { font-weight: 600; }
+.ppcd small { display: block; font-size: 12px; font-weight: 400; color: var(--ppcd-mute); }
+.ppcd [hidden] { display: none !important; }
+.ppcd svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.ppcd svg path { fill: none; stroke: var(--c); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.ppcd svg .ppcd-ghost { stroke: #a8998f; stroke-width: 1.5; stroke-dasharray: 5 4; }
+.ppcd svg .ppcd-guess { stroke-dasharray: 2 5; }
+.ppcd button, .ppcd select, .ppcd input { font: inherit; color: inherit; border: 0; background: none; }
+.ppcd button, .ppcd select { cursor: pointer; }
+.ppcd :focus-visible { outline: 2px solid #99462a; outline-offset: 2px; }
+.ppcd-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ppcd-sub, .ppcd-note, .ppcd-foot, .ppcd-vs { color: var(--ppcd-mute); font-size: 12.5px; }
+
+.ppcd-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px 16px; flex-wrap: wrap; }
+.ppcd-title { font-family: var(--font-newsreader, Newsreader), Newsreader, Georgia, "Times New Roman", serif; font-size: 28px; line-height: 1.2; letter-spacing: -0.015em; }
+.ppcd-badge { background: #789898; color: #0f3030; font-size: 12px; font-weight: 600; border-radius: 4px; padding: 4px 9px; }
+.ppcd-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 16px; margin: 14px 0 12px; }
+.ppcd-tabs { position: relative; display: flex; gap: 2px; overflow-x: auto; background: #eae8e3; border-radius: 9px; padding: 3px; scrollbar-width: none; max-width: 100%; }
+.ppcd-tabs::-webkit-scrollbar { display: none; }
+.ppcd-tabs button { display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 7px; font-size: 13.5px; font-weight: 500; color: var(--ppcd-soft); white-space: nowrap; }
+.ppcd-tabs button:hover { color: var(--ppcd-ink); background: #f5f3ee; }
+.ppcd-tabs button:focus-visible { outline-offset: -2px; }
+.ppcd-tabs [aria-selected="true"], .ppcd-tabs [aria-selected="true"]:hover { background: #fff; color: #99462a; font-weight: 600; }
+.ppcd-tabs .ppcd-logo { width: 15px; height: 15px; }
+.ppcd-when { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--ppcd-mute); }
+.ppcd-fixed { font-weight: 600; color: var(--ppcd-ink); padding: 7px 0; }
+.ppcd-select select { appearance: none; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2399462a' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") right 10px center / 10px no-repeat; border-radius: 7px; padding: 7px 28px 7px 11px; font-size: 13px; font-weight: 600; color: var(--ppcd-ink); max-width: 100%; text-overflow: ellipsis; }
+.ppcd-card .ppcd-select select { background-color: #f5f3ee; }
+.ppcd-select select:hover { background-color: #eae8e3; }
+.ppcd-fill, .ppcd-fill select { display: block; width: 100%; }
+.ppcd-segment { display: inline-flex; flex-wrap: wrap; gap: 2px; background: #f0ede7; border-radius: 8px; padding: 3px; }
+.ppcd-segment button { padding: 4px 10px; min-height: 26px; border-radius: 6px; font-size: 12.5px; font-weight: 500; color: var(--ppcd-soft); }
+.ppcd-segment button:hover { color: var(--ppcd-ink); }
+.ppcd-segment [aria-pressed="true"] { background: #fff; color: #99462a; font-weight: 600; }
+
+.ppcd-panel, .ppcd-inner, .ppcd-stackup { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); align-content: start; }
+.ppcd-row { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ppcd-wide-left { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
+.ppcd-print { display: none; }
+.ppcd-card { background: #fff; border-radius: 10px; padding: 15px 17px 16px; min-width: 0; }
+.ppcd-card > header { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-height: 28px; margin-bottom: 8px; }
+.ppcd h4 { font: 600 15px/1.35 var(--font-inter, Inter), Inter, system-ui, sans-serif; letter-spacing: -0.005em; color: var(--ppcd-ink); }
+.ppcd-side { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ppcd-card > .ppcd-note { margin-top: 10px; }
+.ppcd-only { background: #f7e9e2; color: #7f3a22; border-radius: 5px; font-size: 12px; font-weight: 600; padding: 2px 8px; }
+
+.ppcd-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0; }
+.ppcd-tile { position: relative; background: #fff; border-radius: 10px; padding: 12px 14px 11px; min-width: 0; }
+.ppcd-tile dt { font-size: 12.5px; color: var(--ppcd-soft); }
+.ppcd-tile dd > b { display: block; font-size: 26px; line-height: 1.25; letter-spacing: -0.02em; }
+.ppcd-line { display: block; min-height: 19px; font-size: 12px; }
+.ppcd-line .ppcd-vs { font-size: 12px; }
+.ppcd-goal { display: flex; gap: 6px; align-items: center; min-height: 20px; font-size: 12px; color: var(--ppcd-mute); }
+.ppcd-goal em { color: #166534; font-weight: 600; }
+.ppcd-missed em { color: #b3261e; }
+.ppcd-spark { position: absolute; right: 16px; top: 16px; width: 34%; max-width: 92px; height: 30px; --c: #b5a69d; }
+td .ppcd-spark { position: relative; display: inline-block; right: auto; top: auto; width: 96px; height: 24px; --c: inherit; }
+.ppcd-spark svg path { stroke-width: 1.75; }
+.ppcd-spark i { position: absolute; width: 7px; height: 7px; margin: 0 0 -3.5px -3.5px; border-radius: 50%; background: #99462a; }
+td .ppcd-spark i { background: var(--c); }
+.ppcd-delta { position: relative; white-space: nowrap; font-weight: 600; font-size: 12px; color: var(--ppcd-soft); font-variant-numeric: tabular-nums; }
+.ppcd-good { color: #166534; }
+.ppcd-bad { color: #b3261e; }
+
+.ppcd-logo { width: 17px; height: 17px; object-fit: contain; flex: none; display: inline-block; margin: 0; }
+.ppcd-letter { background: #96857d; color: #fff; border-radius: 4px; text-align: center; font: 600 11px/17px sans-serif; }
+.ppcd-name { display: inline-flex; align-items: flex-start; gap: 7px; font-weight: 600; text-align: left; }
+.ppcd-name .ppcd-logo { margin-top: 2px; }
+.ppcd-chead { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 12px; padding: 2px 2px 0; }
+.ppcd-chead .ppcd-name { font: 400 22px/1.3 var(--font-newsreader, Newsreader), Newsreader, Georgia, serif; }
+.ppcd-chead .ppcd-logo { width: 22px; height: 22px; margin-top: 3px; }
+.ppcd-keys { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 8px; }
+.ppcd-key { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ppcd-soft); }
+.ppcd-key > i { width: 10px; height: 10px; border-radius: 3px; background: var(--c); flex: none; }
+.ppcd-key .ppcd-logo { width: 14px; height: 14px; }
+.ppcd-key u { width: 16px; border-top: 2px dashed #a8998f; }
+.ppcd-key .ppcd-u2 { border-top: 2px dotted var(--ppcd-all); }
+.ppcd i.ppcd-pale { background: color-mix(in srgb, var(--c) 35%, #fff); }
+.ppcd-tag { display: inline-block; border-radius: 5px; padding: 1px 7px; font-size: 12px; font-weight: 600; background: #ece8e2; color: #474744; white-space: nowrap; }
+.ppcd-t-good { background: #e3f1e6; color: #14532d; }
+.ppcd-t-bad { background: #fbe5e1; color: #8c1d16; }
+.ppcd-t-watch { background: #f9edcf; color: #664900; }
+.ppcd-t-new { background: #dfe8e8; color: #0f3030; }
+.ppcd-t-best { background: #f7e9e2; color: #7f3a22; }
+
+/* Charts */
+.ppcd-plot { position: relative; border-radius: 6px; touch-action: pan-y; }
+.ppcd-area { position: relative; height: 118px; margin-top: 14px; }
+.ppcd-tall { height: 210px; }
+.ppcd-taller { height: 290px; }
+.ppcd-field { position: absolute; inset: 0 0 0 var(--ppcd-gutter); background: linear-gradient(#ddd6ce, #ddd6ce) 0 100% / 100% 1px no-repeat, linear-gradient(var(--ppcd-hair), var(--ppcd-hair)) 0 50% / 100% 1px no-repeat, linear-gradient(var(--ppcd-hair), var(--ppcd-hair)) 0 0 / 100% 1px no-repeat; }
+.ppcd-axis span { position: absolute; left: 0; width: calc(var(--ppcd-gutter) - 8px); text-align: right; transform: translateY(50%); font-size: 11.5px; line-height: 1; color: var(--ppcd-mute); font-variant-numeric: tabular-nums; }
+.ppcd-ticks { display: flex; margin-left: var(--ppcd-gutter); padding-top: 5px; }
+.ppcd-ticks span { flex: 1 1 0; width: 0; display: flex; justify-content: center; }
+.ppcd-ticks b { font-size: 11.5px; font-weight: 400; color: var(--ppcd-mute); white-space: nowrap; }
+.ppcd-ends { justify-content: space-between; }
+.ppcd-field > b, .ppcd-layer > b { position: absolute; width: 8px; height: 8px; margin: 0 0 -4px -4px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px #fff; }
+.ppcd-field > b em { position: absolute; bottom: 9px; left: 50%; transform: translateX(-50%); font-size: 12px; font-weight: 600; color: var(--ppcd-ink); background: #fff; padding: 0 3px; border-radius: 3px; line-height: 1.3; }
+.ppcd-layer { position: absolute; inset: 0; }
+.ppcd-hits { position: absolute; inset: 0 0 22px var(--ppcd-gutter); display: flex; }
+.ppcd-hits i { flex: 1 1 0; position: relative; }
+.ppcd-hits .ppcd-on::before { content: ""; position: absolute; inset: 0 auto 0 50%; width: 1px; background: var(--ppcd-soft); }
+.ppcd-trend .ppcd-hits { pointer-events: none; }
+.ppcd-trend .ppcd-hits i { pointer-events: auto; }
+.ppcd-panelhead { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px; min-height: 30px; }
+.ppcd-area + .ppcd-panelhead { margin-top: 16px; }
+.ppcd-panelhead > b { font-size: 13px; }
+.ppcd-tip { position: absolute; z-index: 3; width: max-content; max-width: 230px; background: #fff; color: var(--ppcd-ink); font-size: 12.5px; line-height: 1.45; border-radius: 8px; padding: 8px 11px; pointer-events: none; box-shadow: 0 4px 20px rgb(85 67 61 / 0.22); }
+.ppcd-tip span { color: var(--ppcd-mute); }
+.ppcd-mark { position: absolute; inset-block: 0; background: #f3efe8; }
+.ppcd-mark span { position: absolute; bottom: 100%; right: 0; padding-bottom: 2px; font-size: 11.5px; line-height: 1.2; color: var(--ppcd-mute); white-space: nowrap; }
+.ppcd-field svg { z-index: 0; }
+.ppcd-ref { position: absolute; inset-inline: 0; border-top: 1.5px dashed var(--ppcd-soft); }
+.ppcd-ref span { position: absolute; right: 0; bottom: 3px; font-size: 12px; color: var(--ppcd-soft); background: rgb(255 255 255 / 0.85); padding: 0 3px; border-radius: 3px; }
+.ppcd-refleft span { right: auto; left: 4px; }
+.ppcd-cols { display: flex; align-items: flex-end; }
+.ppcd-cols > div { flex: 1 1 0; display: flex; flex-direction: column; gap: 2px; }
+.ppcd-cols i { background: var(--c); border-radius: 2px; max-width: 34px; width: 70%; margin: 0 auto; min-height: 1px; }
+.ppcd-cols i:first-child { border-radius: 4px 4px 2px 2px; }
+.ppcd-dot { position: absolute; width: 14px; height: 14px; margin: 0 0 -7px -7px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px #fff; }
+.ppcd-dot.ppcd-on { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--ppcd-soft); z-index: 1; }
+.ppcd-dot em { position: absolute; left: 19px; top: -2px; font-size: 12px; color: var(--ppcd-soft); white-space: nowrap; background: rgb(255 255 255 / 0.85); padding: 0 2px; border-radius: 3px; }
+.ppcd-dot .ppcd-flip { left: auto; right: 19px; }
+.ppcd-dot .ppcd-up { left: 0; top: -19px; }
+.ppcd-mini { display: block; height: 4px; border-radius: 2px; background: var(--ppcd-track); margin-top: 4px; overflow: hidden; }
+.ppcd-mini i { display: block; height: 100%; border-radius: 2px; background: var(--c); }
+.ppcd td .ppcd-mini { min-width: 54px; }
+.ppcd-beam { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.ppcd-beam i { height: 12px; min-width: 1px; border-radius: 0 4px 4px 0; background: var(--c); flex: 0 1 auto; }
+.ppcd-beam b { font-size: 12.5px; font-weight: 500; white-space: nowrap; flex: none; font-variant-numeric: tabular-nums; }
+.ppcd-beam small { display: inline; }
+.ppcd-whole { position: relative; display: flex; gap: 2px; height: 26px; min-width: 0; flex: 1; }
+.ppcd-whole > i { border-radius: 4px; background: var(--c); color: #fff; font-size: 12px; font-weight: 600; line-height: 26px; padding-left: 7px; min-width: 3px; white-space: nowrap; }
+.ppcd-whole > i:empty { padding: 0; }
+.ppcd-whole > .ppcd-inkon { color: #1b1c19; }
+.ppcd-hundreds { display: grid; gap: 12px; }
+.ppcd-hundreds > div { display: flex; gap: 14px; align-items: center; }
+.ppcd-hundreds > div > span { flex: 0 0 clamp(112px, 17%, 210px); font-size: 13px; font-weight: 500; line-height: 1.35; }
+.ppcd-card > .ppcd-whole { margin-bottom: 8px; }
+
+/* What changed, and the one thing to approve */
+.ppcd-changes { display: grid; }
+.ppcd-changes li { display: grid; grid-template-columns: 58px 17px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px; margin: 0 -8px; border-radius: 6px; font-size: 13px; }
+.ppcd-changes li:nth-child(odd) { background: #faf8f4; }
+.ppcd-what { line-height: 1.35; }
+.ppcd-what span { color: var(--ppcd-mute); }
+.ppcd-what b, .ppcd-what span { display: block; }
+.ppcd-changes .ppcd-tag { justify-self: start; }
+.ppcd-move { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ppcd-move s { color: var(--ppcd-mute); }
+.ppcd-move span[aria-hidden] { color: var(--ppcd-mute); margin: 0 4px; }
+.ppcd-ask { background: #f7e9e2; border-radius: 10px; padding: 12px 17px; font-size: 13.5px; }
+.ppcd-ask b { display: block; font-size: 12.5px; color: #7f3a22; }
+
+/* Tables */
+.ppcd-scroll { overflow-x: auto; margin: 0 -8px; }
+.ppcd table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 0; font-size: 13px; font-variant-numeric: tabular-nums; }
+.ppcd thead th { font-size: 12px; font-weight: 500; line-height: 1.3; color: var(--ppcd-mute); text-align: right; vertical-align: bottom; padding: 4px 8px 7px; background: #fff; }
+.ppcd thead button { font: inherit; padding: 0; text-align: inherit; min-height: 24px; }
+.ppcd thead button:hover, .ppcd [aria-sort="ascending"] button, .ppcd [aria-sort="descending"] button { color: #99462a; }
+.ppcd th:first-child { text-align: left; }
+.ppcd :is(tbody, tfoot) th { font-weight: 600; min-width: 128px; }
+.ppcd :is(tbody, tfoot) :is(th, td) { padding: 8px; vertical-align: top; line-height: 1.4; background: #fff; }
+.ppcd td { text-align: right; white-space: nowrap; }
+.ppcd .ppcd-text { text-align: left; }
+.ppcd tbody tr:nth-child(odd) > * { background: #faf8f4; }
+.ppcd tr > :first-child { border-radius: 6px 0 0 6px; position: sticky; left: 0; z-index: 1; }
+.ppcd tr > :last-child { border-radius: 0 6px 6px 0; }
+.ppcd tfoot > tr > * { font-weight: 600; background: #f5f3ee !important; }
+.ppcd th small { max-width: 34ch; line-height: 1.35; }
+.ppcd-versus td { min-width: 104px; }
+.ppcd-versus thead th { color: var(--ppcd-ink); font-size: 13px; }
+.ppcd-versus thead .ppcd-name { font-weight: 600; }
+.ppcd-val { display: flex; justify-content: flex-end; align-items: center; gap: 6px; }
+.ppcd-versus .ppcd-all { background: #f5f3ee !important; }
+.ppcd-go { display: flex; align-items: center; gap: 8px; padding: 0; min-height: 24px; }
+.ppcd-go > span:last-child { color: #99462a; font-weight: 600; }
+.ppcd-go:hover .ppcd-name { color: #99462a; }
+.ppcd-search input { width: 220px; max-width: 100%; background: #f5f3ee; border-radius: 7px; padding: 7px 11px; font-size: 13px; margin-bottom: 8px; }
+.ppcd-search input::placeholder { color: var(--ppcd-mute); }
+.ppcd-more { margin-top: 8px; padding: 4px 0; font-size: 13px; font-weight: 600; color: #99462a !important; }
+.ppcd-verdict { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; border-radius: 5px; padding: 2px 8px 2px 4px; font-size: 12px; }
+.ppcd-verdict i { font-size: 11px; line-height: 16px; width: 16px; text-align: center; border-radius: 4px; color: #fff; }
+.ppcd-v-keep { background: #e3f1e6; color: #14532d; } .ppcd-v-keep i { background: #166534; }
+.ppcd-v-fix { background: #fbe5e1; color: #8c1d16; } .ppcd-v-fix i { background: #b3261e; }
+.ppcd-v-watch { background: #f9edcf; color: #664900; } .ppcd-v-watch i { background: #8a6300; }
+.ppcd-v-early { background: #ece8e2; color: #474744; } .ppcd-v-early i { background: #6f6a63; }
+
+/* Compare */
+.ppcd-card:has(> .ppcd-duel) { display: flex; flex-direction: column; }
+.ppcd-duel { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.ppcd-duelhead, .ppcd-bout { display: grid; grid-template-columns: minmax(0, 1fr) 112px minmax(0, 1fr); gap: 10px; align-items: center; }
+.ppcd-duelhead { margin-bottom: 6px; }
+.ppcd-duelhead > div { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.ppcd-duelhead > div:first-child { justify-content: flex-end; }
+.ppcd-duelhead > span, .ppcd-bout > span { text-align: center; font-size: 12.5px; color: var(--ppcd-mute); line-height: 1.3; }
+.ppcd-bout { padding: 6px 8px; margin: 0 -8px; border-radius: 6px; }
+.ppcd-bout:nth-child(even) { background: #faf8f4; }
+.ppcd-bout > div > b { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; line-height: 1.5; }
+.ppcd-bout > div > .ppcd-win { font-weight: 600; }
+.ppcd-bout > div:first-child > :is(b, .ppcd-beam) { justify-content: flex-end; }
+.ppcd-bout > div:last-child .ppcd-tag { order: 2; }
+.ppcd-bout .ppcd-beam i { height: 6px; border-radius: 3px; }
+.ppcd-times { display: grid; gap: 9px; }
+.ppcd-times li { display: grid; grid-template-columns: 116px minmax(0, 1fr) 38px; gap: 10px; align-items: center; font-size: 13px; }
+.ppcd-times li:first-child { height: 14px; }
+.ppcd-times li > b { text-align: right; font-variant-numeric: tabular-nums; }
+.ppcd-one { position: relative; height: 16px; }
+.ppcd-one i { position: absolute; inset: 0 auto 0 0; background: var(--c); border-radius: 0 4px 4px 0; }
+.ppcd-one u { position: absolute; inset: -5px auto -5px 0; border-left: 1.5px dashed var(--ppcd-ink); }
+.ppcd-one em { position: absolute; bottom: 5px; left: 5px; font-size: 12px; line-height: 1; color: var(--ppcd-soft); white-space: nowrap; }
+.ppcd-funnels { display: grid; grid-template-columns: repeat(auto-fit, minmax(168px, 1fr)); gap: 14px 18px; }
+.ppcd-funnels ol { display: grid; gap: 10px; margin-top: 10px; }
+.ppcd-funnels li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 8px; font-size: 13px; }
+.ppcd-funnels li > span:first-child { color: var(--ppcd-soft); }
+.ppcd-funnels li > b { font-size: 16px; }
+.ppcd-funnels .ppcd-mini, .ppcd-funnels small { grid-column: 1 / -1; }
+.ppcd-funnels small { display: flex; justify-content: space-between; gap: 8px; margin-top: 3px; }
+.ppcd-funnels em:last-child:not(:first-child) { color: var(--ppcd-ink); font-weight: 500; }
+.ppcd-counts { display: grid; gap: 12px; }
+.ppcd-counts li { display: grid; grid-template-columns: minmax(150px, 0.34fr) minmax(0, 1fr); gap: 12px; align-items: center; font-size: 13px; }
+.ppcd-counts li > span:last-child { display: grid; gap: 3px; padding-right: 8px; }
+.ppcd-pairs { gap: 8px; margin-bottom: 10px; }
+.ppcd-pairs li { grid-template-columns: 104px minmax(0, 1fr); }
+
+/* Channel pages */
+.ppcd-scores { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; height: 190px; }
+.ppcd-scores > div { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-height: 0; }
+.ppcd-scores b { font-size: 11.5px; font-weight: 500; }
+.ppcd-scores i { width: 100%; max-width: 24px; background: var(--c); border-radius: 4px 4px 0 0; flex-shrink: 1; }
+.ppcd-scores span { width: 100%; text-align: center; box-shadow: 0 -1px #ddd6ce; font-size: 12px; color: var(--ppcd-mute); padding-top: 4px; }
+.ppcd-card > .ppcd-segment { margin-bottom: 10px; }
+.ppcd-heat { display: grid; grid-template-columns: 34px repeat(24, minmax(14px, 1fr)) 48px; gap: 2px; min-width: 560px; margin: 0 8px; align-items: center; }
+.ppcd-heat > i { height: 22px; border-radius: 3px; }
+.ppcd-heat > .ppcd-on { box-shadow: 0 0 0 2px var(--ppcd-ink); z-index: 1; }
+.ppcd-heat > span { font-size: 12px; color: var(--ppcd-soft); }
+.ppcd-heat > em { font-size: 11.5px; color: var(--ppcd-mute); white-space: nowrap; width: 0; }
+.ppcd-heat > b { font-size: 12px; text-align: right; font-weight: 500; }
+.ppcd-scale { display: flex; align-items: center; gap: 3px; margin-top: 8px; font-size: 12px; color: var(--ppcd-mute); }
+.ppcd-scale i { width: 20px; height: 10px; border-radius: 2px; }
+.ppcd-scale span:first-child { margin-right: 4px; } .ppcd-scale span:last-child { margin-left: 4px; }
+
+/* Budget and notes */
+.ppcd-dayline label > span, .ppcd-controls span { display: block; font-size: 13px; color: var(--ppcd-soft); }
+.ppcd-dayline label > span { font-size: 15px; font-weight: 600; color: var(--ppcd-ink); }
+.ppcd-dayline label b { color: #99462a; }
+.ppcd input[type="range"] { width: 100%; accent-color: #99462a; height: 28px; display: block; cursor: pointer; }
+.ppcd-pace { position: relative; display: block; width: 100%; min-width: 130px; height: 10px; margin-top: 5px; border-radius: 3px; background: var(--ppcd-track); }
+.ppcd-pace i { position: absolute; inset: 0 auto 0 0; background: var(--c); border-radius: 3px; }
+.ppcd-pace u { position: absolute; inset: -3px auto -3px 0; width: 2px; background: var(--ppcd-ink); }
+.ppcd-pace s { position: absolute; inset: -3px auto -3px 0; border-left: 2px dotted var(--ppcd-ink); }
+.ppcd-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 12px; }
+.ppcd-controls > div > span { margin-bottom: 4px; }
+.ppcd-room { border-radius: 7px; padding: 8px 12px; margin-top: 10px; font-size: 13px; }
+.ppcd-lead { font-size: 17px; line-height: 1.55; }
+.ppcd-lead + .ppcd-note { margin-top: 10px; }
+.ppcd-why { display: grid; gap: 12px; }
+.ppcd-why li { display: grid; grid-template-columns: 17px minmax(0, 1fr); gap: 10px; }
+.ppcd-why li > p:first-child { grid-column: 1 / -1; }
+.ppcd-why .ppcd-logo { margin-top: 2px; }
+.ppcd-why b { display: block; }
+.ppcd-todo th[scope="row"] { font-weight: 500; }
+.ppcd-foot { margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; font-size: 12px; }
+
+@container (max-width: 1000px) {
+  .ppcd-tile .ppcd-spark { position: relative; display: block; right: auto; top: auto; width: calc(100% - 6px); max-width: none; height: 22px; margin: 6px 0 5px; }
+  .ppcd-wide-left { grid-template-columns: minmax(0, 1fr); }
+  .ppcd-versus td { min-width: 92px; }
+}
+@container (max-width: 760px) {
+  .ppcd-row { grid-template-columns: minmax(0, 1fr); }
+  .ppcd-tiles { grid-template-columns: 1fr 1fr; }
+  .ppcd-controls { grid-template-columns: 1fr; gap: 10px; }
+}
+@container (max-width: 560px) {
+  .ppcd-title { font-size: 24px; }
+  .ppcd-card { padding: 13px; }
+  .ppcd-tiles { gap: 8px; }
+  .ppcd-tile { padding: 11px 12px; }
+  .ppcd-tile dd > b { font-size: 21px; }
+  .ppcd-line .ppcd-vs { display: block; }
+  .ppcd :is(tbody, tfoot) th { min-width: 116px; max-width: 150px; }
+  .ppcd th small { display: none; }
+  .ppcd-versus th small { display: block; }
+  .ppcd-duelhead, .ppcd-bout { grid-template-columns: minmax(0, 1fr) 84px minmax(0, 1fr); gap: 6px; }
+  .ppcd-duelhead .ppcd-logo { display: none; }
+  .ppcd-duelhead select { padding-left: 8px; padding-right: 24px; }
+  .ppcd-bout > div > b { flex-wrap: wrap; gap: 0 6px; }
+  .ppcd-hundreds > div { display: grid; gap: 4px; }
+  .ppcd-hundreds > div > span { display: flex; justify-content: space-between; align-items: baseline; }
+  .ppcd-counts li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .ppcd-pairs li { grid-template-columns: 84px minmax(0, 1fr); gap: 8px; }
+  .ppcd-times li { grid-template-columns: 98px minmax(0, 1fr) 34px; gap: 8px; }
+  .ppcd-funnels { grid-template-columns: 1fr 1fr; gap: 18px 14px; }
+  .ppcd-funnels small { display: grid; gap: 0; }
+  .ppcd-dot em { display: none; }
+  .ppcd-scores b { font-size: 11px; transform: rotate(-60deg) translateX(30%); height: 20px; }
+  .ppcd-scores { margin-top: 24px; }
+  .ppcd-many span:nth-child(odd) { visibility: hidden; }
+  .ppcd-tall { height: 190px; }
+  .ppcd-trend .ppcd-ticks b { font-size: 11px; }
+  .ppcd-changes li { grid-template-columns: 54px 17px minmax(0, 1fr) auto; margin: 0 -6px; padding: 8px 6px; }
+}
+@media (max-width: 640px) { .ppcd { padding: 14px 10px; } }
+@media print {
+  .ppcd { background: #fff; padding: 0; zoom: 0.82; }
+  .ppcd-bar, .ppcd-segment, .ppcd-search, .ppcd-more, .ppcd-dayline input { display: none !important; }
+  .ppcd-panel[hidden] { display: grid !important; }
+  .ppcd-panel { margin-top: 16px; break-before: page; }
+  .ppcd-bar + .ppcd-panel { break-before: auto; margin-top: 8px; }
+  .ppcd-print { display: block; font: 400 20px/1.3 Newsreader, Georgia, serif; break-after: avoid; }
+  .ppcd-chead .ppcd-name { display: none; }
+  .ppcd-card { break-inside: avoid; padding: 10px 0; }
+  .ppcd-scroll { overflow: visible; }
+  .ppcd table { font-size: 11px; }
+  .ppcd tr > :first-child { position: static; }
+  .ppcd * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<main><div class="ppcd" id="report"><noscript>This report needs JavaScript switched on to draw its charts.</noscript></div></main>
+<script>
+// The PPC report dashboard: one set of functions that turns the report data into HTML. The article renders it on the
+// server and mounts it in the browser; scripts/ppc-report/build-dashboard.mjs puts the same code inside the downloadable
+// file. Plain JavaScript with no imports, because that file has to work on its own.
+// Data shape: src/content/data/ppc-report-example.json. Every rate, share and change is worked out here from spend,
+// impressions, clicks, conversions and the client's own leads, so nobody can type in a rate that doesn't match.
+// Everything from "months" down to "reports" in that file is optional: a block with no data isn't drawn.
+
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (ch) => `&#${ch.charCodeAt(0)};`);
+const add = (list) => list.reduce((a, b) => a + b, 0);
+const div = (a, b) => (b && a != null ? a / b : null);
+/** The sum of the values that are there, or null when none is, so "not counted" never shows as 0. */
+const addKnown = (list) => (list.some((v) => v != null) ? add(list.map((v) => v ?? 0)) : null);
+const num = (n) => (n == null ? "n/a" : Math.round(n).toLocaleString("en-US"));
+/** Google splits one conversion over several ads, so halves are real. */
+const count = (n) => (n == null ? "n/a" : n.toLocaleString("en-US", { maximumFractionDigits: 1 }));
+const pct = (r, digits = 1) => (r == null ? "n/a" : `${(r * 100).toFixed(digits)}%`);
+const cap = (s) => s[0].toUpperCase() + s.slice(1);
+const RAW = ["spend", "impressions", "clicks", "conversions"];
+
+function moneyOf(data) {
+  const s = data.currency.symbol;
+  return (n) => (n == null ? "n/a" : n > 0 && n < 20 && !Number.isInteger(n) ? `${s}${n.toFixed(2)}` : `${s}${num(n)}`);
+}
+
+/** Adds up campaign rows for one month ("now" or "before"). */
+function sumRows(rows, when) {
+  const live = rows.map((r) => r[when]).filter(Boolean);
+  const t = { rows: live.length };
+  for (const k of RAW) t[k] = add(live.map((r) => r[k] || 0));
+  return rates(t);
+}
+function rates(r) {
+  return {
+    ...r,
+    ctr: div(r.clicks, r.impressions),
+    cpc: div(r.clicks ? r.spend : 0, r.clicks),
+    conversionRate: div(r.conversions, r.clicks),
+    costPerConversion: r.conversions ? r.spend / r.conversions : null,
+  };
+}
+
+/** Everything the dashboard shows for one channel, or for "all", in the month of the report. */
+function summarise(data, channel = "all") {
+  const channels = data.channels.filter((ch) => channel === "all" || ch.id === channel);
+  const ids = new Set(channels.map((ch) => ch.id));
+  const rows = data.campaigns.filter((r) => ids.has(r.channel));
+  const side = (when, crm) => {
+    const t = sumRows(rows, when);
+    const [leads, qualified, revenue] = ["leads", "qualified", "revenue"].map((k) => addKnown(channels.map((ch) => ch[crm]?.[k])));
+    return { ...t, leads, qualified, revenue, costPerLead: leads ? t.spend / leads : null, costPerQualified: qualified ? t.spend / qualified : null };
+  };
+  const byDay = (when, key) => {
+    const lists = channels.map((ch) => data.daily?.[when]?.[ch.id]?.[key] ?? []);
+    return Array.from({ length: Math.max(0, ...lists.map((l) => l.length)) }, (_, i) => add(lists.map((l) => l[i] ?? 0)));
+  };
+  const now = side("now", "crm");
+  const budget = add(channels.map((ch) => ch.budget ?? 0));
+  return {
+    channels,
+    rows: rows.filter((r) => r.now).sort((a, b) => b.now.spend - a.now.spend),
+    now,
+    before: side("before", "crmBefore"),
+    budget,
+    budgetUsed: div(now.spend, budget),
+    daily: { spend: byDay("now", "spend"), leads: byDay("now", "leads"), spendBefore: byDay("before", "spend"), leadsBefore: byDay("before", "leads") },
+  };
+}
+
+/** Every rate the page can show, from raw counts. */
+function derive(r) {
+  return {
+    ...r,
+    ...rates(r),
+    cpm: r.impressions ? (r.spend / r.impressions) * 1000 : null,
+    costPerLead: r.leads ? r.spend / r.leads : null,
+    costPerQualified: r.qualified ? r.spend / r.qualified : null,
+    leadRate: div(r.leads, r.clicks),
+    qualifiedRate: div(r.qualified, r.leads),
+    revenuePer: r.revenue == null ? null : div(r.revenue, r.spend),
+    budgetUsed: div(r.spend, r.budget),
+    sentRate: div(r.sent, r.opens),
+    reach: r.reach ?? (r.frequency ? Math.round(r.impressions / r.frequency) : null),
+    seen: div(r.impressions, r.reach),
+  };
+}
+
+/** Name, format and which way is good ("up", "down" or "none") for every number on the page. */
+function metricsOf(data) {
+  const money = moneyOf(data);
+  const cents = (n) => (n == null ? "n/a" : n < 100 ? `${data.currency.symbol}${n.toFixed(2)}` : money(n));
+  const { one, many } = data.result;
+  const rate = (r) => pct(r, r != null && r < 0.1 ? 2 : 1);
+  const times = (n) => (n == null ? "n/a" : n.toFixed(1));
+  const whole = (n) => (n == null ? "n/a" : `${n}%`);
+  return {
+    spend: ["Spend", money, "none"],
+    impressions: ["Impressions", num, "none"],
+    clicks: ["Clicks", num, "up"],
+    ctr: ["Click-through rate", rate, "up"],
+    cpc: ["Cost per click", cents, "down"],
+    cpm: ["Cost per 1,000 impressions", cents, "none"],
+    leads: [cap(many), num, "up"],
+    leadRate: [`Clicks that became ${many}`, rate, "up"],
+    costPerLead: [`Cost per ${one}`, money, "down"],
+    qualified: [`Qualified ${many}`, num, "up"],
+    qualifiedRate: [`${cap(many)} that qualified`, (r) => pct(r, 0), "up"],
+    costPerQualified: [`Cost per qualified ${one}`, money, "down"],
+    revenue: ["Revenue", money, "up"],
+    revenuePer: [`Revenue per ${data.currency.symbol}1`, cents, "up"],
+    budgetUsed: ["Budget used", pct, "none"],
+    conversions: ["Platform conversions", count, "up"],
+    conversionRate: ["Conversion rate", rate, "up"],
+    costPerConversion: ["Cost per conversion", money, "down"],
+    frequency: ["Frequency", times, "down"],
+    reach: ["People reached", num, "none"],
+    seen: ["Times seen by each person", times, "none"],
+    opens: ["Opened", num, "none"],
+    sent: ["Sent", num, "up"],
+    sentRate: ["Opened forms that were sent", (r) => pct(r, 0), "up"],
+    quality: ["Quality Score", num, "up"],
+    impressionShare: ["Impression share", whole, "none"],
+    overlap: ["Shown when you were", whole, "none"],
+    above: ["Shown above you", whole, "none"],
+    topOfPage: ["Top of the page", whole, "none"],
+    outranking: ["You ranked higher, or they didn't show", whole, "none"],
+  };
+}
+const TEXTS = { campaign: "Campaign", status: "Status", match: "Match type", strength: "Ad strength", format: "Format", expectedCtr: "Expected click-through rate", adRelevance: "Ad relevance", landingPage: "Landing page" };
+const TONES = { Added: "good", Excluded: "", "Not added": "watch", Excellent: "good", Good: "good", Average: "", Poor: "bad", "Above average": "good", "Below average": "bad" };
+const VERDICTS = { keep: ["✓", "Keep"], fix: ["!", "Fix"], watch: ["◔", "Watch"], early: ["…", "Too early"] };
+
+// --- The period and what it's compared with: one choice for the whole page ---
+const monthName = (iso, long = true) => new Date(`${iso}-01T00:00:00Z`).toLocaleDateString("en-GB", { month: long ? "long" : "short", year: "numeric", timeZone: "UTC" });
+const LENGTH = { month: 1, quarter: 3, year: 12 };
+function periodsOf(data, st) {
+  const names = data.months?.names ?? [];
+  const n = names.length;
+  const periods = [["month", data.period.name]];
+  if (n >= 3) periods.push(["quarter", "Last 3 months"]);
+  if (n >= 12) periods.push(["year", "Last 12 months"]);
+  const period = periods.some(([id]) => id === st.period) ? st.period : "month";
+  const len = LENGTH[period];
+  const range = (from, to) => (from === to ? monthName(names[from]) : `${monthName(names[from])} to ${monthName(names[to])}`);
+  const compares = [];
+  if (period === "month") compares.push(["before", data.before.name, data.before.short]);
+  else if (period === "quarter" && n >= 6) compares.push(["before", range(n - 6, n - 4), "the 3 months before"]);
+  if (period === "year" ? n >= 24 : n >= 12 + len) compares.push(["year", range(n - 12 - len, n - 13), period === "year" ? "the year before" : "a year ago"]);
+  compares.push(["none", "Nothing", ""]);
+  const compare = compares.find(([id]) => id === st.compare) ?? compares[0];
+  return { names, periods, period, compares, compare: compare[0], vs: compare[2], vsLong: compare[1], label: period === "month" ? data.period.name : range(n - len, n - 1), len };
+}
+
+/** Raw counts for some channels in the chosen period, and in the one it's compared with. */
+function numbers(data, st, ids) {
+  const p = periodsOf(data, st);
+  const n = p.names.length;
+  const KEYS = [...RAW, "leads", "qualified", "revenue", "budget"];
+  const slice = (from, to) => {
+    if (from < 0 || !ids.some((id) => data.months?.[id]?.spend?.slice(from, to).some((v) => v != null))) return null;
+    return derive(Object.fromEntries(KEYS.map((k) => [k, addKnown(ids.flatMap((id) => data.months?.[id]?.[k]?.slice(from, to) ?? [null]))])));
+  };
+  const month = (when) => {
+    const mine = data.campaigns.filter((r) => ids.includes(r.channel));
+    if (!mine.some((r) => r[when])) return null;
+    const channels = data.channels.filter((ch) => ids.includes(ch.id));
+    const t = sumRows(mine, when);
+    for (const k of ["leads", "qualified", "revenue"]) t[k] = addKnown(channels.map((ch) => ch[when === "now" ? "crm" : "crmBefore"]?.[k]));
+    t.budget = when === "now" ? addKnown(channels.map((ch) => ch.budget)) : addKnown(ids.map((id) => data.months?.[id]?.budget?.[n - 2]));
+    return derive(t);
+  };
+  const back = p.compare === "year" ? 12 : p.len;
+  return {
+    now: p.period === "month" ? month("now") ?? derive({ spend: 0, impressions: 0, clicks: 0, conversions: 0, leads: null, qualified: null, budget: null }) : slice(n - p.len, n),
+    before: p.compare === "none" ? null : p.period === "month" && p.compare === "before" ? month("before") : slice(n - back - p.len, n - back),
+  };
+}
+const idsOf = (data, channel) => (channel === "all" ? data.channels.map((ch) => ch.id) : [channel]);
+/** One point per month for a metric, oldest first. */
+function byMonth(data, ids, key, from, to) {
+  if (!data.months) return [];
+  return data.months.names.slice(from, to).map((_, i) => {
+    const raw = Object.fromEntries([...RAW, "leads", "qualified", "revenue", "budget"].map((k) => [k, addKnown(ids.map((id) => data.months[id]?.[k]?.slice(from, to)[i] ?? null))]));
+    return raw.spend == null ? null : derive(raw)[key];
+  });
+}
+/** One point per day, or per whole week counted back from the last day, so no point covers only a day or two. */
+function byDay(data, ids, when, key, size = 1) {
+  const lists = Object.fromEntries([...RAW, "leads", "qualified"].map((k) => [k, ids.map((id) => data.daily?.[when]?.[id]?.[k] ?? []).filter((l) => l.length)]));
+  const days = Math.max(0, ...lists.spend.map((l) => l.length));
+  const skip = days % size;
+  return Array.from({ length: Math.floor(days / size) }, (_, i) => {
+    const at = (k) => (lists[k].length ? add(lists[k].flatMap((l) => l.slice(skip + i * size, skip + i * size + size))) : null);
+    return derive(Object.fromEntries(Object.keys(lists).map((k) => [k, at(k)])))[key];
+  });
+}
+
+// --- Small pieces ---
+function change(now, before, good, vs = "") {
+  if (now == null) return "";
+  if (before == null) return `<span class="ppcd-delta">New</span>`;
+  if (!before) return `<span class="ppcd-delta${now && good === "up" ? " ppcd-good" : ""}">${now ? "▲ from 0" : "No change"}</span>`;
+  const r = now / before - 1;
+  const flat = Math.abs(r) < 0.0005;
+  const tone = Math.abs(r) < 0.005 || good === "none" ? "" : r > 0 === (good === "up") ? " ppcd-good" : " ppcd-bad";
+  const word = flat ? "No change" : `${r > 0 ? "▲" : "▼"} ${Math.abs(r * 100).toFixed(1)}%`;
+  const say = tone === " ppcd-good" ? ", better" : tone === " ppcd-bad" ? ", worse" : "";
+  return `<span class="ppcd-delta${tone}">${word}<span class="ppcd-sr">${flat ? "" : r > 0 ? " up" : " down"}${say}</span></span>${vs ? ` <span class="ppcd-vs">${vs}</span>` : ""}`;
+}
+const logo = (ch, logos) =>
+  logos?.[ch.id]
+    ? `<img class="ppcd-logo" src="${logos[ch.id]}" alt="" width="18" height="18">`
+    : `<span class="ppcd-logo ppcd-letter" aria-hidden="true">${esc(ch.name[0])}</span>`;
+const COLORS = ["google", "microsoft", "meta", "linkedin", "reddit"];
+/** One steady colour per channel. A platform that isn't one of the five takes a free one, in the order of the report. */
+function colorOf(data, id) {
+  if (id === "all") return "var(--ppcd-all)";
+  if (COLORS.includes(id)) return `var(--ppcd-${id})`;
+  const free = COLORS.filter((c) => !data.channels.some((ch) => ch.id === c));
+  const at = data.channels.filter((ch) => !COLORS.includes(ch.id)).findIndex((ch) => ch.id === id);
+  return free[at] ? `var(--ppcd-${free[at]})` : "var(--ppcd-other)";
+}
+const paint = (data, id) => `style="--c:${colorOf(data, id)}"`;
+const named = (ch, logos, short) => `<span class="ppcd-name">${logo(ch, logos)}<span>${esc(short ? ch.name.replace(/ Ads$/, "") : ch.name)}</span></span>`;
+const key = (data, ch, logos) => `<span class="ppcd-key"><i ${paint(data, ch.id)}></i>${logo(ch, logos)}${esc(ch.name)}</span>`;
+const tip = (title, lines) => `data-tip="${esc([title, ...lines.map(([k, v]) => `${v}\t${k}`)].join("\n"))}"`;
+const card = (title, body, { sub = "", side = "", cls = "", note = "" } = {}) =>
+  `<section class="ppcd-card ${cls}"><header><h4>${title}</h4>${sub ? `<span class="ppcd-sub">${sub}</span>` : ""}${side ? `<div class="ppcd-side">${side}</div>` : ""}</header>${body}${note ? `<p class="ppcd-note">${note}</p>` : ""}</section>`;
+const select = (id, label, options, value, wide = "") =>
+  `<label class="ppcd-select${wide}"><span class="ppcd-sr">${esc(label)}</span><select id="ppcd-${id}" data-set="${id}">${options.map(([v, name]) => `<option value="${esc(v)}"${v === value ? " selected" : ""}>${esc(name)}</option>`).join("")}</select></label>`;
+const segment = (set, label, options, value) =>
+  `<div class="ppcd-segment" role="group" aria-label="${esc(label)}">${options.map(([v, name]) => `<button type="button" id="ppcd-${set}-${esc(String(v).replace(/\W+/g, "-"))}" data-set="${esc(set)}" data-value="${esc(v)}" aria-pressed="${v === value}">${esc(name)}</button>`).join("")}</div>`;
+/** "November 2026 only", on a block that has one month of data while the page shows more. */
+const only = (data, st) => (periodsOf(data, st).period === "month" ? "" : `<span class="ppcd-only">${esc(data.period.name)} only</span>`);
+
+// --- Charts. SVG for the lines, HTML for everything with words in it, so the words never stretch. ---
+/** The top of an axis. Counts get an even one, so the line halfway up is a whole number too. */
+const niceTop = (max, counted = false) => {
+  const step = 10 ** Math.floor(Math.log10(max || 1));
+  return [1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10, 20].map((m) => m * step).find((v) => v >= max * 0.999 && (!counted || v % 2 === 0)) ?? max;
+};
+const short = (fmt, v) => (v >= 10000 ? fmt(v / 1000).replace(/\.00$/, "") + "K" : fmt(v));
+const axis = (top, fmt) => `<div class="ppcd-axis" aria-hidden="true">${[0, 0.5, 1].map((f) => `<span style="bottom:${f * 100}%">${top * f === 0 ? fmt(0).replace(/0\.00%?/, (m) => (m.endsWith("%") ? "0%" : "0")) : short(fmt, top * f)}</span>`).join("")}</div>`;
+/** A line that leaves a gap where there's no value. */
+const path = (values, top, inset = 0.5) => {
+  let pen = "M";
+  return values
+    .map((v, i) => {
+      if (v == null) return (pen = "M"), "";
+      const out = `${pen}${(((i + inset) / (values.length - 1 + 2 * inset || 1)) * 100).toFixed(2)} ${(100 - (v / top) * 100).toFixed(2)}`;
+      pen = "L";
+      return out;
+    })
+    .join("");
+};
+const xOf = (i, n) => ((i + 0.5) / n) * 100;
+const svg = (inner) => `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${inner}</svg>`;
+const hits = (n, tips) => `<div class="ppcd-hits">${Array.from({ length: n }, (_, i) => `<i ${tips(i)}></i>`).join("")}</div>`;
+const ticks = (labels, every) => `<div class="ppcd-ticks${every === 1 && labels.length > 7 ? " ppcd-many" : ""}" aria-hidden="true">${labels.map((l, i) => `<span>${i % every === 0 ? `<b>${esc(l)}</b>` : ""}</span>`).join("")}</div>`;
+const plot = (label, body, cls = "") => `<div class="ppcd-plot ${cls}" tabindex="0" role="group" aria-label="${esc(label)}. Use the left and right arrow keys to read each point." data-plot>${body}<div class="ppcd-tip" role="status" hidden></div></div>`;
+
+function spark(values) {
+  const known = values.filter((v) => v != null);
+  if (known.length < 3) return "";
+  const [min, max] = [Math.min(...known), Math.max(...known)];
+  const flat = values.map((v) => (v == null ? null : max === min ? 0.5 : 0.08 + ((v - min) / (max - min)) * 0.84));
+  const last = flat.length - 1;
+  return `<span class="ppcd-spark" aria-hidden="true">${svg(`<path d="${path(flat, 1, 0.2)}"/>`)}${flat[last] == null ? "" : `<i style="left:${((last + 0.2) / (last + 0.4)) * 100}%;bottom:${flat[last] * 100}%"></i>`}</span>`;
+}
+
+function tiles(data, st, channel) {
+  const M = metricsOf(data);
+  const ids = idsOf(data, channel);
+  const p = periodsOf(data, st);
+  const { now, before } = numbers(data, st, ids);
+  if (!now) return "";
+  const t = (channel === "all" && p.period === "month" && data.targets) || {};
+  const goal = { leads: t.leads, costPerLead: channel === "all" ? data.targets?.costPerLead : null, qualified: t.qualified };
+  // Eight tiles. A channel without leads or a budget shows the platform's own numbers in those places. Conversions from
+  // several platforms are never added up: two of them can claim the same lead.
+  const summed = ids.length > 1 ? ["conversions", "costPerConversion", "conversionRate"] : [];
+  const keys = ["spend", "leads", "costPerLead", "revenue", "revenuePer", "qualified", "costPerQualified", "clicks", "ctr", "budgetUsed", "conversions", "costPerConversion", "cpc", "conversionRate", "impressions", "cpm"].filter((k) => now[k] != null && !summed.includes(k)).slice(0, 8);
+  const n = p.names.length;
+  return `<dl class="ppcd-tiles">${keys
+    .map((k) => {
+      const [label, fmt, way] = M[k];
+      const good = k === "ctr" && ids.length > 1 ? "none" : way; // The mix of channels moves it, not the ads.
+      const line = n >= 12 ? byMonth(data, ids, k, n - 12, n) : k === "budgetUsed" ? [] : byDay(data, ids, "now", k, 7).slice(0, 4);
+      const under = k === "budgetUsed" ? `of ${M.spend[1](now.budget)}` : goal[k] ? `Target ${fmt(goal[k])}` : "";
+      const met = !goal[k] || k === "budgetUsed" ? "" : (good === "down" ? Math.round(now[k]) <= goal[k] : now[k] >= goal[k]) ? "Target met" : "Missed";
+      const vs = before?.[k] != null && k !== "budgetUsed" ? `vs ${fmt(before[k])}` : "";
+      return `<div class="ppcd-tile"><dt>${esc(label)}</dt><dd><b>${fmt(now[k])}</b>${k === "budgetUsed" || p.compare === "none" ? "" : `<span class="ppcd-line">${change(now[k], before?.[k], good, vs)}</span>`}${under ? `<span class="ppcd-goal${met === "Missed" ? " ppcd-missed" : ""}">${under}${met ? `<em>${met}</em>` : ""}</span>` : ""}${spark(line)}</dd></div>`;
+    })
+    .join("")}</dl>`;
+}
+
+/** The trend chart: two metrics you pick, one above the other on the same days, so there's never a second scale. */
+function trend(data, st, channel) {
+  const M = metricsOf(data);
+  const ids = idsOf(data, channel);
+  const p = periodsOf(data, st);
+  const n = p.names.length;
+  const daily = p.period === "month" && byDay(data, ids, "now", "spend").length > 0;
+  const grains = [...(daily ? [["day", "Day"], ["week", "Week"]] : []), ...(n >= 3 ? [["month", "Month"]] : [])];
+  if (!grains.length) return "";
+  // A line of ones and zeros says nothing, so a small channel opens by week.
+  const small = add(byDay(data, ids, "now", numbers(data, st, ids).now?.leads == null ? "conversions" : "leads")) < 60;
+  const grain = grains.some(([id]) => id === st.grain) ? st.grain : daily && small ? "week" : grains[0][0];
+  const size = grain === "week" ? 7 : 1;
+  const len = p.period === "month" ? Math.min(12, n) : Math.max(p.len, 3);
+  const backBy = p.compare === "year" || (p.period === "month" && grain === "month") ? 12 : p.len;
+  // Weekends sell less, so each day is held against the same weekday of the month before.
+  const [y, m] = data.period.start.split("-").map(Number);
+  const weekday = (...d) => new Date(Date.UTC(...d)).getUTCDay();
+  const shift = grain === "day" ? (weekday(y, m - 1, 1) - weekday(y, m - 2, 1) + 7) % 7 : 0;
+  const series = (k) => (grain === "month" ? byMonth(data, ids, k, n - len, n) : byDay(data, ids, "now", k, size));
+  const ghost = (k) => {
+    if (p.compare === "none") return [];
+    if (grain === "month") return n - len - backBy >= 0 ? byMonth(data, ids, k, n - len - backBy, n - backBy) : [];
+    return p.compare === "before" ? byDay(data, ids, "before", k, size).slice(shift) : [];
+  };
+  const options = ["spend", "leads", "costPerLead", "qualified", "costPerQualified", "clicks", "ctr", "cpc", "impressions", "conversions"].filter((k) => series(k).some((v) => v != null));
+  const a = options.includes(st.a1) ? st.a1 : options[0];
+  const b = options.includes(st.a2) && st.a2 !== a ? st.a2 : options.find((k) => k !== a && k === "leads") ?? options.find((k) => k !== a);
+  const count = series(a).length;
+  const start = new Date(`${data.period.start}T00:00:00Z`);
+  const date = (i, opts) => new Date(start.getTime() + i * 864e5).toLocaleDateString("en-GB", { timeZone: "UTC", ...opts });
+  const skip = (data.daily?.now?.[ids[0]]?.spend?.length ?? 0) % 7;
+  const labels = Array.from({ length: count }, (_, i) =>
+    grain === "month" ? monthName(p.names[n - len + i], false).replace(/ \d+/, (y) => (i === 0 || p.names[n - len + i].endsWith("-01") ? y : "")) : grain === "week" ? `${skip + i * 7 + 1} to ${skip + i * 7 + 7}` : String(i + 1));
+  const heads = Array.from({ length: count }, (_, i) => (grain === "month" ? monthName(p.names[n - len + i]) : grain === "week" ? `${labels[i]} ${data.period.short}` : date(i, { weekday: "short", day: "numeric", month: "short" })));
+  const old = grain === "month" ? (backBy === 12 ? "a year before" : "the 3 months before") : grain === "day" ? `${data.before.short}, same weekday` : data.before.short;
+  const mark = data.period.mark;
+  const panel = (k, slot) => {
+    const [, fmt] = M[k];
+    const now = series(k);
+    const was = ghost(k).slice(0, count);
+    const top = niceTop(Math.max(...now.map((v) => v ?? 0), ...was.map((v) => v ?? 0)), fmt === num);
+    const pad = [...was, ...Array(Math.max(0, count - was.length)).fill(null)];
+    const dots = count <= 12 ? now.map((v, i) => (v == null ? "" : `<b style="left:${xOf(i, count)}%;bottom:${(v / top) * 100}%"></b>`)).join("") : "";
+    return `<div class="ppcd-panelhead">${select(slot, slot === "a1" ? "First metric" : "Second metric", options.filter((o) => o !== (slot === "a1" ? b : a)).map((o) => [o, M[o][0]]), k)}${was.some((v) => v != null) ? `<span class="ppcd-key"><u></u>${esc(cap(old))}</span>` : ""}</div>
+<div class="ppcd-area" ${paint(data, channel)}>${axis(top, fmt)}<div class="ppcd-field">${mark && grain === "day" ? `<div class="ppcd-mark" style="left:${((mark.from - 1) / count) * 100}%;width:${((mark.to - mark.from + 1) / count) * 100}%">${slot === "a1" ? `<span>${esc(mark.name)}</span>` : ""}</div>` : ""}${svg(`${was.some((v) => v != null) ? `<path class="ppcd-ghost" d="${path(pad, top)}"/>` : ""}<path class="ppcd-stroke" d="${path(now, top)}"/>`)}${dots}</div></div>`;
+  };
+  const tips = (i) =>
+    tip(heads[i], [a, b].filter(Boolean).flatMap((k) => {
+      const was = ghost(k)[i];
+      return [[M[k][0], series(k)[i] == null ? "none" : M[k][1](series(k)[i])], ...(was == null ? [] : [[old, M[k][1](was)]])];
+    }));
+  const pair = [a, b].filter(Boolean);
+  return card("Trend", plot(`${pair.map((k) => M[k][0]).join(" and ")} by ${grain}`, `${pair.map((k, i) => panel(k, i ? "a2" : "a1")).join("")}${ticks(labels, grain === "day" ? 7 : count > 6 && grain === "month" ? 2 : 1)}${hits(count, tips)}`, "ppcd-trend"), {
+    sub: grain === "month" ? `${count} months` : `${esc(data.period.name)}${grain === "week" ? `, whole weeks from the ${skip + 1}${["st", "nd", "rd"][skip] ?? "th"}` : ""}`,
+    side: grains.length > 1 ? segment("grain", "Show by", grains, grain) : "",
+    cls: "ppcd-trendcard",
+  });
+}
+
+/** Spend by channel over 12 months, stacked. */
+function stacked(data, logos) {
+  const n = data.months?.names?.length ?? 0;
+  if (n < 3 || data.channels.length < 2) return "";
+  const money = moneyOf(data);
+  const from = Math.max(0, n - 12);
+  const lines = data.channels.map((ch) => ({ ch, v: byMonth(data, [ch.id], "spend", from, n) }));
+  const totals = lines[0].v.map((_, i) => add(lines.map((l) => l.v[i] ?? 0)));
+  const top = niceTop(Math.max(...totals));
+  const labels = data.months.names.slice(from);
+  return card(`Spend by channel, ${n - from} months`, `<div class="ppcd-keys">${data.channels.map((ch) => key(data, ch, logos)).join("")}</div>${plot("Spend by channel by month", `<div class="ppcd-area ppcd-tall">${axis(top, money)}<div class="ppcd-field ppcd-cols">${totals
+    .map((t, i) => `<div style="height:${(t / top) * 100}%">${[...lines].reverse().map((l) => (l.v[i] ? `<i style="--c:${colorOf(data, l.ch.id)};flex:${l.v[i]} 0 0"></i>` : "")).join("")}</div>`)
+    .join("")}</div></div>${ticks(labels.map((m) => monthName(m, false).slice(0, 3)), 1)}${hits(totals.length, (i) => tip(monthName(labels[i]), [...lines.filter((l) => l.v[i]).map((l) => [l.ch.name, money(l.v[i])]), ["Total", money(totals[i])]]))}`)}`);
+}
+
+// --- Tables ---
+/** cols: { id, label, html(row), value(row), text }. A click on a heading sorts. */
+function grid(st, id, cols, rows, { total, top, search, cls = "" } = {}) {
+  const [by, dir] = st.sort?.[id] ?? [];
+  const col = cols.find((c) => c.id === by);
+  const sorted = col
+    ? [...rows].sort((a, b) => {
+        const [x, y] = [col.value(a), col.value(b)];
+        if (x == null || y == null) return (x == null) - (y == null);
+        return (typeof x === "string" ? x.localeCompare(y) : x - y) * dir;
+      })
+    : rows;
+  const open = st.open?.[id];
+  const cell = (c, r, i) => (i ? `<td${c.text ? ' class="ppcd-text"' : ""}>${c.html(r)}</td>` : `<th scope="row">${c.html(r)}</th>`);
+  return `${search ? `<label class="ppcd-search"><span class="ppcd-sr">Find in this table</span><input type="search" id="ppcd-find-${id}" data-find="${id}" placeholder="Find a search term"></label>` : ""}
+<div class="ppcd-scroll" tabindex="0" role="region" aria-label="Table"><table class="${cls}" id="ppcd-grid-${id}"><thead><tr>${cols
+    .map((c, i) => `<th scope="col"${c.text ? ' class="ppcd-text"' : ""} aria-sort="${c.id === by ? (dir > 0 ? "ascending" : "descending") : "none"}"><button type="button" id="ppcd-sort-${id}-${c.id}" data-sort="${id}" data-by="${c.id}" data-first="${c.text || !i ? 1 : -1}">${c.label}<span aria-hidden="true">${c.id === by ? (dir > 0 ? " ▲" : " ▼") : ""}</span></button></th>`)
+    .join("")}</tr></thead><tbody>${sorted.map((r, n) => `<tr${top && n >= top ? ` data-more${open ? "" : " hidden"}` : ""}${search ? ` data-text="${esc(String(r.name).toLowerCase())}"` : ""}>${cols.map((c, i) => cell(c, r, i)).join("")}</tr>`).join("")}</tbody>${total ? `<tfoot><tr>${cols.map((c, i) => cell(c, total, i)).join("")}</tr></tfoot>` : ""}</table></div>${search ? `<p class="ppcd-note" data-none="${id}" hidden>Nothing in this table matches.</p>` : ""}${top && rows.length > top ? `<button type="button" class="ppcd-more" id="ppcd-open-${id}" data-open="${id}">${open ? "Show fewer" : `Show all ${rows.length}`}</button>` : ""}`;
+}
+const bar = (share, cls = "") => `<span class="ppcd-mini ${cls}" aria-hidden="true"><i style="width:${Math.max(0, Math.min(1, share || 0)) * 100}%"></i></span>`;
+const tag = (word, tone = "") => `<span class="ppcd-tag${tone ? ` ppcd-t-${tone}` : ""}">${esc(word)}</span>`;
+
+function campaignGrid(data, st, logos, channel) {
+  const M = metricsOf(data);
+  const p = periodsOf(data, st);
+  const vsBefore = p.period === "month" && p.compare === "before";
+  const by = Object.fromEntries(data.channels.map((ch) => [ch.id, ch]));
+  const live = data.campaigns.filter((r) => r.now && (channel === "all" || r.channel === channel)).sort((a, b) => b.now.spend - a.now.spend);
+  const rows = live.map((r) => ({ r, now: derive({ ...r.now, ...r.crm }), before: r.before && derive({ ...r.before, ...r.crmBefore }) }));
+  const has = (k) => rows.some((x) => x.now[k] != null);
+  const keys = ["spend", ...(channel === "all" ? [] : ["impressions"]), "clicks", "ctr", "cpc", ...(channel === "meta" ? ["frequency", "reach"] : []), "conversions", "costPerConversion", "leads", "costPerLead", "qualified", "costPerQualified"].filter(has);
+  if (channel === "all") keys.splice(0, keys.length, ...["spend", "clicks", "cpc", "leads", "costPerLead", "qualified", "costPerQualified", ...(has("leads") ? [] : ["conversions", "costPerConversion"])].filter(has));
+  const most = Math.max(...rows.map((x) => x.now.spend));
+  const cols = [
+    { id: "name", label: "Campaign", value: (x) => x.r.short ?? x.r.name, html: (x) => (x.total ? "Total" : `<span class="ppcd-name">${channel === "all" ? logo(by[x.r.channel], logos) : ""}<span title="${esc(x.r.name)}">${esc(x.r.short ?? x.r.name)}<small>${esc(x.r.line ?? x.r.reason)}</small></span></span>`) },
+    { id: "verdict", label: "Verdict", text: true, value: (x) => x.r.verdict, html: (x) => { if (x.total) return ""; const [icon, word] = VERDICTS[x.r.verdict] ?? VERDICTS.watch; return `<span class="ppcd-verdict ppcd-v-${esc(x.r.verdict)}"><i aria-hidden="true">${icon}</i>${word}</span>`; } },
+    ...keys.map((k) => ({
+      id: k,
+      label: esc(M[k][0]),
+      value: (x) => x.now[k],
+      html: (x) => `${x.now[k] == null ? (x.total ? "" : "none") : M[k][1](x.now[k])}${k === "spend" && !x.total ? `<span ${paint(data, x.r.channel)}>${bar(x.now.spend / most)}</span>` : ""}${vsBefore && x.now[k] != null && !x.total ? `<small>${change(x.now[k], x.before?.[k], M[k][2])}</small>` : ""}`,
+    })),
+  ];
+  const sum = channel === "all" ? null : derive({ ...Object.fromEntries([...RAW, "leads", "qualified"].map((k) => [k, addKnown(rows.map((x) => x.now[k]))])) });
+  return card(channel === "all" ? "Every campaign" : "Campaigns", grid(st, `campaigns-${channel}`, cols, rows, { total: rows.length > 1 && sum ? { total: true, r: {}, now: sum } : null }), {
+    sub: vsBefore ? `Change vs ${esc(data.before.short)}` : "",
+    side: only(data, st),
+  });
+}
+
+// --- Overview ---
+function changed(data, st, logos) {
+  const M = metricsOf(data);
+  const by = Object.fromEntries(data.channels.map((ch) => [ch.id, ch]));
+  const find = (c) => {
+    const r = c.campaign && data.campaigns.find((x) => x.short === c.campaign || x.name === c.campaign);
+    if (r) return { ch: by[r.channel], name: r.short ?? r.name, now: r.now && derive({ ...r.now, ...r.crm }), before: r.before && derive({ ...r.before, ...r.crmBefore }) };
+    if (!by[c.channel]) return null;
+    return { ch: by[c.channel], name: by[c.channel].name, ...numbers(data, { period: "month", compare: "before" }, [c.channel]) };
+  };
+  // Without a list, the page picks them: a new campaign first, then the biggest moves in what a lead or a conversion costs.
+  const pick = () => {
+    const k = data.channels.every((ch) => ch.crm?.leads != null) ? "costPerLead" : "costPerConversion";
+    const fresh = data.campaigns.filter((r) => r.now && !r.before).slice(0, 1).map((r) => ({ campaign: r.name, metric: "spend" }));
+    const moves = data.channels.map((ch) => ({ channel: ch.id, metric: k })).map((c) => [c, find(c)]).filter(([, x]) => x?.now?.[k] && x.before?.[k]).sort(([, x], [, y]) => Math.abs(Math.log(y.now[k] / y.before[k])) - Math.abs(Math.log(x.now[k] / x.before[k])));
+    return [...moves.slice(0, 5 - fresh.length).map(([c]) => c), ...fresh];
+  };
+  const rows = (data.changes ?? pick()).map((c) => ({ ...c, ...find(c) })).filter((c) => c.now?.[c.metric] != null).slice(0, 5);
+  if (!rows.length) return "";
+  return card("What changed", `<ul class="ppcd-changes">${rows
+    .map((c) => {
+      const [label, fmt, good] = M[c.metric];
+      const [now, was] = [c.now[c.metric], c.before?.[c.metric]];
+      const up = now > was;
+      const tone = was == null ? ["New", "new"] : good === "none" || fmt(now) === fmt(was) ? [fmt(now) === fmt(was) ? "Same" : up ? "Up" : "Down", ""] : up === (good === "up") ? ["Better", "good"] : ["Worse", "bad"];
+      return `<li>${tag(tone[0], tone[1])}${logo(c.ch, logos)}<span class="ppcd-what"><b>${esc(c.name)}</b> <span>${esc(label.toLowerCase())}</span></span><span class="ppcd-move">${was == null ? "" : `<s>${fmt(was)}</s><span aria-hidden="true">→</span><span class="ppcd-sr"> to </span>`}<b>${fmt(now)}</b></span></li>`;
+    })
+    .join("")}</ul>`, { sub: `vs ${esc(data.before.short)}`, side: only(data, st) });
+}
+function ask(data, why) {
+  if (!data.notes?.ask && !data.text?.ask) return "";
+  return `<p class="ppcd-ask"><b>${data.notes?.ask ? `${esc(data.notes.askTitle ?? "To approve")}${data.notes.askBy ? ` by ${esc(data.notes.askBy)}` : ""}` : "To approve"}</b><span>${esc(data.notes?.ask ?? data.text.ask)}${why && data.notes?.askWhy ? `. ${esc(data.notes.askWhy)}` : ""}</span></p>`;
+}
+function channelStrip(data, st, logos) {
+  if (data.channels.length < 2) return "";
+  const M = metricsOf(data);
+  const rows = data.channels.map((ch) => ({ ch, ...numbers(data, st, [ch.id]) })).filter((x) => x.now);
+  const all = numbers(data, st, idsOf(data, "all")).now;
+  const hasLeads = all.leads != null;
+  const keys = (hasLeads ? ["leads", "costPerLead", "qualified", "costPerQualified"] : ["conversions", "costPerConversion", "ctr", "cpc"]).filter((k) => all[k] != null);
+  const n = data.months?.names?.length ?? 0;
+  const cols = [
+    { id: "name", label: "Channel", value: (x) => x.ch.name, html: (x) => `<button type="button" class="ppcd-go" data-view="${esc(x.ch.id)}">${named(x.ch, logos)}<span aria-hidden="true">›</span></button>` },
+    { id: "spend", label: "Spend", value: (x) => x.now.spend, html: (x) => `${M.spend[1](x.now.spend)}<span ${paint(data, x.ch.id)}>${bar(div(x.now.spend, Math.max(...rows.map((r) => r.now.spend))))}</span>` },
+    { id: "share", label: "Share of spend", value: (x) => x.now.spend, html: (x) => pct(div(x.now.spend, all.spend), 0) },
+    ...keys.map((k) => ({ id: k, label: esc(M[k][0]), value: (x) => x.now[k], html: (x) => `${x.now[k] == null ? "none" : M[k][1](x.now[k])}${st.compare === "none" ? "" : `<small>${change(x.now[k], x.before?.[k], M[k][2])}</small>`}` })),
+    ...(n >= 12 ? [{ id: "line", label: `${M[keys[1]][0]}, 12 months`, value: (x) => x.now[keys[1]], html: (x) => `<span ${paint(data, x.ch.id)}>${spark(byMonth(data, [x.ch.id], keys[1], n - 12, n))}</span>` }] : []),
+  ];
+  return card("Channels", grid(st, "strip", cols, rows), { sub: hasLeads ? "" : `Each platform's own count` });
+}
+function overview(data, st, logos) {
+  return `${tiles(data, st, "all")}
+<div class="ppcd-row ppcd-wide-left">${trend(data, st, "all")}<div class="ppcd-stackup">${changed(data, st, logos)}${ask(data)}</div></div>
+${channelStrip(data, st, logos)}
+${stacked(data, logos)}`;
+}
+
+// --- Compare channels ---
+/** Brand search catches people who already know the client, so what a lead costs is also shown without it. */
+const isBrand = (c) => /\bbrand\b/i.test(c.type ?? c.name) && !/non-?\s?brand/i.test(c.type ?? c.name);
+function withoutBrand(data, st, ch) {
+  const rows = data.campaigns.filter((c) => c.channel === ch.id);
+  if (!rows.some(isBrand)) return numbers(data, st, [ch.id]);
+  if (periodsOf(data, st).period !== "month" || rows.some((c) => c.now && !c.crm)) return null;
+  const side = (when, crm) => {
+    const live = rows.filter((c) => !isBrand(c) && c[when] && c[crm]);
+    return live.length ? derive(Object.fromEntries([...RAW, "leads", "qualified"].map((k) => [k, addKnown(live.map((c) => ({ ...c[when], ...c[crm] })[k]))]))) : null;
+  };
+  return { now: side("now", "crm"), before: st.compare === "before" ? side("before", "crmBefore") : null };
+}
+const hasBrand = (data) => data.campaigns.some((c) => c.now && isBrand(c));
+const FAIR = ["leadRate", "costPerLead", "qualifiedRate", "costPerQualified"];
+function compareTable(data, st, logos) {
+  const M = metricsOf(data);
+  const rows = data.channels.map((ch) => ({ ch, ...numbers(data, st, [ch.id]) }));
+  const all = numbers(data, st, idsOf(data, "all"));
+  const plain = hasBrand(data) ? data.channels.map((ch) => withoutBrand(data, st, ch)) : null;
+  const showPlain = plain?.every(Boolean);
+  const keys = ["spend", "impressions", "clicks", "ctr", "cpc", "cpm", "leads", "leadRate", "costPerLead", "qualified", "qualifiedRate", "costPerQualified", "revenue", "revenuePer", "conversions", "costPerConversion"].filter((k) => all.now[k] != null);
+  // "Best" needs enough leads to mean something, and the same count for every channel.
+  const best = (k) => {
+    if (!FAIR.includes(k) && k !== "revenuePer") return null;
+    if (k.startsWith("costPer") && plain && !showPlain) return null;
+    const ok = rows.map((x, i) => ({ ch: x.ch, now: k.startsWith("costPer") && plain ? plain[i].now : x.now })).filter((x) => x.now?.[k] != null && x.now.leads >= 10);
+    return ok.length < 2 ? null : ok.reduce((a, b) => ((M[k][2] === "up" ? b.now[k] > a.now[k] : b.now[k] < a.now[k]) ? b : a)).ch.id;
+  };
+  return card("All channels, side by side", `<div class="ppcd-scroll" tabindex="0" role="region" aria-label="All channels, side by side"><table class="ppcd-versus"><thead><tr><th scope="col">Metric</th>${rows.map((x) => `<th scope="col">${named(x.ch, logos)}</th>`).join("")}<th scope="col">All</th></tr></thead><tbody>${keys
+    .map((k) => {
+      const [label, fmt, good] = M[k];
+      const max = Math.max(...rows.map((x) => x.now?.[k] ?? 0));
+      const win = best(k);
+      const own = k === "conversions" || k === "costPerConversion";
+      const split = showPlain && k.startsWith("costPer") && !own;
+      const second = split
+        ? `<tr><th scope="row">${esc(label)}<small>Without brand search</small></th>${plain.map((x, i) => { const v = x.now?.[k]; return `<td ${paint(data, rows[i].ch.id)}><span class="ppcd-val">${win === rows[i].ch.id ? tag("Best", "best") : ""}<b>${v == null ? "none" : fmt(v)}</b></span>${bar(div(v, Math.max(...plain.map((z) => z.now?.[k] ?? 0))))}${x.before ? `<small>${change(v, x.before[k], good)}</small>` : ""}</td>`; }).join("")}<td class="ppcd-all">${((t) => `<b>${fmt(div(add(t.map((z) => z.now?.spend ?? 0)), add(t.map((z) => z.now?.[k === "costPerLead" ? "leads" : "qualified"] ?? 0))))}</b>`)(plain)}</td></tr>`
+        : "";
+      return `<tr><th scope="row">${esc(label)}${own ? "<small>Each platform's own count</small>" : ""}</th>${rows
+        .map((x) => `<td ${paint(data, x.ch.id)}><span class="ppcd-val">${win === x.ch.id && !split ? tag("Best", "best") : ""}<b>${x.now?.[k] == null ? "none" : fmt(x.now[k])}</b></span>${bar(div(x.now?.[k], max))}${st.compare === "none" ? "" : `<small>${change(x.now?.[k], x.before?.[k], good)}</small>`}</td>`)
+        .join("")}<td class="ppcd-all">${own ? `<span class="ppcd-vs">Not added up</span>` : `<b>${fmt(all.now[k])}</b>${st.compare === "none" ? "" : `<small>${change(all.now[k], all.before?.[k], k === "ctr" ? "none" : good)}</small>`}`}</td></tr>${second}`;
+    })
+    .join("")}</tbody></table></div>`, { note: all.now.leads == null ? "" : `Best compares ${esc(data.result.countedIn)} ${esc(data.result.many)} only, for channels with at least 10.${showPlain ? " Costs are compared without brand search, because those people already know the client." : ""}` });
+}
+function headToHead(data, st, logos) {
+  const M = metricsOf(data);
+  const options = data.channels.map((ch) => [ch.id, ch.name]);
+  const a = options.some(([id]) => id === st.a) ? st.a : options[0][0];
+  const b = options.some(([id]) => id === st.b) && st.b !== a ? st.b : (options.filter(([id]) => id !== a).find(([id]) => id === "linkedin") ?? options.find(([id]) => id !== a))[0];
+  const [x, y] = [a, b].map((id) => numbers(data, st, [id]));
+  const all = numbers(data, st, idsOf(data, "all")).now;
+  const plain = hasBrand(data) ? [a, b].map((id) => withoutBrand(data, st, data.channels.find((ch) => ch.id === id))) : null;
+  const showPlain = plain?.every(Boolean) && [a, b].some((id) => data.campaigns.some((c) => c.channel === id && c.now && isBrand(c)));
+  const share = (z, i) => ({ ...z.now, ...(showPlain ? { plainLead: plain[i].now?.costPerLead, plainQualified: plain[i].now?.costPerQualified } : {}), spendShare: div(z.now?.spend, all.spend), leadShare: div(z.now?.leads, all.leads) });
+  const [p, q] = [share(x, 0), share(y, 1)];
+  const MM = { ...M, spendShare: ["Share of spend", (r) => pct(r, 0), "none"], leadShare: [`Share of ${data.result.many}`, (r) => pct(r, 0), "none"] };
+  const noBrand = ", without brand search";
+  Object.assign(MM, { plainLead: [M.costPerLead[0] + noBrand, M.costPerLead[1], "down"], plainQualified: [M.costPerQualified[0] + noBrand, M.costPerQualified[1], "down"] });
+  const fairKeys = plain ? ["leadRate", "qualifiedRate", ...(showPlain ? ["plainLead", "plainQualified"] : plain.every(Boolean) ? ["costPerLead", "costPerQualified"] : [])] : FAIR;
+  const keys = ["spend", "spendShare", "leads", "leadShare", "costPerLead", "plainLead", "qualified", "qualifiedRate", "costPerQualified", "plainQualified", "leadRate", "impressions", "clicks", "ctr", "cpc", "cpm", "conversions", "costPerConversion"].filter((k) => p[k] != null || q[k] != null);
+  return card("Head to head", `<div class="ppcd-duel"><div class="ppcd-duelhead"><div ${paint(data, a)}>${logo(data.channels.find((ch) => ch.id === a), logos)}${select("a", "First channel", options.filter(([id]) => id !== b), a)}</div><span>against</span><div ${paint(data, b)}>${logo(data.channels.find((ch) => ch.id === b), logos)}${select("b", "Second channel", options.filter(([id]) => id !== a), b)}</div></div>${keys
+    .map((k) => {
+      const [label, fmt, good] = MM[k];
+      const max = Math.max(p[k] ?? 0, q[k] ?? 0);
+      const fair = fairKeys.includes(k) && p.leads >= 10 && q.leads >= 10 && p[k] != null && q[k] != null && fmt(p[k]) !== fmt(q[k]);
+      const first = fair && (good === "up" ? p[k] > q[k] : p[k] < q[k]);
+      const side = (z, id, win) => `<b class="${win ? "ppcd-win" : ""}">${win ? tag("Better", "best") : ""}${z[k] == null ? "none" : fmt(z[k])}</b><span class="ppcd-beam" ${paint(data, id)}><i style="width:${(div(z[k], max) ?? 0) * 100}%"></i></span>`;
+      return `<div class="ppcd-bout"><div>${side(p, a, first)}</div><span>${esc(label)}</span><div>${side(q, b, fair && !first)}</div></div>`;
+    })
+    .join("")}</div>`);
+}
+function shareBars(data, st, logos) {
+  const M = metricsOf(data);
+  const rows = data.channels.map((ch) => ({ ch, now: numbers(data, st, [ch.id]).now }));
+  const keys = ["spend", "clicks", "leads", "qualified"].filter((k) => rows.some((x) => x.now?.[k]));
+  return card("Share of the total", `<div class="ppcd-keys">${data.channels.map((ch) => key(data, ch, logos)).join("")}</div><div class="ppcd-hundreds">${keys
+    .map((k) => {
+      const sum = add(rows.map((x) => x.now?.[k] ?? 0));
+      return `<div><span>${esc(M[k][0])}<small>${M[k][1](sum)}</small></span>${whole(data, rows.map((x) => ({ color: colorOf(data, x.ch.id), dark: light(data, x.ch.id), name: x.ch.name, value: x.now?.[k] ?? 0, text: M[k][1](x.now?.[k] ?? 0) })))}</div>`;
+    })
+    .join("")}</div>`);
+}
+/** The teal, the ochre and the spare colour are too light for white letters. */
+const light = (data, id) => !["google", "meta", "linkedin"].some((c) => colorOf(data, id) === `var(--ppcd-${c})`);
+/** One bar that adds up to 100%, with the share printed where it fits. */
+function whole(data, parts) {
+  const sum = add(parts.map((x) => x.value));
+  return `<div class="ppcd-whole" data-plot tabindex="0" role="group" aria-label="${esc(parts.map((x) => `${x.name} ${pct(div(x.value, sum), 0)}`).join(", "))}">${parts
+    .filter((x) => x.value)
+    .map((x) => `<i style="--c:${x.color};flex:${x.value} 0 0" class="${x.dark ? "ppcd-inkon" : ""}" ${tip(x.name, [["of the total", pct(x.value / sum)], ...(x.text ? [["", x.text]] : [])])}>${x.value / sum >= 0.07 ? pct(x.value / sum, 0) : ""}</i>`)
+    .join("")}<div class="ppcd-tip" role="status" hidden></div></div>`;
+}
+function perDollar(data, st, logos) {
+  const all = numbers(data, st, idsOf(data, "all")).now;
+  const options = ["qualified", "leads"].filter((k) => all[k]);
+  if (!options.length) return "";
+  const k = options.includes(st.per) ? st.per : options[0];
+  const rows = data.channels.map((ch) => { const { now } = numbers(data, st, [ch.id]); return { ch, v: div(div(now?.[k] ?? 0, all[k]), div(now?.spend, all.spend)) }; });
+  const top = Math.max(2, ...rows.map((x) => x.v ?? 0)) * 1.08;
+  const M = metricsOf(data);
+  return card("Results for the money", `<ul class="ppcd-times"><li aria-hidden="true"><span></span><span class="ppcd-one"><u style="left:${100 / top}%"><em>1x: fair share</em></u></span><span></span></li>${rows
+    .map((x) => `<li ${paint(data, x.ch.id)}>${named(x.ch, logos)}<span class="ppcd-one"><i style="width:${((x.v ?? 0) / top) * 100}%"></i><u style="left:${100 / top}%"></u></span><b>${x.v == null ? "n/a" : `${x.v.toFixed(1)}x`}</b></li>`)
+    .join("")}</ul>`, { side: options.length > 1 ? segment("per", "Count", options.map((o) => [o, M[o][0]]), k) : "", note: `A channel's share of ${esc(M[k][0].toLowerCase())}, divided by its share of spend.` });
+}
+function funnels(data, st, logos) {
+  const M = metricsOf(data);
+  const money = moneyOf(data);
+  const rows = data.channels.map((ch) => ({ ch, now: numbers(data, st, [ch.id]).now })).filter((x) => x.now);
+  const last = rows.some((x) => x.now.leads != null) ? ["leads", "qualified"].filter((k) => rows.some((x) => x.now[k] != null)) : ["conversions"];
+  const steps = ["impressions", "clicks", ...last];
+  const rate = (x, i) => div(x.now[steps[i]], x.now[steps[i - 1]]);
+  const best = steps.map((_, i) => (i ? Math.max(...rows.map((x) => rate(x, i) ?? 0)) : 1));
+  const title = last.includes("qualified") ? `From impression to qualified ${esc(data.result.one)}` : `From impression to ${last[0] === "leads" ? esc(data.result.one) : "conversion"}`;
+  return card(title, `<div class="ppcd-funnels">${rows
+    .map((x) => `<div ${paint(data, x.ch.id)}>${named(x.ch, logos)}<ol>${steps
+      .map((k, i) => `<li><span>${esc(M[k][0])}</span><b>${num(x.now[k])}</b>${i ? `<span class="ppcd-mini"><i style="width:${(div(rate(x, i), best[i]) ?? 0) * 100}%"></i></span><small><em>${pct(rate(x, i), (rate(x, i) ?? 1) < 0.1 ? 2 : 0)} of ${esc(M[steps[i - 1]][0].toLowerCase())}</em><em>${x.now[k] ? `${money(x.now.spend / x.now[k])} each` : ""}</em></small>` : `<small><em>${M.cpm[1](x.now.cpm)} for 1,000</em></small>`}</li>`)
+      .join("")}</ol></div>`)
+    .join("")}</div>`, { note: "The bars compare each step's rate with the best channel at that step." });
+}
+function scatter(data, st, logos) {
+  const M = metricsOf(data);
+  const by = Object.fromEntries(data.channels.map((ch) => [ch.id, ch]));
+  const k = data.campaigns.some((r) => r.crm?.qualified) ? "qualified" : data.campaigns.some((r) => r.crm?.leads) ? "leads" : "conversions";
+  const cost = { qualified: "costPerQualified", leads: "costPerLead", conversions: "costPerConversion" }[k];
+  const rows = data.campaigns.filter((r) => r.now).map((r) => ({ r, now: derive({ ...r.now, ...r.crm }) }));
+  const dots = rows.filter((x) => x.now[cost]);
+  const zero = rows.filter((x) => !x.now[cost]);
+  if (dots.length < 3) return "";
+  const [money, fmt] = [M.spend[1], M[cost][1]];
+  const [right, top] = [niceTop(Math.max(...dots.map((x) => x.now.spend)) * 1.05), niceTop(Math.max(...dots.map((x) => x.now[cost])) * 1.05)];
+  const avg = div(add(rows.map((x) => x.now.spend)), add(rows.map((x) => x.now[k] ?? 0)));
+  const loud = new Set([...dots].sort((a, b) => b.now.spend - a.now.spend).slice(0, 2).concat([...dots].sort((a, b) => b.now[cost] - a.now[cost]).slice(0, 3)));
+  const label = (x) => cap((x.r.short ?? x.r.name).replace(new RegExp(`^${by[x.r.channel].name.replace(/ Ads$/, "")} `), ""));
+  // A name goes to the right of its dot, to the left or above it, and is left out when all three are taken.
+  const taken = dots.map((x) => [(x.now.spend / right) * 100 - 1.5, (x.now.spend / right) * 100 + 1.5, (x.now[cost] / top) * 100, x]);
+  taken.push([85, 100, (avg / top) * 100 + 5, null]);
+  const place = new Map();
+  for (const x of [...loud, ...dots.filter((d) => !loud.has(d))]) {
+    const [at, up, wide] = [(x.now.spend / right) * 100, (x.now[cost] / top) * 100, label(x).length * 0.75 + 2];
+    const free = ([from, to, h]) => from > 0 && to < 100 && !taken.some(([a, b, y, own]) => own !== x && Math.abs(y - h) < 6 && a < to && b > from);
+    const spot = [["", [at + 1.5, at + wide, up]], ["ppcd-flip", [at - wide, at - 1.5, up]], ["ppcd-up", [at - 0.5, at + wide - 2, up + 8]]].find(([, box]) => free(box));
+    if (!spot) continue;
+    place.set(x, spot[0]);
+    taken.push([...spot[1], x]);
+  }
+  return card(`${esc(M[cost][0])} against spend, by campaign`, `<div class="ppcd-keys">${data.channels.map((ch) => key(data, ch, logos)).join("")}</div><div class="ppcd-plot ppcd-dots" data-plot tabindex="0" role="group" aria-label="${esc(M[cost][0])} against spend, by campaign. Use the left and right arrow keys to read each campaign.">
+<div class="ppcd-area ppcd-tall ppcd-taller">${axis(top, fmt)}<div class="ppcd-field"><div class="ppcd-ref" style="bottom:${(avg / top) * 100}%"><span>Average ${fmt(avg)}</span></div>${[...dots].sort((a, b) => a.now.spend - b.now.spend)
+    .map((x) => {
+      const left = (x.now.spend / right) * 100;
+      return `<i class="ppcd-dot" ${tip(x.r.short ?? x.r.name, [["spend", money(x.now.spend)], [M[k][0].toLowerCase(), num(x.now[k])], [M[cost][0].toLowerCase(), fmt(x.now[cost])]])} style="--c:${colorOf(data, x.r.channel)};left:${left}%;bottom:${(x.now[cost] / top) * 100}%">${place.has(x) ? `<em class="${place.get(x)}">${esc(label(x))}</em>` : ""}</i>`;
+    })
+    .join("")}</div></div><div class="ppcd-ticks ppcd-ends" aria-hidden="true">${[0, 0.25, 0.5, 0.75, 1].map((f) => `<b>${short(money, right * f)}</b>`).join("")}</div><div class="ppcd-tip" role="status" hidden></div></div>`, {
+    side: only(data, st),
+    note: `Spend runs left to right. Low and to the right is where you want to be.${zero.length ? ` Not on the chart, with no ${esc(M[k][0].toLowerCase())}: ${zero.map((x) => `${esc(x.r.short ?? x.r.name)} (${money(x.now.spend)})`).join(", ")}.` : ""}`,
+  });
+}
+function monthLines(data, st, logos) {
+  const n = data.months?.names?.length ?? 0;
+  if (n < 3) return "";
+  const M = metricsOf(data);
+  const from = Math.max(0, n - 12);
+  const all = idsOf(data, "all");
+  const options = ["costPerLead", "costPerQualified", "leads", "qualified", "spend", "cpc", "ctr"].filter((k) => byMonth(data, all, k, from, n).some((v) => v != null));
+  const k = options.includes(st.line) ? st.line : options[0];
+  const lines = data.channels.map((ch) => ({ ch, v: byMonth(data, [ch.id], k, from, n) }));
+  const top = niceTop(Math.max(...lines.flatMap((l) => l.v.map((v) => v ?? 0))), M[k][1] === num);
+  const names = data.months.names.slice(from);
+  return card(`${esc(M[k][0])} by month`, `<div class="ppcd-keys">${data.channels.map((ch) => key(data, ch, logos)).join("")}</div>${plot(`${M[k][0]} by month, one line per channel`, `<div class="ppcd-area ppcd-tall">${axis(top, M[k][1])}<div class="ppcd-field">${lines
+    .map((l) => `<div class="ppcd-layer" ${paint(data, l.ch.id)}>${svg(`<path class="ppcd-stroke" d="${path(l.v, top)}"/>`)}${l.v[l.v.length - 1] == null ? "" : `<b style="left:${xOf(l.v.length - 1, l.v.length)}%;bottom:${(l.v[l.v.length - 1] / top) * 100}%"></b>`}</div>`)
+    .join("")}</div></div>${ticks(names.map((m) => monthName(m, false).slice(0, 3)), 1)}${hits(names.length, (i) => tip(monthName(names[i]), lines.filter((l) => l.v[i] != null).map((l) => [l.ch.name, M[k][1](l.v[i])])))}`)}`, { side: select("line", "Metric", options.map((o) => [o, M[o][0]]), k) });
+}
+function counts(data, st, logos) {
+  const rows = data.channels.map((ch) => ({ ch, now: numbers(data, st, [ch.id]).now })).filter((x) => x.now);
+  if (rows.some((x) => x.now.leads == null)) return "";
+  const max = Math.max(...rows.flatMap((x) => [x.now.conversions, x.now.leads]));
+  const line = (v, cls) => `<span class="ppcd-beam"><i class="${cls}" style="width:${(v / max) * 100}%"></i><b>${num(v)}</b></span>`;
+  return card(`What each platform counts, and what ${esc(data.result.countedIn)} has`, `<div class="ppcd-keys"><span class="ppcd-key"><i class="ppcd-pale"></i>The platform's conversions</span><span class="ppcd-key"><i></i>${esc(cap(data.result.many))} in ${esc(data.result.countedIn)}</span></div><ul class="ppcd-counts">${rows.map((x) => `<li ${paint(data, x.ch.id)}><span>${named(x.ch, logos)}<small>${esc(cap(x.ch.counts))}</small></span><span>${line(x.now.conversions, "ppcd-pale")}${line(x.now.leads, "")}</span></li>`).join("")}</ul>`);
+}
+function compareView(data, st, logos) {
+  return `${compareTable(data, st, logos)}
+<div class="ppcd-row">${headToHead(data, st, logos)}<div class="ppcd-stackup">${shareBars(data, st, logos)}${perDollar(data, st, logos)}${monthLines(data, st, logos)}</div></div>
+${funnels(data, st, logos)}
+${scatter(data, st, logos)}
+${campaignGrid(data, st, logos, "all")}
+${counts(data, st, logos)}`;
+}
+
+// --- One page for each channel: the same top, then the reports only that platform has ---
+function reportCols(data, id, keys, rows, barKey, dim, blank = "") {
+  const M = metricsOf(data);
+  const max = barKey && Math.max(...rows.map((r) => derive(r)[barKey] ?? 0));
+  const empty = (k) => (TEXTS[k] || k === "quality") && rows.every((r) => r[k] == null);
+  return [
+    { id: "name", label: esc(dim), value: (r) => r.name, html: (r) => esc(r.name) },
+    ...keys.filter((k) => !empty(k)).map((k) =>
+      TEXTS[k]
+        ? { id: k, label: TEXTS[k], text: true, value: (r) => r[k], html: (r) => (r[k] == null ? "" : k in { campaign: 1, match: 1, format: 1 } ? esc(r[k]) : tag(r[k], TONES[r[k]])) }
+        : { id: k, label: esc(k === "conversions" ? "Conversions" : M[k][0]), value: (r) => derive(r)[k], html: (r) => { const v = derive(r)[k]; return `${v == null ? (r.total ? "" : k.startsWith("costPer") ? "none" : ["impressions", "clicks", "conversions"].includes(k) ? esc(blank) : "") : k === "quality" ? `<b>${v}</b>/10` : M[k][1](v)}${k === barKey && v != null && !r.total ? `<span ${paint(data, id)}>${bar(v / max)}</span>` : ""}`; } }),
+  ];
+}
+/** Says what part of the total a list covers. Worked out here, so a top list never passes for the whole. */
+function cover(data, id, r) {
+  const mine = data.campaigns.filter((c) => c.channel === id && c.now && (!r.of || r.of.some((m) => `${c.type ?? ""} ${c.name}`.includes(m))));
+  const [part, all] = [add((r.rows ?? []).map((x) => x.spend ?? 0)), add(mine.map((c) => c.now.spend))];
+  if (!part || !all || Math.abs(part - all) < 1) return "";
+  return `These rows are ${moneyOf(data)(part)} of the ${moneyOf(data)(all)} spent${r.of ? " in these campaigns" : ""}.`;
+}
+const SHADES = [100, 62, 36, 20, 12];
+const shade = (data, id, i) => `color-mix(in srgb, ${colorOf(data, id)} ${SHADES[i] ?? 10}%, #fff)`;
+const KINDS = {
+  table: (data, st, id, r) => grid(st, `${id}-${r.id}`, reportCols(data, id, r.cols, r.rows, r.bar ?? (r.cols.includes("spend") ? "spend" : null), r.dim), r.rows, { top: r.top, search: r.search, total: r.total && { name: "Total", total: true, ...r.total } }),
+  bars: (data, st, id, r) => KINDS.table(data, st, id, r),
+  tabs: (data, st, id, r) => {
+    const names = r.tabs.map((t) => t.name);
+    const on = names.includes(st.tab?.[r.id]) ? st.tab[r.id] : names[0];
+    const t = r.tabs.find((x) => x.name === on);
+    return `${segment(`tab.${r.id}`, "Split by", names.map((x) => [x, x]), on)}${grid(st, `${id}-${r.id}-${names.indexOf(on)}`, reportCols(data, id, r.cols, t.rows, r.cols.includes("spend") ? "spend" : "impressions", on, r.blank), t.rows)}`;
+  },
+  split: (data, st, id, r) => {
+    const k = r.cols[0];
+    const M = metricsOf(data);
+    return `${whole(data, r.rows.map((x, i) => ({ name: x.name, value: x[k], color: shade(data, id, i), dark: i > 0 || light(data, id), text: M[k][1](x[k]) })))}${grid(st, `${id}-${r.id}`, reportCols(data, id, r.cols, r.rows, null, r.dim).map((c, i) => (i ? c : { ...c, html: (x) => `<span class="ppcd-key"><i style="--c:${shade(data, id, r.rows.indexOf(x))}"></i>${esc(x.name)}</span>` })), r.rows)}`;
+  },
+  types: (data, st, id, r) => {
+    const rows = [];
+    for (const c of data.campaigns.filter((x) => x.channel === id && x.now && x.type)) {
+      const row = rows.find((x) => x.name === c.type) ?? rows[rows.push({ name: c.type }) - 1];
+      for (const [k, v] of Object.entries({ ...Object.fromEntries(RAW.map((x) => [x, c.now[x]])), ...c.crm })) row[k] = (row[k] ?? 0) + v;
+    }
+    if (rows.length < 2) return "";
+    return KINDS.split(data, st, id, { ...r, dim: "Type", rows: rows.sort((a, b) => b.spend - a.spend), cols: ["spend", "clicks", "cpc", "conversions", "leads", "costPerLead", "qualified", "costPerQualified"].filter((k) => rows.some((x) => derive(x)[k] != null)) });
+  },
+  share: (data, st, id) => {
+    const rows = data.campaigns.filter((c) => c.channel === id && c.now && c.searchShare).sort((a, b) => b.now.spend - a.now.spend);
+    if (!rows.length) return "";
+    const p = periodsOf(data, st);
+    const parts = [["won", "Shown", 0], ["lostToBudget", "Lost to budget", 2], ["lostToRank", "Lost to rank", 4]];
+    return `<div class="ppcd-keys">${parts.map(([, name, i]) => `<span class="ppcd-key"><i style="--c:${i === 4 ? "var(--ppcd-track)" : shade(data, id, i)}"></i>${name}</span>`).join("")}</div><div class="ppcd-hundreds">${rows
+      .map((c) => `<div><span>${esc(c.short ?? c.name)}${c.searchShareBefore && p.period === "month" && p.compare === "before" ? `<small>Shown ${c.searchShareBefore.won}% in ${esc(data.before.short)}</small>` : ""}</span>${whole(data, parts.map(([k, name, i]) => ({ name, value: c.searchShare[k], color: i === 4 ? "var(--ppcd-track)" : shade(data, id, i), dark: i > 0 || light(data, id) })))}</div>`)
+      .join("")}</div>`;
+  },
+  scores: (data, st, id, r) => {
+    const from = data.reports[id].find((x) => x.id === r.from)?.rows ?? [];
+    if (!from.length) return "";
+    const spent = Array.from({ length: 10 }, (_, i) => add(from.filter((x) => x.quality === i + 1).map((x) => x.spend)));
+    const top = Math.max(...spent);
+    const money = moneyOf(data);
+    return `<div class="ppcd-scores" ${paint(data, id)}>${spent.map((v, i) => `<div><b>${v ? money(v) : ""}</b><i style="height:${(v / top) * 100}%"></i><span>${i + 1}</span></div>`).join("")}</div><p class="ppcd-note">Spend on keywords scoring 5 or less: ${money(add(spent.slice(0, 5)))} of ${money(add(spent))}.</p>`;
+  },
+  heat: (data, st, id, r) => {
+    const options = ["conversions", "clicks"].filter((k) => r[k]);
+    const k = options.includes(st.tab?.[r.id]) ? st.tab[r.id] : options[0];
+    const max = Math.max(...r[k].flat());
+    // A month can have five Mondays and four Tuesdays, so the last column is the average for one day.
+    const first = (new Date(`${data.period.start}T00:00:00Z`).getUTCDay() + 6) % 7;
+    const times = Array.from({ length: 7 }, (_, d) => Array.from({ length: data.period.asOf ?? data.period.days }, (_, i) => (first + i) % 7).filter((x) => x === d).length);
+    const hour = (h) => (h === 0 ? "12am" : h < 12 ? `${h}am` : h === 12 ? "12pm" : `${h - 12}pm`);
+    const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+    return `${options.length > 1 ? segment(`tab.${r.id}`, "Count", options.map((o) => [o, cap(o)]), k) : ""}<div class="ppcd-scroll" tabindex="0" role="region" aria-label="Hour by day"><div class="ppcd-heat ppcd-plot" data-plot tabindex="0" role="group" aria-label="${cap(k)} by hour and day. Use the left and right arrow keys to read each hour.">${days
+      .map((d, i) => `<span>${d}</span>${r[k][i].map((v, h) => `<i ${tip(`${d}, ${hour(h)} to ${hour((h + 1) % 24)}`, [[k, num(v)]])} style="background:${v ? `color-mix(in srgb, ${colorOf(data, id)} ${Math.round(12 + (v / max) * 88)}%, #fff)` : "var(--ppcd-track)"}"></i>`).join("")}<b>${times[i] ? (add(r[k][i]) / times[i]).toFixed(1) : ""}</b>`)
+      .join("")}<span></span>${Array.from({ length: 24 }, (_, h) => `<em>${h % 3 ? "" : hour(h)}</em>`).join("")}<b>A day</b><div class="ppcd-tip" role="status" hidden></div></div></div><div class="ppcd-scale"><span>0</span>${[0, 0.25, 0.5, 0.75, 1].map((f) => `<i style="background:${f ? `color-mix(in srgb, ${colorOf(data, id)} ${Math.round(12 + f * 88)}%, #fff)` : "var(--ppcd-track)"}"></i>`).join("")}<span>${num(max)} ${k} in that hour, all month</span></div>`;
+  },
+  weeks: (data, st, id, r) => {
+    const M = metricsOf(data);
+    const rows = r.rows.map(derive);
+    return plot(r.title, `${r.lines
+      .map((k) => {
+        const v = rows.map((x) => x[k]);
+        const top = niceTop(Math.max(...v));
+        return `<div class="ppcd-panelhead"><b>${esc(M[k][0])}</b></div><div class="ppcd-area" ${paint(data, id)}>${axis(top, M[k][1])}<div class="ppcd-field">${svg(`<path class="ppcd-stroke" d="${path(v, top)}"/>`)}${v.map((x, i) => `<b style="left:${xOf(i, v.length)}%;bottom:${(x / top) * 100}%">${i === 0 || i === v.length - 1 ? `<em>${M[k][1](x)}</em>` : ""}</b>`).join("")}</div></div>`;
+      })
+      .join("")}${ticks(rows.map((x) => x.name), 1)}${hits(rows.length, (i) => tip(`Week from ${rows[i].name}`, r.lines.map((k) => [M[k][0].toLowerCase(), M[k][1](rows[i][k])])))}`, "ppcd-trend");
+  },
+  pairs: (data, st, id, r) => {
+    const M = metricsOf(data);
+    const options = ["conversions", "spend", "costPerConversion", "ctr"];
+    const k = options.includes(st.tab?.[r.id]) ? st.tab[r.id] : options[0];
+    const max = Math.max(...r.rows.flatMap((x) => x.sides.map((s) => derive(s)[k] ?? 0)));
+    const line = (s, i) => { const v = derive(s)[k]; return `<span class="ppcd-beam"><i class="${i ? "ppcd-pale" : ""}" style="width:${(div(v, max) ?? 0) * 100}%"></i><b>${v == null ? "none" : M[k][1](v)}</b></span>`; };
+    return `${segment(`tab.${r.id}`, "Show", options.map((o) => [o, o === "conversions" ? "Conversions" : M[o][0]]), k)}<div class="ppcd-keys">${r.groups.map((g, i) => `<span class="ppcd-key" ${paint(data, id)}><i class="${i ? "ppcd-pale" : ""}"></i>${esc(g)}</span>`).join("")}</div><ul class="ppcd-counts ppcd-pairs">${r.rows.map((x) => `<li ${paint(data, id)}><span>${esc(x.name)}</span><span>${x.sides.map(line).join("")}</span></li>`).join("")}</ul>`;
+  },
+  steps: (data, st, id, r) => `<ul class="ppcd-counts ppcd-pairs">${r.rows.map((x, i) => `<li ${paint(data, id)}><span>${esc(x.name)}</span><span><span class="ppcd-beam"><i style="width:${(x.value / r.rows[0].value) * 100}%"></i><b>${num(x.value)}${i ? ` <small>${pct(x.value / r.rows[0].value, 1)}</small>` : ""}</b></span></span></li>`).join("")}</ul>`,
+};
+function reportsOf(data, st, id) {
+  // An older report has no list of reports, but its search campaigns can still have impression share.
+  const list = data.reports?.[id] ?? (data.campaigns.some((c) => c.channel === id && c.now && c.searchShare) ? [{ id: "share", title: "Search impression share", kind: "share", note: "Lost to budget: the money ran out. Lost to rank: bids, ads and pages weren't strong enough." }] : []);
+  const blocks = list
+    .map((r) => {
+      if ((r.rows && !r.rows.length) || (r.tabs && !r.tabs.length) || !KINDS[r.kind]) return null;
+      const body = KINDS[r.kind](data, st, id, r);
+      if (!body) return null;
+      const notes = [cover(data, id, r), esc(r.note ?? "")].filter(Boolean).join(" ");
+      return { half: r.half, html: card(esc(r.title), body, { note: notes, side: only(data, st) }) };
+    })
+    .filter(Boolean);
+  // Two halves share a row. One left on its own takes the whole row.
+  let out = "";
+  for (let i = 0; i < blocks.length; i++) {
+    if (blocks[i].half && blocks[i + 1]?.half && blocks[i + 2]?.half) out += `<div class="ppcd-row">${blocks[i].html}<div class="ppcd-stackup">${blocks[++i].html}${blocks[++i].html}</div></div>`;
+    else if (blocks[i].half && blocks[i + 1]?.half) out += `<div class="ppcd-row">${blocks[i].html}${blocks[++i].html}</div>`;
+    else out += blocks[i].html;
+  }
+  return out;
+}
+function channelView(data, st, logos, ch) {
+  return `<div class="ppcd-chead" ${paint(data, ch.id)}>${named(ch, logos)}<span class="ppcd-sub">Counts ${esc(ch.counts)}</span></div>
+${tiles(data, st, ch.id)}
+${trend(data, st, ch.id)}
+${campaignGrid(data, st, logos, ch.id)}
+${reportsOf(data, st, ch.id)}`;
+}
+
+// --- Budget and pacing ---
+const paceDay = (data, st) => Math.max(1, Math.min(data.period.days, Number(st.day) || data.period.asOf || data.period.days));
+/** Spent by a day, what an even pace would have spent, and where the month was heading. */
+function pace(days, budget, day, length, from = 1) {
+  const spent = add(days.slice(0, day));
+  const recent = days.slice(Math.max(0, day - 7, from - 1), day);
+  return { spent, expected: budget == null ? null : (budget * day) / length, projected: spent + (recent.length ? add(recent) / recent.length : 0) * (length - day), budget };
+}
+function paceOut(data, st, logos) {
+  const money = moneyOf(data);
+  const day = paceDay(data, st);
+  const length = data.period.days;
+  const done = day === length;
+  const by = Object.fromEntries(data.channels.map((ch) => [ch.id, ch]));
+  const chans = data.channels.filter((ch) => ch.budget && data.daily?.now?.[ch.id]?.spend?.length).map((ch) => ({ id: ch.id, name: ch.name, ch, ...pace(data.daily.now[ch.id].spend, ch.budget, day, length) }));
+  // A campaign that starts during the month has its budget from that day on, and counts at its budget until then.
+  const late = (c) => {
+    const from = c.startDay ?? 1;
+    const x = pace(c.daily, c.budget, day, length, from);
+    return { ...x, waiting: day < from, expected: day < from ? 0 : (c.budget * (day - from + 1)) / (length - from + 1), projected: day < from ? c.budget : x.projected };
+  };
+  const camps = data.campaigns.filter((c) => c.now && c.budget && c.daily?.length).sort((a, b) => b.now.spend - a.now.spend).map((c) => ({ id: c.name + c.channel, name: c.short ?? c.name, ch: by[c.channel], ...late(c) }));
+  for (const x of chans) {
+    const mine = data.campaigns.filter((c) => c.channel === x.id && c.now);
+    if (!mine.some((c) => c.startDay > 1) || mine.some((c) => !c.budget || !c.daily?.length) || add(mine.map((c) => c.budget)) !== x.budget) continue;
+    const parts = mine.map(late);
+    for (const k of ["expected", "projected"]) x[k] = add(parts.map((c) => c[k]));
+  }
+  const state = (x) => { if (x.waiting) return ["Not started", ""]; const r = Math.round((x.projected / x.budget - 1) * 1000) / 1000; return r > 0.03 ? ["Over", "bad"] : r < -0.05 ? ["Under", "watch"] : ["On track", "good"]; };
+  const cols = (first) => [
+    { id: "name", label: first, value: (x) => x.name, html: (x) => (x.total ? "Total" : `<span class="ppcd-name">${logo(x.ch, logos)}<span>${esc(x.name)}</span></span>`) },
+    { id: "state", label: "Status", text: true, value: (x) => x.projected / x.budget, html: (x) => tag(...state(x)) },
+    { id: "bar", label: "Spent of budget", text: true, value: (x) => x.spent / x.budget, html: (x) => `<span class="ppcd-pace" style="--c:${x.total ? "var(--ppcd-all)" : colorOf(data, x.ch.id)}"><i style="width:${Math.min(1, x.spent / x.budget / 1.15) * 100}%"></i>${done ? "" : `<s style="left:${(x.expected / x.budget / 1.15) * 100}%"></s>`}<u style="left:${100 / 1.15}%"></u></span>` },
+    { id: "spent", label: "Spent", value: (x) => x.spent, html: (x) => `${money(x.spent)}<small>${pct(x.spent / x.budget, 0)}</small>` },
+    ...(done ? [] : [{ id: "expected", label: "Even pace", value: (x) => x.expected, html: (x) => money(x.expected) }, { id: "projected", label: "Projected month end", value: (x) => x.projected, html: (x) => (x.waiting ? "" : money(x.projected)) }]),
+    { id: "budget", label: "Budget", value: (x) => x.budget, html: (x) => money(x.budget) },
+    { id: "gap", label: done ? "Over or under" : "Projected over or under", value: (x) => x.projected - x.budget, html: (x) => { if (x.waiting) return ""; const g = Math.round(x.projected) - x.budget; return g === 0 ? "On budget" : `${money(Math.abs(g))} ${g > 0 ? "over" : "under"}`; } },
+  ];
+  const sum = (rows) => ({ total: true, ...Object.fromEntries(["spent", "expected", "projected", "budget"].map((k) => [k, add(rows.map((x) => x[k] ?? 0))])) });
+  const all = sum(chans);
+  const days = byDay(data, chans.map((x) => x.id), "now", "spend");
+  let run = 0;
+  const real = days.map((v) => (run += v));
+  const top = niceTop(Math.max(run, all.budget, all.projected));
+  const upTo = real.slice(0, day);
+  const guess = Array.from({ length }, (_, i) => (i + 1 < day ? null : all.spent + ((all.projected - all.spent) * (i + 1 - day)) / (length - day || 1)));
+  const chart = plot("Spend to date against the budget", `<div class="ppcd-area ppcd-tall" style="--c:var(--ppcd-all)">${axis(top, money)}<div class="ppcd-field"><div class="ppcd-ref ppcd-refleft" style="bottom:${(all.budget / top) * 100}%"><span>Budget ${money(all.budget)}</span></div>${svg(`<path class="ppcd-ghost" d="M${xOf(0, length)} ${100 - (all.budget / length / top) * 100}L${xOf(length - 1, length)} ${100 - (all.budget / top) * 100}"/><path class="ppcd-stroke" d="${path([...upTo, ...Array(length - day).fill(null)], top)}"/>${done ? "" : `<path class="ppcd-stroke ppcd-guess" d="${path(guess, top)}"/>`}`)}<b style="left:${xOf(day - 1, length)}%;bottom:${(all.spent / top) * 100}%"></b></div></div>${ticks(days.map((_, i) => String(i + 1)), 7)}${hits(length, (i) => tip(`${i + 1} ${data.period.short}`, [[i < day ? "spent" : "projected", money(i < day ? real[i] : guess[i])], ["even pace", money((all.budget * (i + 1)) / length)]]))}`);
+  const key = `<div class="ppcd-keys"><span class="ppcd-key"><i style="--c:var(--ppcd-all)"></i>Spent</span>${done ? "" : `<span class="ppcd-key"><u class="ppcd-u2"></u>Projected</span>`}<span class="ppcd-key"><u></u>Even pace</span></div>`;
+  return `${card("By channel", grid(st, "pace", cols("Channel"), chans, { total: chans.length > 1 ? all : null }))}${card("Spend to date", key + chart)}${camps.length ? card("By campaign", grid(st, "pace-campaigns", cols("Campaign"), camps)) : ""}`;
+}
+function moveParts(data, st) {
+  const rows = data.campaigns.filter((c) => c.now && c.now.spend > 0).map((c) => ({ ...c, id: `${c.channel}/${c.name}`, label: c.short ?? `${data.channels.find((ch) => ch.id === c.channel).name}: ${c.name}` }));
+  const count = rows.every((c) => c.crm?.leads != null) ? "leads" : "conversions";
+  const got = (c, k) => (k === "conversions" ? c.now.conversions : c.crm?.[k]) ?? 0;
+  const by = (label) => rows.find((c) => c.short === label || c.name === label);
+  const costly = [...rows].sort((a, b) => b.now.spend / (got(b, count) || 0.5) - a.now.spend / (got(a, count) || 0.5))[0];
+  const cheap = [...rows].filter((c) => got(c, count) >= 5 && c !== costly && !(c.searchShare && !c.searchShare.lostToBudget)).sort((a, b) => a.now.spend / got(a, count) - b.now.spend / got(b, count))[0];
+  const from = rows.find((c) => c.id === st.from) ?? by(data.move?.from) ?? costly;
+  const to = rows.find((c) => c.id === st.to && c !== from) ?? (by(data.move?.to) !== from ? by(data.move?.to) : null) ?? (cheap !== from ? cheap : null) ?? rows.find((c) => c !== from);
+  const max = Math.max(100, Math.floor(from.now.spend / 100) * 100);
+  const amount = Math.min(max, Math.max(0, Number(st.amount ?? data.move?.amount ?? Math.round(max / 200) * 100)));
+  return { rows, count, got, from, to, max, amount };
+}
+function moveOut(data, st) {
+  const M = metricsOf(data);
+  const money = moneyOf(data);
+  const { rows, count, got, from, to, amount } = moveParts(data, st);
+  const keys = [count, ...(count === "leads" && rows.some((c) => c.crm.qualified) ? ["qualified"] : [])];
+  const spend = add(rows.map((c) => c.now.spend));
+  const s = to.searchShare;
+  // Missed searches cost about what the ones it won cost. Money past that point is counted as bringing nothing.
+  const room = s?.lostToBudget && s.won ? Math.round((to.now.spend * s.lostToBudget) / s.won / 100) * 100 : s ? 0 : null;
+  const used = room == null ? amount : Math.min(amount, room);
+  const lines = keys.map((k) => {
+    const [lost, won] = [[from, amount], [to, used]].map(([c, sum]) => Math.round((sum * got(c, k)) / c.now.spend));
+    const now = add(rows.map((c) => got(c, k)));
+    return { k, lost, won, net: won - lost, now, after: now + won - lost };
+  });
+  const sign = (n) => `${Math.round(n) > 0 ? "+" : Math.round(n) < 0 ? "-" : ""}${num(Math.abs(n))}`;
+  const cost = { leads: "costPerLead", qualified: "costPerQualified", conversions: "costPerConversion" };
+  return `<div class="ppcd-scroll" tabindex="0" role="region" aria-label="What the move would change"><table><thead><tr><th scope="col">A month at ${money(amount)}</th><th scope="col">${esc(from.label)}</th><th scope="col">${esc(to.label)}</th><th scope="col">Difference</th><th scope="col">Cost of each one, now</th><th scope="col">After</th></tr></thead><tbody>${lines
+    .map((l) => `<tr><th scope="row">${esc(M[l.k][0])}</th><td>${sign(-l.lost)}</td><td>${sign(l.won)}</td><td><b>${sign(l.net)}</b></td><td>${M[cost[l.k]][1](div(spend, l.now))}</td><td><b>${M[cost[l.k]][1](div(spend, l.after))}</b></td></tr>`)
+    .join("")}</tbody></table></div>${room == null ? "" : `<p class="ppcd-room ${amount > room ? "ppcd-t-watch" : "ppcd-t-good"}">${room ? `${esc(to.label)} has room for about ${money(room)} more, going by the searches it missed when its budget ran out.${amount > room ? " The rest is counted as bringing nothing." : ""}` : `No room: ${esc(to.label)} already shows whenever its budget lets it, so more money brings nothing here.`}</p>`}`;
+}
+function moveCard(data, st) {
+  const { rows, from, to, max, amount } = moveParts(data, st);
+  if (rows.length < 2) return "";
+  const money = moneyOf(data);
+  return card("What if we moved some money?", `<div class="ppcd-controls"><div><span>From</span>${select("from", "Take from", rows.filter((c) => c !== to).map((c) => [c.id, c.label]), from.id, " ppcd-fill")}</div><div><span>To</span>${select("to", "Give to", rows.filter((c) => c !== from).map((c) => [c.id, c.label]), to.id, " ppcd-fill")}</div><label><span>Amount a month <b id="ppcd-amount-out">${money(amount)}</b></span><input type="range" id="ppcd-amount" data-slide="amount" min="0" max="${max}" step="100" value="${amount}"></label></div><div id="ppcd-move-out">${moveOut(data, st)}</div>`, {
+    side: only(data, st),
+    note: `An estimate at ${esc(data.period.short)}'s average cost for each campaign. The next dollar usually buys a bit less than the last one, so treat it as the best case.`,
+  });
+}
+const canPace = (data) => data.channels.some((ch) => ch.budget && data.daily?.now?.[ch.id]?.spend?.length);
+function budgetView(data, st, logos) {
+  const day = paceDay(data, st);
+  const last = data.period.asOf ?? data.period.days;
+  const pacing = canPace(data)
+    ? `<section class="ppcd-card ppcd-dayline"><label><span>Pacing, as it looked on <b id="ppcd-day-out">${day} ${esc(data.period.short)}</b></span><input type="range" id="ppcd-day" data-slide="day" min="1" max="${last}" step="1" value="${day}"></label><p class="ppcd-note">Slide back to see where the month was heading. Projected month end: spent so far, plus the average of the last 7 days for every day left. On track means it ends between 5% under and 3% over.</p>${only(data, st)}</section><div class="ppcd-inner" id="ppcd-pace-out">${paceOut(data, st, logos)}</div>`
+    : "";
+  return `${pacing}${moveCard(data, st)}`;
+}
+
+// --- Notes ---
+function notesView(data, st, logos) {
+  const n = data.notes ?? { happened: data.text.summary, why: data.text.findings, next: data.text.next, ask: data.text.ask, counting: data.text.note };
+  const by = Object.fromEntries(data.channels.map((ch) => [ch.id, ch]));
+  const season = data.text?.season;
+  return `<div class="ppcd-row">${card("What happened", `<p class="ppcd-lead">${esc(n.happened)}</p>${season ? `<p class="ppcd-note">${esc(season)}</p>` : ""}`, { side: only(data, st) })}${card("Why", `<ul class="ppcd-why">${n.why.map((w) => `<li>${by[w.channel] ? logo(by[w.channel], logos) : ""}<p><b>${esc(w.title)}</b>${esc(w.body)}</p></li>`).join("")}</ul>`)}</div>
+${card("What we do next", `<div class="ppcd-scroll" tabindex="0" role="region" aria-label="What we do next"><table class="ppcd-todo"><thead><tr><th scope="col">What</th><th scope="col" class="ppcd-text">Who</th><th scope="col" class="ppcd-text">By when</th></tr></thead><tbody>${n.next.map((x) => `<tr><th scope="row">${esc(x.what)}</th><td class="ppcd-text">${esc(x.who)}</td><td class="ppcd-text">${esc(x.by)}</td></tr>`).join("")}</tbody></table></div>`)}
+${ask(data, true)}
+${n.missing ? card("What's not in this report", `<p>${esc(n.missing)}</p>`) : ""}
+${n.counting ? card("How we count", `<p>${esc(n.counting)}</p>`) : ""}`;
+}
+
+/** The pages, in order. A page with nothing on it isn't there. */
+function viewsOf(data) {
+  return [
+    ["overview", "Overview"],
+    ...(data.channels.length > 1 ? [["compare", "Compare"]] : []),
+    ...data.channels.map((ch) => [ch.id, ch.name.replace(/ Ads$/, ""), ch]),
+    ...(canPace(data) || data.campaigns.filter((c) => c.now?.spend).length > 1 ? [["budget", "Budget"]] : []),
+    ["notes", "Notes"],
+  ];
+}
+
+/** The whole dashboard as HTML, open on one page. `state.all` puts every page in, for printing. */
+function render(data, state = {}, logos = {}) {
+  const st = { period: "month", compare: "before", ...state };
+  const views = viewsOf(data);
+  if (!views.some(([id]) => id === st.view)) st.view = "overview";
+  const p = periodsOf(data, st);
+  const body = (id, ch) => (ch ? channelView(data, st, logos, ch) : { overview, compare: compareView, budget: budgetView, notes: notesView }[id](data, st, logos));
+  const monthOnly = st.view === "budget" || st.view === "notes";
+  return `<header class="ppcd-head"><div><p class="ppcd-title">${esc(data.client)}</p><p class="ppcd-sub">Paid ads report. ${esc(data.currency.code)}. Numbers pulled ${esc(data.pulled)}.</p></div>${data.label ? `<p class="ppcd-badge">${esc(data.label)}</p>` : ""}</header>
+<div class="ppcd-bar"><div class="ppcd-tabs" role="tablist" aria-label="Report pages">${views.map(([id, name, ch]) => `<button type="button" role="tab" id="ppcd-tab-${esc(id)}" aria-controls="ppcd-panel-${esc(id)}" aria-selected="${st.view === id}" tabindex="${st.view === id ? 0 : -1}" data-view="${esc(id)}">${ch ? logo(ch, logos) : ""}${esc(name)}</button>`).join("")}</div>
+<div class="ppcd-when">${monthOnly ? `<span class="ppcd-fixed">${esc(data.period.name)}</span>` : `${p.periods.length > 1 ? select("period", "Period", p.periods, p.period) : `<span class="ppcd-fixed">${esc(p.label)}</span>`}<span>against</span>${select("compare", "Compare with", p.compares.map(([id, name]) => [id, name]), p.compare)}${p.period === "month" ? "" : `<span class="ppcd-sub">${esc(p.label)}</span>`}`}</div></div>
+${views
+    .map(([id, name, ch]) => `<div class="ppcd-panel" role="tabpanel" id="ppcd-panel-${esc(id)}" aria-labelledby="ppcd-tab-${esc(id)}"${st.view === id ? "" : " hidden"}>${st.view === id || st.all ? `<h3 class="ppcd-print">${esc(ch?.name ?? name)}</h3>${body(id, ch)}` : ""}</div>`)
+    .join("\n")}
+<footer class="ppcd-foot"><p>${esc(data.label ? `${data.label}. ` : "")}Time zone: ${esc(data.timeZone)}. ${data.channels.some((ch) => ch.crm?.leads != null) ? `${esc(cap(data.result.many))} are counted in ${esc(data.result.countedIn)}. ` : ""}Conversions are each platform's own count.</p><p>Made with the free report template from AdPlug, adplug.app</p></footer>`;
+}
+
+/** Makes every tab, picker, sort, search and slider work, and shows a chart's numbers on hover, tap and arrow keys.
+ *  Returns a function that takes it all off again. */
+function mount(root, data, logos = {}, state = {}) {
+  const st = { view: "overview", period: "month", compare: "before", sort: {}, open: {}, tab: {}, ...state };
+  const money = moneyOf(data);
+  const find = (id) => root.querySelector(`#${CSS.escape(id)}`);
+  const draw = (focusId) => {
+    // Tables and the tab row keep their place when the page is drawn again.
+    const places = [...root.querySelectorAll(".ppcd-scroll, .ppcd-tabs")].map((el) => el.scrollLeft);
+    root.innerHTML = render(data, st, logos);
+    const after = root.querySelectorAll(".ppcd-scroll, .ppcd-tabs");
+    if (after.length === places.length) after.forEach((el, i) => (el.scrollLeft = places[i]));
+    if (focusId) find(focusId)?.focus({ preventScroll: true });
+  };
+  const go = (view, focus) => {
+    const same = st.view === view;
+    st.view = view;
+    draw(focus ? `ppcd-tab-${view}` : null);
+    const tab = find(`ppcd-tab-${view}`);
+    const row = tab?.parentElement;
+    if (row) row.scrollLeft = tab.offsetLeft - row.offsetLeft - (row.clientWidth - tab.offsetWidth) / 2;
+    if (!same && root.getBoundingClientRect().top < 0) root.scrollIntoView({ block: "start" });
+  };
+  const set = (name, value) => {
+    if (name.startsWith("tab.")) st.tab = { ...st.tab, [name.slice(4)]: value };
+    else st[name] = value;
+  };
+  const onClick = (e) => {
+    const b = e.target.closest("button");
+    if (!b || !root.contains(b)) return;
+    if (b.dataset.view) go(b.dataset.view, true);
+    else if (b.dataset.set) {
+      set(b.dataset.set, b.dataset.value);
+      draw(b.id);
+    } else if (b.dataset.sort) {
+      const first = Number(b.dataset.first);
+      const [by, dir] = st.sort[b.dataset.sort] ?? [];
+      st.sort = { ...st.sort, [b.dataset.sort]: [b.dataset.by, by === b.dataset.by ? -dir : first] };
+      const words = root.querySelector(`[data-find="${CSS.escape(b.dataset.sort)}"]`)?.value;
+      draw(b.id);
+      if (words) {
+        const input = root.querySelector(`[data-find="${CSS.escape(b.dataset.sort)}"]`);
+        input.value = words;
+        search(input);
+      }
+    } else if (b.dataset.open) {
+      st.open = { ...st.open, [b.dataset.open]: !st.open[b.dataset.open] };
+      draw(b.id);
+    }
+  };
+  const search = (input) => {
+    const id = input.dataset.find;
+    const words = input.value.trim().toLowerCase();
+    let seen = 0;
+    find(`ppcd-grid-${id}`).querySelectorAll("tbody tr").forEach((tr) => {
+      tr.hidden = words ? !tr.dataset.text.includes(words) : "more" in tr.dataset && !st.open[id];
+      if (!tr.hidden) seen++;
+    });
+    const more = find(`ppcd-open-${id}`);
+    if (more) more.hidden = Boolean(words);
+    root.querySelector(`[data-none="${CSS.escape(id)}"]`).hidden = seen > 0;
+  };
+  const onInput = (e) => {
+    const { slide, find: table } = e.target.dataset;
+    if (table) search(e.target);
+    if (!slide) return;
+    st[slide] = Number(e.target.value);
+    if (slide === "day") {
+      find("ppcd-day-out").textContent = `${st.day} ${data.period.short}`;
+      find("ppcd-pace-out").innerHTML = paceOut(data, st, logos);
+    } else {
+      find("ppcd-amount-out").textContent = money(st.amount);
+      find("ppcd-move-out").innerHTML = moveOut(data, st);
+    }
+  };
+  const onChange = (e) => {
+    const name = e.target.dataset.set;
+    if (!name) return;
+    set(name, e.target.value);
+    draw(e.target.id);
+  };
+  const show = (box, mark) => {
+    const el = box.querySelector(".ppcd-tip");
+    box.querySelectorAll(".ppcd-on").forEach((x) => x.classList.remove("ppcd-on"));
+    mark.classList.add("ppcd-on");
+    const [title, ...lines] = mark.dataset.tip.split("\n");
+    el.replaceChildren(Object.assign(document.createElement("span"), { textContent: title }), ...lines.map((l) => {
+      const [value, name] = l.split("\t");
+      const row = document.createElement("div");
+      row.append(Object.assign(document.createElement("b"), { textContent: value }), ` ${name}`);
+      return row;
+    }));
+    el.hidden = false;
+    const [b, m] = [box.getBoundingClientRect(), mark.getBoundingClientRect()];
+    const wide = el.offsetWidth;
+    const right = m.right - b.left + 10;
+    const left = right + wide <= b.width ? right : Math.max(0, m.left - b.left - wide - 10);
+    el.style.left = `${left}px`;
+    el.style.top = `${m.height > 60 ? 8 : Math.max(-el.offsetHeight + 6, m.top - b.top - el.offsetHeight / 2)}px`;
+  };
+  const hide = (box) => {
+    box.querySelector(".ppcd-tip").hidden = true;
+    box.querySelectorAll(".ppcd-on").forEach((x) => x.classList.remove("ppcd-on"));
+  };
+  const onMove = (e) => {
+    const box = e.target.closest?.("[data-plot]");
+    if (!box) return;
+    let mark = e.target.closest("[data-tip]");
+    if (!mark && box.classList.contains("ppcd-dots")) {
+      // The nearest campaign, so nobody has to land on a small dot.
+      const far = (d) => { const r = d.getBoundingClientRect(); return Math.hypot(r.left + r.width / 2 - e.clientX, r.top + r.height / 2 - e.clientY); };
+      mark = [...box.querySelectorAll("[data-tip]")].sort((a, b) => far(a) - far(b))[0];
+      if (far(mark) > 48) mark = null;
+    }
+    if (mark) show(box, mark);
+    else hide(box);
+  };
+  const onLeave = (e) => {
+    const box = e.target.closest?.("[data-plot]");
+    if (box && !box.contains(e.relatedTarget)) hide(box);
+  };
+  const onKey = (e) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    const tab = e.target.closest('[role="tab"]');
+    if (tab && (step || e.key === "Home" || e.key === "End")) {
+      const ids = [...root.querySelectorAll('[role="tab"]')].map((b) => b.dataset.view);
+      const i = e.key === "Home" ? 0 : e.key === "End" ? ids.length - 1 : (ids.indexOf(st.view) + step + ids.length) % ids.length;
+      e.preventDefault();
+      go(ids[i], true);
+      return;
+    }
+    if (!e.target.matches("[data-plot]")) return;
+    if (e.key === "Escape") hide(e.target);
+    if (!step) return;
+    e.preventDefault();
+    const marks = [...e.target.querySelectorAll("[data-tip]")];
+    const at = marks.findIndex((m) => m.classList.contains("ppcd-on"));
+    show(e.target, marks[at < 0 ? (step > 0 ? 0 : marks.length - 1) : Math.max(0, Math.min(marks.length - 1, at + step))]);
+  };
+  const beforePrint = () => { st.all = true; draw(); };
+  const afterPrint = () => { st.all = false; draw(); };
+  const events = [["click", onClick], ["input", onInput], ["change", onChange], ["pointermove", onMove], ["pointerdown", onMove], ["pointerout", onLeave], ["focusout", onLeave], ["keydown", onKey]];
+  draw();
+  events.forEach(([name, fn]) => root.addEventListener(name, fn));
+  window.addEventListener("beforeprint", beforePrint);
+  window.addEventListener("afterprint", afterPrint);
+  return () => {
+    events.forEach(([name, fn]) => root.removeEventListener(name, fn));
+    window.removeEventListener("beforeprint", beforePrint);
+    window.removeEventListener("afterprint", afterPrint);
+  };
+}
+
+const LOGOS = {"google":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAA2CAMAAAC7m5rvAAADAFBMVEVMaXEA//8yga4uidwAXaH7xwcQYQAIev8tidxOqv/+vAD9vAAkp0kuitz/7AAtit0lwGAuitwtidwsidolp0otit7/dAAujOEtit4qq0kqids2qUQqiNsujOIvjeNPsD0tjOEti+EujuQui+Atid4ujeMujuIvjeMujOAsit4ujOAvjeIif9wujuMtf8ssjN//twAUpU76vQEujuMujeIcgOYnq0otjeIujeQujOAvj+QviNsui98ujOAvjuMujuQtjOAvjuQvjuQlh9kvqUYvjOEti+H/wgAti98kp0kujOL/wgD/vQAxj+L/vAD+wgD+wQCLiSb+wwD9wQDxswX7wAEwrUn/xQD9wQH/vwAnrEsqq0n/wQAvjeL/vwAtit8ti+L/vwAvjOH/vwD/wwAnqkonq0o5rUUlqEopq0kurEcqqkgprUsrrUozskf/vgAor0wujuUqqkn7vQApr0s7r0Qxoj8hpkowjuU0i9Utit3/wgAzi9e6uBmyuRsui9//nwD/xQD/wQCutRv8wAHSuA/7uwL/wABXrjclielpnKU/j8cur0jHsjv8wgIvjuD/xwAhiPAji/CitSF4n5PYvA/8wgH/wAC0tRj/wgD/xAAfhuyBoYv9wwBrmZv/0QAvq0cprEk1q0cuit3+vQAlqEr/vwD9vQD/ygAxkusvjOExlOz7vAIvjuMxlO4nqEn/vQAwkOf/wgD8vQD/xgAxi9n9vQExk+wvj+Yuitwfhuwwi9r/wAAwitsntE8wkekui98Upk8ui94dp00oqEn/yAAvj+UlrUwoiORIqz0mqEohp0spqEjuvAYih+kiiOsms08lqksylvEtit4otVAmsU4rid8gqk32vQYYp07/xAEos07uuhFCj8irqljHsToor03htyCNonhbla1xrzB3nI94sC7LuBE1jNWUpHHqvAcztUtarTjatSY1qUSzrFCuvx+jtB8Yp05IkcBwm5c0lOczqUVprzNBq0HUtC1asjo+tkhhl6d2paGWpG/+vQAdGHKGAAAAz3RSTlMAAQP+AQIBAvwD/vz8/QH7Av7+Gv7+Auv9qSMdF8mpCbh73oUulVr9/DP29AfsCygN/Tf7RwXvbuSPvhUsZ9iw1PeNEUJUTsM4+p+iJM4V4IsG7nsbV2+Uuf34nPf3QGA+LO5krNnhFv6kXbbVwjJD84POTunmJPzPSeDNc5X82wi2ZP3Y/f5zKf7+IPDT93Yl75CBcNv76v1c+fvo1fwcK28r//////////////////////////////////////////////////////////7OjUEZAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEU0lEQVR4nK2Wd1TbVhTGr+3Iki1kyzUHCoQNYYRSIKMZzV4le4/uXbr33ivde+/xjrEtm1qMmgwaljEBQkN2SNom3Xud7qmeJy/p2cZwTu/f+p3v3u97evcB/M9F07RmpAxv0MuoYUSUFqAsvaRgKoCGHwllzZ9ZKhSn5syjgR4+NSbV5W9DSGh15liHy2nhFlcRw1mQRceY35puhWH1qYUb649lULDMrimjhkONghVLNoUpzE2DYfhpgKd/UVCIE/JGQ8IATfDayzvfVmDI7JqdWI6Cdf+8tFWJWfacVpDITQqqXvz7XRWGGOeMRF2mwHrHqzvVGOLq5w/dJgVrmjb8u0U1G0LcpiVlMEQMJqh45dCGP/arKYSY5hOGkqNglYNtbPlZbSVCOiHVGn+8FFi8stborv12657NpFxhfDMpWNTFSpK75SNyOgsad1I8joLTG4xeSfKK772//R1CrjUnbpcpC5pYScJyH2whMkBM65jYrlBwDm5RkiS7JH1MRI44//TyWCGYYOmyhgAmuWuPbCdMQYwrN5YcBcsdQQq3+Snpik44Lj3alRQ461TRGMbED7/YHxXCwmg5E5wbnEwud8uXpBzaXHQmKUfB1QEXg+UVD/4UHcIUPal1x80qTHK3fE+aiRjnGeo2Kbgv4kegvOKDD5Ah1OXNUYZugtXPtYT9CNTGpkee6CBcMbvylXIUrHOwdrs9SOAyio8+/qSLIUJoG3t8xBUKqp51i6Iout1hjHUsh4dSBR05XVYEM8H6LvZgf79bFBuDimzDsqUAj7nMhCucf3yoTQpeaHr+t99//a7ns89Fb2MA67oLKCi/wX8MIVefqQU5BhNUPPNn5WBnX1/nYOcn/SLm2KYFenzTzq8nMMQ4g/cDD0/9VenzeXp7PT5Pe89Xol3yGhsuBwpAAzOcpCvCpKk4BD3c//CBHbZg7Wj/xi7ZWcciTAENJbM6LIScazbemjykDVSHKJvN1/6juLF25WJIwZ0YYDLpigXNki/pN0+2JUcwT2ePm3WsksVwl9ZJAkdmXoinW3tYIWaz9fbde+ieCjAFXDbANHI6ru72MgA4ZSBJifkG7+5aExTD206bSbgpHxWANAKr/OHOkJa8W8f71UfFgopLotU8g7dVhcVkN7PUbeo6SrHaG0ojbbbrv75VteNpOHFsh1KPq7upHABeVzlZc+Da1YoeZVeubFbKmZ0LQYtz26aQq967lnhQaGBOXl2E0+mK8L3Ow3XXdIe4muptl64IHFWl3Dxn+MVhMe+eLP87PMy9Yl9SdU1yck110t5LMqJfLzTkugTGzOl0HFO8Oyv4C/Bw2VWH93Xv2tU9cDTtglhvHhq/puqFNsHfPC5/QuhO5yH7oovPnzjxvAvngibmXtGCNTcztfTsmYUFQIc3Aa8ByM7IyAbg47yv8JkfnW6dAKBV7A994PN4EPbTgD/XG8gtoOd5wsEokk70RcL6DyyXUf3n1rjlAAAAAElFTkSuQmCC","microsoft":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgICAgIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxMC41IiBoZWlnaHQ9IjEwLjUiIGZpbGw9IiNGMjUwMjIiIC8+CiAgICAgIDxyZWN0IHg9IjEyLjUiIHk9IjEiIHdpZHRoPSIxMC41IiBoZWlnaHQ9IjEwLjUiIGZpbGw9IiM3RkJBMDAiIC8+CiAgICAgIDxyZWN0IHg9IjEiIHk9IjEyLjUiIHdpZHRoPSIxMC41IiBoZWlnaHQ9IjEwLjUiIGZpbGw9IiMwMEE0RUYiIC8+CiAgICAgIDxyZWN0IHg9IjEyLjUiIHk9IjEyLjUiIHdpZHRoPSIxMC41IiBoZWlnaHQ9IjEwLjUiIGZpbGw9IiNGRkI5MDAiIC8+CiAgICA8L3N2Zz4=","meta":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAA2CAMAAAC7m5rvAAADAFBMVEVMaXEAfvcAffYAfvgAqv8A//8ARVgAVf8Af/8AAP8Af/8Af/kAb+IAgPkDaOICaOMAgPoAZ+MAZMcAevMAfPYFaOEFaOEFZ+AAgPoBa+cAfPYAfPUAfPUAVaoAgPwAdfAAgvwAe/QAffgDaOIBaOMAcOkAfPYFbOUAb+sBaugAZeECc+0AfvkFauMCcesAfvkBdvEAffkAfvgAf/wCbusEcOkCaugAZ+UAY9oAZeEEaugCa+cBaOUCauQAffkAePIAdfAAgfwAePMAauUAffYAb+oAfvoAgfsEbecAce4Bd/MBaecCaegAZuEFa+QBaugAcOwAf/oAdvAAhP0CaOYAZN8Af/oAY98CePEAgv0AgPsAf/wAg/0Agv4AgvwDbOkAg/sAf/oAevkAf/oAgfwAgvwAcPIAfvkAffgAgfsAgvwAgv0Af/oEbOoDa+QBaeYAhPwCauYEbOsAaOcAaugBauYEbOkBaeUDde4Da+MEbOoAYd4AgvwAffgAhP0AffkAgPwAfPcBfPgAe/YBcO4Ba+YAgPsAfPkAgf0Aa+oBfPYAbekAZeUAffkBffgAe/kAg/sAgvoAgfsAfvcAgv0DdPAAP/8Acu4Eb+4Ace8CaOQAd/MCc/AEcOwAePMAdvMDaeUAe/cAePYDcu4Ece4GaeMFb+sEcOkAhfwAYt4Cd/AAbOwFa+cAgPsAhP0AZuYAZuYAe/cCePMAZeUAgPsAfvcAgPkAffcAZuQAfvoAffgAffcAaOMAaeYAd/YAbOcAa+gBffgAdvICauYBbOgAhf8Ag/8FaOIAhv8Af/kAiP8AgPoAh/8Db+gFaeIAfvgCaeQFcPEAb/QBbOsAfPYFbOYEcfQAZuIFbusAevUAf/sFauQAf/8Cd/kAZ+QAa+0Aif8EdfYFcO8AZOEBfv8AbvEFZ+ABgf8Ca+kCdfQAaeUAcPIAg/0Abu4Bc+4Agf0Aa/AAaegAdPcBe/oBdfAAgPwAe/4EbewAi/8GauYAhP8Ace0Agf4DfPsDefgAaOmo+xDBAAAAxXRSTlMA/P79AwEBAwIBBP0H/v77/v0E/fv8/v38/gr+/AMnDn39RPz9ESH9FHf8/fv+/jr+bWZMnvyGhAz+pYFSM739+8D+/Pv+t/f6XHxoj/781fpBLP3i/mn8/Kpfrtm28fIUdh5Y/dca5y/545rKrSZckn750uZLv938SM8b3tnohFyOfEtMT6FI0FTsOh5v35xQp8v7NI4EtbTXX5bAcXBuioZyxvLN4GvFRrbA6I3h718jV7L6rLjx7eL00byK1ULc8PX3ogRicsUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAXUSURBVHic7VZ3WBN3GH4vucvd5Qgr3AVI2ENAAiLiVqQN4gK31j1Rq7Z1tbZaa6tt7V7avffee4/nSbhM9lK2ICigVm3VNLZ9jpBw2vpvn/7h76+77773W+/3/b4Drpz/z2GjaJqmoy4VUzRJkiR1GVAU7Xsi5UjKJ6aZf0MxLEbeP3Vz6g3jAsD6LYChEBP/4J6s+OVgafYf8dFIGbO9q7uiuyNiemoSfBoklu9e63GLZs/ah6MlGxejGNy7raIrJCgoKCiwq2bOWMl5H2rf1+bguDCTQR8sFqxQURfhVAxGnPw1LaSprKysLDEwoav3JZZiARpZqw9qwwylVr3BZOAcn0dCjmMwrSKtsKkpMSgxKCGwrEwIqhmtVrE0Vrj12jiP55svV5tL4/Rhji8CMJAfjdSOtFG1IQnNFb0d3ZUJgWUCXzMaagy1GLR6y8Ts5JWZdyztMVSZbHfDX88ovP3rqFG1hYkdW1NvHDtie3eRUBLI10xD/Gd6bdXqrD4aEL3RbSg1ObJA9pcDMdP/mls4KqR5RChYFpHDz5YdKRF0dWOKPVr9wVVQkyoVrUZMnluvsC6N7vdHY8TJ+YcL05qngg6l6VAGN2wpkXBn6/VxlgcR6s2GxJpbTyhMjgVemAoPfFg793BaxzSo+xRUoXimMkEoEXRGrXi3n0Gokd2jUCh7ZvbhaAw/Of9wWuXWgSKpsbmcLxEE3ZldSbKKk1hgNhHiIgnGImlO09zCwt6xkHUUrivnBUHX9ibUcpoyraVKa8EsMKDxUfP82pDed2WEQIWU7ed1gq7r9ZFyMYWJZmK/LRahYPBpc1pTSPdkmTMwiL7vkE4QdDVjfPX2Rnm7mUh3PyY9r/mqKSSxcluS3CyLJbacI4Kgc00aN8AvKKy57zfCeu06AGObQ45dfWqY3Jka80RlqVEnuPi2m1QycwwmigRhGwrg+4qgYxGn5DEy+Pi2E0pN1Xmdy8W3TZV9IRFr20/YNgD4ruPqiPwZ18tiYbBIJBSOJaPLeRdf/d7OAQ5I7HUThHkjEPlTb0RE99OyziZxu0hw9tkHdi47L7j48mHw3xEMogvshGV9Eh5YVunMb3xywBmF5es9yvSWDUBqOe9y8XW3+MOkkLTWQ9gLkjGuMj9/xu/PDiQQhQ02QnNiaTKogB11vIuv2+EnTwXVPW6C8xzAj935f8z4fYqfHhL7LEprekssSBq31PEuI18z3G+URZ6Z4MzxuOtUxh+D21+QTVGxRcm5F8eABYPRbbzRaNziJ4/CEpEgxGzc25hxfEL7iz4Yifdb0u2cbaEkYHD9skNGY0LbTb5iMphoNinER3Bn4+AzExpe6YeRiJ+t0XCOPFXfK40xNbzxUFHr83ii39t4i0lhzsb9R88MmdBwhxfGIKXYzWk0szO9UbEYOb3OWD3I+dosHwvfdpqUnkwk/3LVkNyG8X1qFIlHbeH28JZNvhrQuLGtqLp60NHnoqQrksLKn60KiYCAH04Pya0PW4cAWq1GrI2zc+5bU/yNwWBYa1G1c1Lj4yBD6QDpLlNYiiOBhxty67Wd4wNAsYh1hGs0weIjAyxSSHmjblC1M6d1inR1r3zooMEgPgoguz23vj7O8tjC+IV5Dk5jTz+3ST5jNO5qG1TtdOb8+c4n8VkP/RanMJhXAQjd2KCtqlL0OCwOkdPYw21vRcpHT7prWoucTmfG6QunOzmt3nBicYwk3dtpUJSWKpVKjrPbw8UPkmXDIDUUhesaJzkzBg+++ZprtHp9mGOol9OXbfsJzmq12+1cuu22dfKB9aYX+VRjTk7G8TO5Wq3WYFvgrZcKu91icHp4eDjXc+6e6EtREi5gWOtRr7dgcZFv69CYOb7A0dJiM6+Pjbw4wv5GZXDnqxMutHs6rbvmkWx/5iwDKnrVith58TFg/nVBswzoWZOn7BmaGdm/L72t6FOm/7GdfR/6+Wdl3EjdIP1DkJcD9S1cSeGyZq+c//b8DZqVzzO7CQ3yAAAAAElFTkSuQmCC","linkedin":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAA2CAMAAAC7m5rvAAACf1BMVEVMaXEAeroAd7UAAP8Af38AeLgAdbQAd7UAdrUAdrQAf7gAeLQAdrQAebgAeLcAd7UAdLUAdLkAd7YAe7YAerkAd7YAergAeroAeLgAd7cAeLYAebkAd7UAd7X////8/f4AcLEDebYAbrD7/f4CeLYCeLUAcbIBeLUAb7GgzeNcps4CebZ0tNYAc7MAcrL9/v7+/v8Ab7AAdLO32eqoz+WYx+H5+/0Bd7UEebYBeLYAf8H+///B3e0Ae7sAgcQAbbAAeroAcbH+/v4AdrX6/P3A3O1ztNYAeLUCd7UAe7r8/v4AdLS11+n4+/0DeLYAdrQGebbx9/uXx+C/3Oyv0ugAgcMAersQfLegzOMAaK201ukAdbRbps4BcrIUgLpEmMfS5vE1ksSHvdsDd7QdhLwykMKLv93r9PkYgrqx1Ohzs9bw9/schLxNnsrf7fUAaKyXxuCbyeEBdLMIdbRLm8jj8PYehb2Autkoir/t9vl8udiPwt4Dc7OeyuJAl8b1+fyz1ulwstXH4e8Ge7e93Oy22Orb7PQRe7imz+UBebUBdLRYpM1On8pOoMvN5PCkzeTf7vWs0uYWf7m62ustjMGWxuDI4O98uNj9/v/5/P242eq21umnz+V1tdZJm8hQoswjh71Tosz6/P4Id7W82+uKwN232OpDmsjm8viw0+i+3Oz6/f0EdLMbg7vG4O6izOO21+nD3+1SosyayOFAmMemzuW12OmizeOTw97E3u4Af8IEdbSz1em01+nD3u2x1eiKwNyhzOMehr232OkBdbSkzuSfy+Mkib8Zg7sAba+y1eguj8Imir9dqdA4lMRZps4AbK+mz+Rapc4hh71xs9UUeFW9AAAAHXRSTlMAyPwBApD5/v37EhH91NanOzs8PKSmkKTV1ZCk1aNhLfgAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAMNSURBVHic7ZbVVxtBFMYHCARoKS3U27mzSVbSQnaTbUscEoK7tKWUuru7u7u7u7u7u/9BPZuFQtpQZnnoU+/TvWf3d76Ze3dnPoSidKh1dCtMGa2i2yBdFEI6FJ/odfloMZ/LmxiPdAi1iEiPjIulxWLjItMjWiCEOqTH6LGG0Mf0aYtQsrelJgpjfUtvMop2xWmjMI5ztUcdfdT7qotYXwLSuEI19CEY53A6HQKmiIZYiiVD5I3rnE1TelSfs8yRkyf27d7Gr6VQq9diDpWDNRO27BBZeoyTL56BLEL2wqaygJ0ac2QchGMAACbYaDNQYynmy0BUbF6GgxozGHeCScXGacFs1yDLCiBJBSOb7skvzI7lh1BACIE7jIZOYqGw6qXkhuIn9wMhb9gFTvijsw3GLbwQ33/8/Nqfh7HAqoHtBrZUlgsDhpJGMWzxf6mufsvLGBfaGIZhbLwzz2wuGzNi0HAjn9IIxomf3vUv6l/09btc8+bpg95ne+8/bL5wdOuqueNHD6kYasvLDYsZjK+UCRD4wTDflBESKDp+CqzKUNwgDRtoD4/Z+kExIWmQyjDdIY2QLDh3Bc6bpMxMiZgIjDKz4dW6qWo5DDNA/WDcQNxWt5KBlcDgBoMJg6UqakEMrEQCIMF1EhjLcJTYHshcnKVuzwrlE2SOCpOgctGsObPTQFmoBBPNBhqsAJZNt01bMHlpsDJBav0n/jdMghnG5ZwjsHomSAo230ijJsGkqlI7xiX+JUppgoVUGIEVonL6GYxT1XKzOYUKW8krrTMYp6jlGkqsRy3WSy17/sfgX7QkRxtW93fnKL9pmpLdUjFbhVreDK92u1bNXKe2vVbtuloeCIdx4g2Px5P96PkHuebZ47vZnspd63nlGGDF01ezPZ7sSxuC5e+XcK7IWywWi9+CsexXMpEPeSCK4a981ikIgsA6lVNZyQQ25AHHhb/y6UOPEpphZ/ITmmuekvpqt2p9kxBq20erMUzvgpprQ3Uovp3XlU+L5d/ztgua3qDF7kSLde0ctNg/ASTqox/fiPPDAAAAAElFTkSuQmCC","reddit":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgICAgIDxwYXRoIGZpbGw9IiNGRjQ1MDAiIGQ9Ik0xMiAwQzUuMzczIDAgMCA1LjM3MyAwIDEyYzAgMy4zMTQgMS4zNDMgNi4zMTQgMy41MTUgOC40ODVsLTIuMjg2IDIuMjg2Qy43NzUgMjMuMjI1IDEuMDk3IDI0IDEuNzM4IDI0SDEyYzYuNjI3IDAgMTItNS4zNzMgMTItMTJTMTguNjI3IDAgMTIgMFptNC4zODggMy4xOTljMS4xMDQgMCAxLjk5OS44OTUgMS45OTkgMS45OTkgMCAxLjEwNS0uODk1IDItMS45OTkgMi0uOTQ2IDAtMS43MzktLjY1Ny0xLjk0Ny0xLjUzOXYuMDAyYy0xLjE0Ny4xNjItMi4wMzIgMS4xNS0yLjAzMiAyLjM0MXYuMDA3YzEuNzc2LjA2NyAzLjQuNTY3IDQuNjg2IDEuMzYzLjQ3My0uMzYzIDEuMDY0LS41OCAxLjcwNy0uNTggMS41NDcgMCAyLjgwMiAxLjI1NCAyLjgwMiAyLjgwMiAwIDEuMTE3LS42NTUgMi4wODEtMS42MDEgMi41MzEtLjA4OCAzLjI1Ni0zLjYzNyA1Ljg3Ni03Ljk5NyA1Ljg3Ni00LjM2MSAwLTcuOTA1LTIuNjE3LTcuOTk4LTUuODctLjk1NC0uNDQ3LTEuNjE0LTEuNDE1LTEuNjE0LTIuNTM4IDAtMS41NDggMS4yNTUtMi44MDIgMi44MDMtMi44MDIuNjQ1IDAgMS4yMzkuMjE4IDEuNzEyLjU4NSAxLjI3NS0uNzkgMi44ODEtMS4yOTEgNC42NC0xLjM2NXYtLjAxYzAtMS42NjMgMS4yNjMtMy4wMzQgMi44OC0zLjIwNy4xODgtLjkxMS45OTMtMS41OTUgMS45NTktMS41OTVabS04LjA4NSA4LjM3NmMtLjc4NCAwLTEuNDU5Ljc4LTEuNTA2IDEuNzk3LS4wNDcgMS4wMTYuNjQgMS40MjkgMS40MjYgMS40MjkuNzg2IDAgMS4zNzEtLjM2OSAxLjQxOC0xLjM4NS4wNDctMS4wMTctLjU1My0xLjg0MS0xLjMzOC0xLjg0MVptNy40MDYgMGMtLjc4NiAwLTEuMzg1LjgyNC0xLjMzOCAxLjg0MS4wNDcgMS4wMTcuNjM0IDEuMzg1IDEuNDE4IDEuMzg1Ljc4NSAwIDEuNDczLS40MTMgMS40MjYtMS40MjktLjA0Ni0xLjAxNy0uNzIxLTEuNzk3LTEuNTA2LTEuNzk3Wm0tMy43MDMgNC4wMTNjLS45NzQgMC0xLjkwNy4wNDgtMi43Ny4xMzUtLjE0Ny4wMTUtLjI0MS4xNjgtLjE4My4zMDUuNDgzIDEuMTU0IDEuNjIyIDEuOTY0IDIuOTUzIDEuOTY0IDEuMzMgMCAyLjQ3LS44MSAyLjk1My0xLjk2NC4wNTctLjEzNy0uMDM3LS4yOS0uMTg0LS4zMDUtLjg2My0uMDg3LTEuNzk1LS4xMzUtMi43NjktLjEzNVoiIC8+CiAgICA8L3N2Zz4="};
+const raw = document.getElementById("report-data").textContent.replace(/\/\* REPORT DATA (STARTS|ENDS) \*\//g, "");
+try {
+  mount(document.getElementById("report"), JSON.parse(raw), LOGOS);
+} catch (error) {
+  document.getElementById("report").textContent = "The report data has a mistake in it, so the dashboard can't be drawn: " + error.message;
+}
+</script>
+</body>
+</html>
