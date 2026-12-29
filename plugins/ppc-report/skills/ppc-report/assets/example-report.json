@@ -167,12 +167,48 @@
     {"name": "dental implants near me", "campaign": "Google implant search", "status": "Added", "spend": 940, "impressions": 2450, "clicks": 171, "conversions": 14},
     {"name": "free dental implants", "campaign": "Google implant search", "status": "Not added", "spend": 210, "impressions": 690, "clicks": 48, "conversions": 0}
    ],
+   "ads": [
+    {"name": "Dental Implants in Portland", "campaign": "Google implant search", "strength": "Good", "headlines": ["Dental Implants in Portland", "See Prices Before You Book", "First Visit This Week"], "descriptions": ["One dentist from the first visit to the last. Pay monthly if you like."], "address": "northwind.example › implants", "spend": 2210, "impressions": 6300, "clicks": 440, "conversions": 32, "verdict": "keep", "line": "32 of the campaign's 41 conversions."},
+    {"name": "Missing a Tooth?", "campaign": "Google implant search", "strength": "Average", "headlines": ["Missing a Tooth?", "Talk to a Dentist"], "descriptions": ["We'll tell you what your options are."], "address": "northwind.example › implants", "spend": 970, "impressions": 3100, "clicks": 170, "conversions": 9, "verdict": "watch", "line": "$108 each. The other ad gets them for $69."},
+    {"name": "Northwind Dental: Official Site", "campaign": "Google brand search", "strength": "Good", "headlines": ["Northwind Dental: Official Site", "Book Online"], "descriptions": ["Book a visit in two minutes."], "address": "northwind.example", "spend": 420, "impressions": 2100, "clicks": 520, "conversions": 36, "verdict": "keep", "line": "People who already knew the clinic."}
+   ],
+   "lines": {
+    "tabs": [
+     {
+      "name": "Headlines",
+      "rows": [
+       {"name": "Dental Implants in Portland", "campaign": "Google implant search", "impressions": 5900, "clicks": 415, "conversions": 30},
+       {"name": "See Prices Before You Book", "campaign": "Google implant search", "impressions": 3300, "clicks": 262, "conversions": 21},
+       {"name": "Missing a Tooth?", "campaign": "Google implant search", "impressions": 2900, "clicks": 158, "conversions": 8}
+      ]
+     }
+    ]
+   },
+   "extras": {
+    "tabs": [
+     {
+      "name": "Sitelinks",
+      "rows": [
+       {"name": "Prices", "impressions": 4100, "ownClicks": 62, "adClicks": 290, "conversions": 25},
+       {"name": "Meet the dentists", "impressions": 3600, "ownClicks": 21, "adClicks": 251, "conversions": 17}
+      ]
+     },
+     {
+      "name": "Callouts",
+      "rows": [{"name": "Open Saturdays", "impressions": 5200, "adClicks": 398, "conversions": 27}]
+     }
+    ]
+   },
    "devices": [
     {"name": "Phones", "spend": 2510, "impressions": 8300, "clicks": 835, "conversions": 54},
     {"name": "Computers", "spend": 1090, "impressions": 3200, "clicks": 295, "conversions": 23}
    ]
   },
   "meta": {
+   "ads": [
+    {"name": "Before and after", "campaign": "Meta whitening offer", "format": "Image", "frequency": 4.2, "text": "Two visits, no sensitivity gel to sleep in.", "headline": "Whiter teeth by summer", "button": "Book now", "spend": 1080, "impressions": 86000, "clicks": 690, "conversions": 24, "verdict": "fix", "line": "Seen 4.2 times each. Fewer people click it."},
+    {"name": "The dentist explains", "campaign": "Meta whitening offer", "format": "Video", "frequency": 2.1, "views3": 9400, "viewsAll": 1150, "text": "Does whitening hurt? Our dentist answers in 20 seconds.", "headline": "Ask us first", "button": "Learn more", "spend": 420, "impressions": 32000, "clicks": 370, "conversions": 14, "verdict": "keep", "line": "14 of 38 conversions on 28% of the spend."}
+   ],
    "placements": [
     {"name": "Instagram Feed", "spend": 820, "impressions": 61000, "clicks": 590, "conversions": 24},
     {"name": "Facebook Feed", "spend": 680, "impressions": 57000, "clicks": 470, "conversions": 14}

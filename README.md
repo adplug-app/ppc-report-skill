@@ -66,13 +66,15 @@ The dashboard is a PPC report template in one HTML file, and the skill fills it 
 |---|---|
 | **Overview** | Spend, leads, cost per lead and qualified leads against the target, what changed, and the one thing you need from the client |
 | **Compare** | The channels side by side, and a verdict for each campaign, such as keep, fix or watch |
-| **Google Ads report** | Search terms, keywords and Quality Score, devices, day and hour, impression share |
-| **Microsoft Ads report** | Search terms, impression share, and LinkedIn profile data by industry and job function |
-| **Meta Ads report** | Each ad with its frequency, placements, age and gender |
-| **LinkedIn Ads report** | Job function, seniority, company size and industry, formats and lead forms |
-| **Reddit Ads report** | Communities, keywords and placements |
+| **Google Ads report** | Each search ad with its numbers and a verdict, headlines and descriptions, sitelinks, callouts and other assets, Performance Max assets, search terms, keywords and Quality Score, devices, day and hour, impression share |
+| **Microsoft Ads report** | Search terms, impression share, LinkedIn profile data by industry and job function, and ads |
+| **Meta Ads report** | Each ad with its text, frequency, cost per conversion and a verdict, placements, age and gender |
+| **LinkedIn Ads report** | Each ad with its text, cost per conversion, engagement and a verdict, job function, seniority, company size and industry, formats and lead forms |
+| **Reddit Ads report** | Communities, keywords, placements and ads |
 | **Budget** | Spend against budget, and what might happen if you moved some of it |
 | **Notes** | What happened, why, what's next, and one ask |
+
+The Google, Meta and LinkedIn pages show the ads right after the trend, so your client can see which ones work and which to replace. An ad that hasn't spent enough to judge says "Too early".
 
 If there's no data for something, it's left out. The skill tells you what's missing and how to get it.
 
@@ -80,7 +82,7 @@ You also get the text for the email: a summary under 60 words, up to three findi
 
 ## From exports instead
 
-Export campaigns by day from each ad platform, for last month and the month before. From Google, Microsoft and Meta, also export one row per campaign per month, with search impression share (Google and Microsoft) or frequency (Meta). Attach the files and your client's own lead count, then paste this:
+Export campaigns by day from each ad platform, for last month and the month before. From Google, Microsoft and Meta, also export one row per campaign per month, with search impression share (Google and Microsoft) or frequency (Meta). For the ad reports, add the ads from each platform and the assets report from Google. Attach the files and your client's own lead count, then paste this:
 
 > Use the PPC report skill to make last month's report for [client] against the month before. I've attached the ad platform exports for both months and their own lead count by platform. A lead is [a quote request or a call]. The target is [how many] leads at [cost] each, on a budget of [amount], and it's for [their CMO].
 

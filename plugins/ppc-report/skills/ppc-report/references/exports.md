@@ -15,6 +15,19 @@ These two files are enough for a report. Everything else makes each channel's pa
 | Clicks | Clicks, Link clicks |
 | Conversions | Conversions, Results, Leads |
 
+## Ads and assets
+
+To show how each ad did, ask for these too, for the report month:
+
+| Platform | Export |
+|---|---|
+| Google Ads | **Ads**, with the headline, description, path and ad strength columns. **Assets**, once for headlines and descriptions and once for sitelinks, callouts and the rest, with the segment "This asset vs. Other" on the second one. For Performance Max: **asset groups**, and the assets in them. |
+| Meta Ads | **Ads**, with body, title, call to action, frequency, link clicks, 3-second video plays and video plays at 100%. For ads that mix several pictures or texts, the same with a breakdown by image or video, text, headline and call to action. |
+| LinkedIn Ads | **Ad performance report**, with the intro text, headline, format, engagement, leads, lead form opens and video completions. |
+| Microsoft Ads, Reddit Ads | **Ads**, with the usual columns. |
+
+If an export has the numbers and not the words, show the ad with its name and format. Don't make the words up.
+
 ## Traps
 
 - **Title lines and total rows.** Google Ads puts lines above the header, and many files end with total rows. Drop both, or spend counts twice.
@@ -22,6 +35,7 @@ These two files are enough for a report. Everything else makes each channel's pa
 - **Currency.** Never add two currencies. Convert with a rate and a date the user gives you, and write both in the notes.
 - **Google "All conv."** also counts secondary actions and people who only saw an ad. Use "Conversions", the same column for both months.
 - **Meta "Results"** can mean something different for each campaign: leads for one, link clicks for the next. Check the result type and only use the one that matches the client's lead or sale.
+- **Assets don't add up.** One click counts for every headline and sitelink that was showing. With "This asset vs. Other", each asset has two rows with the same impressions: count the impressions once, and keep the two kinds of clicks apart.
 - **Meta clicks.** "Clicks (all)" includes likes and profile taps. "Link clicks" doesn't. Use one for both months and name it.
 - **Frequency doesn't add up.** It's impressions divided by reach, and one person can be reached on many days. Use the monthly file.
 - **LinkedIn** can have both leads (from its forms) and conversions (on the website). Pick the one that matches, or show them separately.

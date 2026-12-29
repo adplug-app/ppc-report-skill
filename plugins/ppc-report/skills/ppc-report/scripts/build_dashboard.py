@@ -106,8 +106,10 @@ for crm in ("crm", "crmBefore"):
         problems.append(f"{crm}: some channels have a count and some don't, so the total cost is wrong. Set 'leads' to null in all of them, or 0 where the client had none.")
 
 # --- The channel reports: you give the rows, assets/report-blocks.json has the title, the columns and the drawing. ---
-TEXT = {"campaign", "status", "match", "strength", "format", "expectedCtr", "adRelevance", "landingPage"}
-WORKED_OUT = {"ctr": ("clicks", "impressions"), "cpc": ("spend", "clicks"), "conversionRate": ("conversions", "clicks"), "costPerConversion": ("spend", "conversions"), "sentRate": ("sent", "opens"), "seen": ("impressions", "reach")}
+TEXT = {"campaign", "group", "status", "match", "strength", "format", "expectedCtr", "adRelevance", "landingPage"}
+# Not every ad or asset has these, so a row without them is fine.
+SOMETIMES = {"strength", "frequency", "ownClicks", "adClicks", "views3", "viewsAll", "engagements", "opens", "sent", "messagesSent", "messagesOpened"}
+WORKED_OUT = {"ctr": ("clicks", "impressions"), "cpc": ("spend", "clicks"), "conversionRate": ("conversions", "clicks"), "costPerConversion": ("spend", "conversions"), "sentRate": ("sent", "opens"), "seen": ("impressions", "reach"), "cpm": ("spend", "impressions"), "engagementRate": ("engagements", "impressions"), "watched3": ("views3", "impressions"), "watchedAll": ("viewsAll", "impressions"), "openRate": ("messagesOpened", "messagesSent")}
 
 
 def check_rows(where, rows, cols):
@@ -116,10 +118,42 @@ def check_rows(where, rows, cols):
         if not r.get("name"):
             problems.append(f"{where}: a row has no name")
         for k in wanted:
+            if k not in r and k in SOMETIMES:
+                continue
             if k not in r and where.split(".")[1] != "rivals":
                 problems.append(f"{where}: '{r.get('name')}' has no {k}. Use null if the export hides it.")
             elif k not in TEXT and r.get(k) is not None and not isinstance(r[k], (int, float)):
                 sys.exit(f"{where}: {k} of '{r.get('name')}' has to be a plain number, not {r[k]!r}")
+
+
+def check_ads(where, rows, target):
+    """What a preview is drawn from, and whether a verdict has enough behind it."""
+    for r in rows:
+        name = r.get("name")
+        for k in ("headlines", "descriptions"):
+            if r.get(k) is not None and not (isinstance(r[k], list) and all(isinstance(x, str) for x in r[k])):
+                sys.exit(f"{where}: {k} of '{name}' has to be a list of texts")
+        if r.get("image") and not str(r["image"]).startswith("data:image/"):
+            problems.append(f"{where}: the picture of '{name}' is a web address, which stops working after a while. It was left out. Put the picture itself in as data:image/..., or leave it out and the format is drawn.")
+            del r["image"]
+        if r.get("verdict") not in (None, "keep", "fix", "watch", "early"):
+            problems.append(f"{where}: the verdict of '{name}' has to be keep, fix, watch or early")
+        if target and r.get("verdict") in ("keep", "fix") and (r.get("conversions") or 0) < 10 and (r.get("spend") or 0) / target < 10:
+            problems.append(f"{where}: '{name}' has {r.get('conversions') or 0} conversions on {money(r.get('spend') or 0)}. Too early to call it? Use 'early'.")
+        if len(str(r.get("line") or "").split()) > 14:
+            problems.append(f"{where}: the line under '{name}' is long. Keep it under 12 words.")
+
+
+def check_assets(where, rows, seen):
+    """Rows of asset reports are never added up. These two catch a row that was counted twice or not merged."""
+    names = set()
+    for r in rows:
+        key = (r.get("name"), r.get("campaign"), r.get("group"))
+        if key in names:
+            problems.append(f"{where}: '{r.get('name')}' is there twice. Add those rows up.")
+        names.add(key)
+        if (r.get("impressions") or 0) > seen * 1.02 + 1:
+            problems.append(f"{where}: '{r.get('name')}' was shown {r['impressions']:,} times, more than the channel's {seen:,}. Counted twice?")
 
 
 def numbers(block):
@@ -166,12 +200,18 @@ for c in data["channels"]:
             ready = bool(block["tabs"])
             for t in block["tabs"]:
                 check_rows(where, t["rows"], block["cols"])
+                if block.get("section") == "ads":
+                    check_assets(f"{where}, {t['name']}", t["rows"], sum(r["now"]["impressions"] for r in mine))
         else:
             ready = bool(block.get("rows"))
             if kind == "pairs" and any(len(r.get("sides", [])) != 2 for r in block.get("rows") or []):
                 sys.exit(f"{where}: every row needs 'sides', two lists of numbers in this order: {', '.join(block['groups'])}")
             if ready and block.get("cols"):
-                check_rows(where, block["rows"], block["cols"])
+                check_rows(where, block["rows"], block["cols"] + block.get("beams", []))
+            if ready and kind == "ads":
+                check_ads(where, block["rows"], data["targets"].get("costPerLead"))
+            if ready and block["id"] == "keywords" and not any(r.get("quality") for r in block["rows"]):
+                block["title"] = "Keywords"
             for k in ("spend", "clicks", "conversions"):
                 part, total = sum(r.get(k) or 0 for r in numbers(block)), sum(r["now"][k] for r in mine)
                 if ready and kind != "weeks" and part > total * 1.02 + 1:
@@ -179,6 +219,8 @@ for c in data["channels"]:
         if ready:
             out.append({k: v for k, v in block.items() if v is not None})
             shown.append(f"{c['name']}: {block['title']}")
+        elif b["id"] in ("groups", "groupassets", "pmax") and not any("performance max" in f"{r.get('type')} {r['name']} {r.get('short')}".lower() for r in mine):
+            continue
         elif b["ask"]:
             absent.append(f"{c['name']}: {b['title']} (needs {b['ask']})")
     if out:

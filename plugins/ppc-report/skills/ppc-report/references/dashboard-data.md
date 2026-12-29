@@ -12,26 +12,26 @@ Plain numbers only: `10350`, not `"$10,350"`. **Never add totals, rates or perce
 |---|---|
 | `label` | `""` for a real client. If the files say they're example, sample or test data, write "Example data, not a client account", so nobody takes the numbers for real ones. |
 | `client` | The client's name. |
-| `period` | `name`, `short`, `start` (YYYY-MM-DD), `days`. Add `mark` (`from`, `to`, `name`) to shade a holiday on the daily chart, or leave it out. |
+| `period` | `name`, `short`, `start` (YYYY-MM-DD), `days`. Add `mark` (`from` and `to`, days of the month such as 26 and 29, and `name`) to shade a holiday on the daily chart, or leave it out. |
 | `before` | The same for the month you compare with, without `mark`. |
 | `sameMonthLastYear` | `name`, `spend`, `leads`, `qualified`, or `null`. |
 | `pulled`, `timeZone` | When the data was taken, and in which time zone. If the accounts have different ones, name each: "New York (Google), UTC (LinkedIn)". |
 | `currency` | `code` and `symbol`. One currency for everything. |
-| `result` | `one` and `many` ("lead", "leads"), and `countedIn` ("Acme's CRM"). For a shop: "sale", "sales", "the shop". |
+| `result` | `one` and `many` ("lead", "leads"), and `countedIn` ("Acme's CRM"): where the client counts them. If you have no count from the client, write "the client's CRM". For a shop: "sale", "sales", "the shop". |
 | `targets` | `leads`, `costPerLead`, `qualified`. For a shop, `leads` is orders and `costPerLead` is cost per order. |
 | `channels` | One per platform: `id`, `name`, `counts` (what it counts as a conversion), `budget`, `crm` and `crmBefore` (`leads`, `qualified`, and `revenue` for a shop: the client's own count). Ids with a logo: `google`, `microsoft`, `meta`, `linkedin`, `reddit`. |
 | `campaigns` | One per campaign: `channel`, `name`, `now` and `before` (`spend`, `impressions`, `clicks`, `conversions`, and `frequency` for Meta), `verdict`, `reason`. Use `null` for a month it didn't run. |
-| `daily` | `now` and `before`, each with one entry per channel id: `spend`, `impressions`, `clicks`, `conversions`, `leads` and `qualified` (the client's count), one number per day of the month. Use `[]` for a list you don't have. Never put platform conversions in `leads`. |
+| `daily` | `now` and `before`, each with one entry per channel id: `spend`, `impressions`, `clicks`, `conversions`, `leads` and `qualified` (the client's count), one number per day of the month, with 0 for a day with no ads. Use `[]` for a list you don't have. Never put platform conversions in `leads`. |
 | `text` | `summary`, `findings` (`title`, `body`), `next` (`what`, `who`, `by`), `ask`, `note`, `season`. |
 
 ## Fill these in too, whenever the files have the data
 
-Each one switches on a part of the dashboard. Without it, that part isn't drawn.
+Each one switches on a part of the dashboard. Without it, that part isn't drawn. Start with the ads: they get their own section on the Google, Meta and LinkedIn pages.
 
 | Field | What goes in | What it adds |
 |---|---|---|
 | `reports` | The rows for each channel's own reports: search terms, devices, ads, age groups and more. [channel-reports.md](channel-reports.md) lists all of them. | Most of each channel's page |
-| `months` | `names`: up to 24 months, oldest first, as "2026-11". Then one entry per channel id with `spend`, `impressions`, `clicks`, `conversions`, `leads`, `qualified` and `budget`: one number per month, `null` for a month with no ads. The last month is the month of the report. | The trend by month, and the last 3 and 12 months |
+| `months` | `names`: up to 24 months, oldest first, as "2026-11". Start with the first month that had ads. Then one entry per channel id with `spend`, `impressions`, `clicks`, `conversions`, `leads`, `qualified` and `budget`: one number per month, `null` for a month with no ads. The last month is the month of the report. | The trend by month, and the last 3 and 12 months |
 | `campaigns[].short` | A name the client can read: "Google non-brand search", not "Search \| Non-brand \| EN". Start with the platform. | Readable tables |
 | `campaigns[].type` | "Search, non-brand", "Search, brand", "Search, competitors", "Performance Max", "Retargeting", "Lead gen" and so on. | Spend by campaign type |
 | `campaigns[].line` | Under 12 words on what happened to it: "The same 107 conversions as October, for $1,200 more." | The line under its name |

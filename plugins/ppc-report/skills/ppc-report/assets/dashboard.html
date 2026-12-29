@@ -1210,6 +1210,177 @@
   "reports": {
     "google": [
       {
+        "id": "ads",
+        "section": "ads",
+        "title": "Search ads",
+        "kind": "ads",
+        "look": "search",
+        "beams": [
+          "conversions",
+          "costPerConversion",
+          "spend"
+        ],
+        "cols": [
+          "impressions",
+          "ctr",
+          "conversionRate"
+        ],
+        "top": 4,
+        "of": [
+          "Search"
+        ],
+        "note": "Google mixes the headlines and descriptions, so this is one way each ad can look.",
+        "rows": [
+          {
+            "name": "Dental Implants in Portland",
+            "campaign": "Google implant search",
+            "strength": "Good",
+            "headlines": [
+              "Dental Implants in Portland",
+              "See Prices Before You Book",
+              "First Visit This Week"
+            ],
+            "descriptions": [
+              "One dentist from the first visit to the last. Pay monthly if you like."
+            ],
+            "address": "northwind.example › implants",
+            "spend": 2210,
+            "impressions": 6300,
+            "clicks": 440,
+            "conversions": 32,
+            "verdict": "keep",
+            "line": "32 of the campaign's 41 conversions."
+          },
+          {
+            "name": "Missing a Tooth?",
+            "campaign": "Google implant search",
+            "strength": "Average",
+            "headlines": [
+              "Missing a Tooth?",
+              "Talk to a Dentist"
+            ],
+            "descriptions": [
+              "We'll tell you what your options are."
+            ],
+            "address": "northwind.example › implants",
+            "spend": 970,
+            "impressions": 3100,
+            "clicks": 170,
+            "conversions": 9,
+            "verdict": "watch",
+            "line": "$108 each. The other ad gets them for $69."
+          },
+          {
+            "name": "Northwind Dental: Official Site",
+            "campaign": "Google brand search",
+            "strength": "Good",
+            "headlines": [
+              "Northwind Dental: Official Site",
+              "Book Online"
+            ],
+            "descriptions": [
+              "Book a visit in two minutes."
+            ],
+            "address": "northwind.example",
+            "spend": 420,
+            "impressions": 2100,
+            "clicks": 520,
+            "conversions": 36,
+            "verdict": "keep",
+            "line": "People who already knew the clinic."
+          }
+        ]
+      },
+      {
+        "id": "lines",
+        "section": "ads",
+        "title": "Headlines and descriptions",
+        "kind": "tabs",
+        "cols": [
+          "impressions",
+          "clicks",
+          "ctr",
+          "conversions",
+          "conversionRate",
+          "campaign"
+        ],
+        "top": 6,
+        "note": "Google counts the same click again for every part of the ad that was showing, so these rows can't be added up. Compare them with each other.",
+        "tabs": [
+          {
+            "name": "Headlines",
+            "rows": [
+              {
+                "name": "Dental Implants in Portland",
+                "campaign": "Google implant search",
+                "impressions": 5900,
+                "clicks": 415,
+                "conversions": 30
+              },
+              {
+                "name": "See Prices Before You Book",
+                "campaign": "Google implant search",
+                "impressions": 3300,
+                "clicks": 262,
+                "conversions": 21
+              },
+              {
+                "name": "Missing a Tooth?",
+                "campaign": "Google implant search",
+                "impressions": 2900,
+                "clicks": 158,
+                "conversions": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "extras",
+        "section": "ads",
+        "title": "Sitelinks, callouts and other assets",
+        "kind": "tabs",
+        "cols": [
+          "impressions",
+          "ownClicks",
+          "adClicks",
+          "conversions"
+        ],
+        "note": "Google counts the same click again for every part of the ad that was showing, so these rows can't be added up. Compare them with each other.",
+        "tabs": [
+          {
+            "name": "Sitelinks",
+            "rows": [
+              {
+                "name": "Prices",
+                "impressions": 4100,
+                "ownClicks": 62,
+                "adClicks": 290,
+                "conversions": 25
+              },
+              {
+                "name": "Meet the dentists",
+                "impressions": 3600,
+                "ownClicks": 21,
+                "adClicks": 251,
+                "conversions": 17
+              }
+            ]
+          },
+          {
+            "name": "Callouts",
+            "rows": [
+              {
+                "name": "Open Saturdays",
+                "impressions": 5200,
+                "adClicks": 398,
+                "conversions": 27
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "types",
         "title": "Spend by campaign type",
         "kind": "types"
@@ -1223,7 +1394,6 @@
         "cols": [
           "conversions"
         ],
-        "note": "One person who asks twice counts twice here.",
         "rows": [
           {
             "name": "Booking form",
@@ -1312,6 +1482,61 @@
       }
     ],
     "meta": [
+      {
+        "id": "ads",
+        "section": "ads",
+        "title": "Ads",
+        "kind": "ads",
+        "look": "sponsored",
+        "beams": [
+          "conversions",
+          "costPerConversion",
+          "spend"
+        ],
+        "cols": [
+          "frequency",
+          "ctr",
+          "cpm",
+          "watched3",
+          "watchedAll"
+        ],
+        "top": 4,
+        "note": "Frequency is how many times each person saw that ad. Clicks are link clicks.",
+        "rows": [
+          {
+            "name": "Before and after",
+            "campaign": "Meta whitening offer",
+            "format": "Image",
+            "frequency": 4.2,
+            "text": "Two visits, no sensitivity gel to sleep in.",
+            "headline": "Whiter teeth by summer",
+            "button": "Book now",
+            "spend": 1080,
+            "impressions": 86000,
+            "clicks": 690,
+            "conversions": 24,
+            "verdict": "fix",
+            "line": "Seen 4.2 times each. Fewer people click it."
+          },
+          {
+            "name": "The dentist explains",
+            "campaign": "Meta whitening offer",
+            "format": "Video",
+            "frequency": 2.1,
+            "views3": 9400,
+            "viewsAll": 1150,
+            "text": "Does whitening hurt? Our dentist answers in 20 seconds.",
+            "headline": "Ask us first",
+            "button": "Learn more",
+            "spend": 420,
+            "impressions": 32000,
+            "clicks": 370,
+            "conversions": 14,
+            "verdict": "keep",
+            "line": "14 of 38 conversions on 28% of the spend."
+          }
+        ]
+      },
       {
         "id": "placements",
         "title": "Placements",
@@ -1694,6 +1919,43 @@ td .ppcd-spark i { background: var(--c); }
 .ppcd-scale i { width: 20px; height: 10px; border-radius: 2px; }
 .ppcd-scale span:first-child { margin-right: 4px; } .ppcd-scale span:last-child { margin-left: 4px; }
 
+/* Ads and assets */
+.ppcd-part { font: 400 22px/1.3 var(--font-newsreader, Newsreader), Newsreader, Georgia, serif; padding: 8px 2px 0; }
+.ppcd-adbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin-bottom: 10px; }
+.ppcd-tally { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; }
+.ppcd-tally > span { display: inline-flex; align-items: center; gap: 5px; }
+.ppcd-ads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.ppcd-ads > li { display: grid; grid-template-columns: minmax(0, 0.78fr) minmax(0, 1fr); gap: 14px; align-items: start; background: #faf8f4; border-radius: 9px; padding: 12px; }
+.ppcd-ad { display: grid; gap: 7px; background: #fff; border-radius: 8px; padding: 11px 12px; font-size: 12.5px; line-height: 1.4; box-shadow: 0 2px 10px rgb(85 67 61 / 0.08); overflow-wrap: anywhere; }
+.ppcd-ad > p { white-space: pre-line; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.ppcd-ad small { font-size: 11px; line-height: 1.3; }
+.ppcd-adhead { display: flex; align-items: center; gap: 7px; }
+.ppcd-adhead > i { width: 22px; height: 22px; border-radius: 50%; background: #6b5148; color: #fff; font-size: 11px; font-weight: 600; line-height: 22px; text-align: center; flex: none; }
+.ppcd-adhead b { display: block; font-size: 12px; line-height: 1.25; }
+.ppcd-adtitle { color: #385db8; font-size: 14.5px; line-height: 1.3; font-weight: 500 !important; }
+.ppcd-pic { position: relative; display: block; margin: 0 -12px; }
+.ppcd-ad > .ppcd-pic:last-child { margin-bottom: -11px; overflow: hidden; border-radius: 0 0 8px 8px; }
+.ppcd-pic img { display: block; width: 100%; max-height: 190px; object-fit: contain; background: #f0ede7; margin: 0; border-radius: 0; }
+.ppcd-nopic { display: grid; place-items: center; align-content: center; gap: 4px; aspect-ratio: 120 / 63; background: #f0ede7; color: var(--ppcd-soft); font-size: 12px; }
+.ppcd-nopic > span { position: relative; width: 40px; height: 40px; --c: var(--ppcd-other); }
+.ppcd-play { position: absolute; inset: 50% auto auto 50%; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; background: rgb(27 28 25 / 0.72); }
+.ppcd-play::before { content: ""; position: absolute; left: 13px; top: 10px; border: solid transparent; border-width: 7px 0 7px 11px; border-left-color: #fff; }
+.ppcd-adfoot { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.ppcd-adfoot > span { flex: none; background: #ece8e2; border-radius: 5px; padding: 3px 8px; font-size: 11.5px; font-weight: 600; }
+.ppcd-adnums { display: grid; gap: 9px; min-width: 0; }
+.ppcd-adtop { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 3px 8px; }
+.ppcd-adtop > b { line-height: 1.35; }
+.ppcd-adtop > small { grid-column: 1 / -1; }
+.ppcd-sort { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.ppcd-sort > span { font-size: 12.5px; color: var(--ppcd-mute); }
+.ppcd-adbeams { display: grid; gap: 5px; }
+.ppcd-adbeams > div { display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: 8px; align-items: center; }
+.ppcd-adbeams dt { font-size: 12px; line-height: 1.25; color: var(--ppcd-soft); }
+.ppcd-adfacts { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.ppcd-adfacts dt { font-size: 11.5px; color: var(--ppcd-mute); }
+.ppcd-adfacts dd { font-weight: 600; font-size: 13px; font-variant-numeric: tabular-nums; }
+.ppcd-adnums > p { font-size: 13px; color: var(--ppcd-soft); }
+
 /* Budget and notes */
 .ppcd-dayline label > span, .ppcd-controls span { display: block; font-size: 13px; color: var(--ppcd-soft); }
 .ppcd-dayline label > span { font-size: 15px; font-weight: 600; color: var(--ppcd-ink); }
@@ -1718,7 +1980,7 @@ td .ppcd-spark i { background: var(--c); }
 
 @container (max-width: 1000px) {
   .ppcd-tile .ppcd-spark { position: relative; display: block; right: auto; top: auto; width: calc(100% - 6px); max-width: none; height: 22px; margin: 6px 0 5px; }
-  .ppcd-wide-left { grid-template-columns: minmax(0, 1fr); }
+  .ppcd-wide-left, .ppcd-ads { grid-template-columns: minmax(0, 1fr); }
   .ppcd-versus td { min-width: 92px; }
 }
 @container (max-width: 760px) {
@@ -1728,6 +1990,7 @@ td .ppcd-spark i { background: var(--c); }
 }
 @container (max-width: 560px) {
   .ppcd-title { font-size: 24px; }
+  .ppcd-ads > li { grid-template-columns: minmax(0, 1fr); padding: 10px; }
   .ppcd-card { padding: 13px; }
   .ppcd-tiles { gap: 8px; }
   .ppcd-tile { padding: 11px 12px; }
@@ -1758,13 +2021,15 @@ td .ppcd-spark i { background: var(--c); }
 @media (max-width: 640px) { .ppcd { padding: 14px 10px; } }
 @media print {
   .ppcd { background: #fff; padding: 0; zoom: 0.82; }
-  .ppcd-bar, .ppcd-segment, .ppcd-search, .ppcd-more, .ppcd-dayline input { display: none !important; }
+  .ppcd-bar, .ppcd-segment, .ppcd-sort, .ppcd-search, .ppcd-more, .ppcd-dayline input { display: none !important; }
   .ppcd-panel[hidden] { display: grid !important; }
   .ppcd-panel { margin-top: 16px; break-before: page; }
   .ppcd-bar + .ppcd-panel { break-before: auto; margin-top: 8px; }
   .ppcd-print { display: block; font: 400 20px/1.3 Newsreader, Georgia, serif; break-after: avoid; }
   .ppcd-chead .ppcd-name { display: none; }
   .ppcd-card { break-inside: avoid; padding: 10px 0; }
+  .ppcd-card:has(> .ppcd-ads) { break-inside: auto; }
+  .ppcd-ads > li { break-inside: avoid; }
   .ppcd-scroll { overflow: visible; }
   .ppcd table { font-size: 11px; }
   .ppcd tr > :first-child { position: static; }
@@ -1858,6 +2123,10 @@ function derive(r) {
     sentRate: div(r.sent, r.opens),
     reach: r.reach ?? (r.frequency ? Math.round(r.impressions / r.frequency) : null),
     seen: div(r.impressions, r.reach),
+    engagementRate: div(r.engagements, r.impressions),
+    watched3: div(r.views3, r.impressions),
+    watchedAll: div(r.viewsAll, r.impressions),
+    openRate: div(r.messagesOpened, r.messagesSent),
   };
 }
 
@@ -1894,6 +2163,13 @@ function metricsOf(data) {
     opens: ["Opened", num, "none"],
     sent: ["Sent", num, "up"],
     sentRate: ["Opened forms that were sent", (r) => pct(r, 0), "up"],
+    engagementRate: ["Engagement rate", rate, "up"],
+    watched3: ["Watched 3 seconds", rate, "up"],
+    watchedAll: ["Watched to the end", rate, "up"],
+    messagesSent: ["Messages sent", num, "none"],
+    openRate: ["Messages opened", (r) => pct(r, 0), "up"],
+    ownClicks: ["Clicks on it", num, "up"],
+    adClicks: ["Clicks on the\u00a0rest of\u00a0the\u00a0ad", num, "none"],
     quality: ["Quality Score", num, "up"],
     impressionShare: ["Impression share", whole, "none"],
     overlap: ["Shown when you were", whole, "none"],
@@ -1902,8 +2178,10 @@ function metricsOf(data) {
     outranking: ["You ranked higher, or they didn't show", whole, "none"],
   };
 }
-const TEXTS = { campaign: "Campaign", status: "Status", match: "Match type", strength: "Ad strength", format: "Format", expectedCtr: "Expected click-through rate", adRelevance: "Ad relevance", landingPage: "Landing page" };
+const TEXTS = { campaign: "Campaign", group: "Asset group", status: "Status", match: "Match type", strength: "Ad strength", format: "Format", expectedCtr: "Expected click-through rate", adRelevance: "Ad relevance", landingPage: "Landing page" };
 const TONES = { Added: "good", Excluded: "", "Not added": "watch", Excellent: "good", Good: "good", Average: "", Poor: "bad", "Above average": "good", "Below average": "bad" };
+/** For one ad, the question is what to replace. */
+const AD_VERDICTS = { keep: ["✓", "Keep"], fix: ["!", "Replace"], watch: ["◔", "Watch"], early: ["…", "Too early"] };
 const VERDICTS = { keep: ["✓", "Keep"], fix: ["!", "Fix"], watch: ["◔", "Watch"], early: ["…", "Too early"] };
 
 // --- The period and what it's compared with: one choice for the whole page ---
@@ -1978,7 +2256,8 @@ function change(now, before, good, vs = "") {
   if (!before) return `<span class="ppcd-delta${now && good === "up" ? " ppcd-good" : ""}">${now ? "▲ from 0" : "No change"}</span>`;
   const r = now / before - 1;
   const flat = Math.abs(r) < 0.0005;
-  const tone = Math.abs(r) < 0.005 || good === "none" ? "" : r > 0 === (good === "up") ? " ppcd-good" : " ppcd-bad";
+  const few = [now, before].every((v) => Number.isInteger(v) && v < 10); // 3 leads or 5 is luck, so no green or red
+  const tone = Math.abs(r) < 0.005 || good === "none" || few ? "" : r > 0 === (good === "up") ? " ppcd-good" : " ppcd-bad";
   const word = flat ? "No change" : `${r > 0 ? "▲" : "▼"} ${Math.abs(r * 100).toFixed(1)}%`;
   const say = tone === " ppcd-good" ? ", better" : tone === " ppcd-bad" ? ", worse" : "";
   return `<span class="ppcd-delta${tone}">${word}<span class="ppcd-sr">${flat ? "" : r > 0 ? " up" : " down"}${say}</span></span>${vs ? ` <span class="ppcd-vs">${vs}</span>` : ""}`;
@@ -2124,7 +2403,7 @@ function trend(data, st, channel) {
     }));
   const pair = [a, b].filter(Boolean);
   return card("Trend", plot(`${pair.map((k) => M[k][0]).join(" and ")} by ${grain}`, `${pair.map((k, i) => panel(k, i ? "a2" : "a1")).join("")}${ticks(labels, grain === "day" ? 7 : count > 6 && grain === "month" ? 2 : 1)}${hits(count, tips)}`, "ppcd-trend"), {
-    sub: grain === "month" ? `${count} months` : `${esc(data.period.name)}${grain === "week" ? `, whole weeks from the ${skip + 1}${["st", "nd", "rd"][skip] ?? "th"}` : ""}`,
+    sub: grain === "month" ? `${count} months` : `${esc(data.period.name)}${grain === "week" ? `, whole weeks${skip ? `, so the first ${skip === 1 ? "day isn't" : `${skip} days aren't`} here` : ""}` : ""}`,
     side: grains.length > 1 ? segment("grain", "Show by", grains, grain) : "",
     cls: "ppcd-trendcard",
   });
@@ -2189,7 +2468,9 @@ function campaignGrid(data, st, logos, channel) {
     })),
   ];
   const sum = channel === "all" ? null : derive({ ...Object.fromEntries([...RAW, "leads", "qualified"].map((k) => [k, addKnown(rows.map((x) => x.now[k]))])) });
-  return card(channel === "all" ? "Every campaign" : "Campaigns", grid(st, `campaigns-${channel}`, cols, rows, { total: rows.length > 1 && sum ? { total: true, r: {}, now: sum } : null }), {
+  const gone = data.campaigns.filter((r) => !r.now && r.before?.spend && (channel === "all" || r.channel === channel));
+  const past = vsBefore && gone.length ? `<p class="ppcd-note">Ran in ${esc(data.before.short)} and not in ${esc(data.period.short)}: ${gone.map((r) => `${esc(r.short ?? r.name)} (${moneyOf(data)(r.before.spend)})`).join(", ")}.</p>` : "";
+  return card(channel === "all" ? "Every campaign" : "Campaigns", grid(st, `campaigns-${channel}`, cols, rows, { total: rows.length > 1 && sum ? { total: true, r: {}, now: sum } : null }) + past, {
     sub: vsBefore ? `Change vs ${esc(data.before.short)}` : "",
     side: only(data, st),
   });
@@ -2444,12 +2725,12 @@ ${counts(data, st, logos)}`;
 function reportCols(data, id, keys, rows, barKey, dim, blank = "") {
   const M = metricsOf(data);
   const max = barKey && Math.max(...rows.map((r) => derive(r)[barKey] ?? 0));
-  const empty = (k) => (TEXTS[k] || k === "quality") && rows.every((r) => r[k] == null);
+  const empty = (k) => (TEXTS[k] || ["quality", "ownClicks", "adClicks"].includes(k)) && rows.every((r) => r[k] == null);
   return [
     { id: "name", label: esc(dim), value: (r) => r.name, html: (r) => esc(r.name) },
     ...keys.filter((k) => !empty(k)).map((k) =>
       TEXTS[k]
-        ? { id: k, label: TEXTS[k], text: true, value: (r) => r[k], html: (r) => (r[k] == null ? "" : k in { campaign: 1, match: 1, format: 1 } ? esc(r[k]) : tag(r[k], TONES[r[k]])) }
+        ? { id: k, label: TEXTS[k], text: true, value: (r) => r[k], html: (r) => (r[k] == null ? "" : k in { campaign: 1, group: 1, match: 1, format: 1 } ? esc(r[k]) : tag(r[k], TONES[r[k]])) }
         : { id: k, label: esc(k === "conversions" ? "Conversions" : M[k][0]), value: (r) => derive(r)[k], html: (r) => { const v = derive(r)[k]; return `${v == null ? (r.total ? "" : k.startsWith("costPer") ? "none" : ["impressions", "clicks", "conversions"].includes(k) ? esc(blank) : "") : k === "quality" ? `<b>${v}</b>/10` : M[k][1](v)}${k === barKey && v != null && !r.total ? `<span ${paint(data, id)}>${bar(v / max)}</span>` : ""}`; } }),
   ];
 }
@@ -2462,14 +2743,55 @@ function cover(data, id, r) {
 }
 const SHADES = [100, 62, 36, 20, 12];
 const shade = (data, id, i) => `color-mix(in srgb, ${colorOf(data, id)} ${SHADES[i] ?? 10}%, #fff)`;
+// --- Ads and assets: the ad itself, drawn from its real text, next to its numbers ---
+const verdictOf = (words, v) => { const [icon, word] = words[v] ?? words.watch; return `<span class="ppcd-verdict ppcd-v-${v in words ? v : "watch"}"><i aria-hidden="true">${icon}</i>${word}</span>`; };
+const SHAPES = {
+  Video: `<path d="M20 15l14 9-14 9z"/>`,
+  Carousel: `<path d="M16 13h16v22H16zM11 17v14M37 17v14"/>`,
+  Document: `<path d="M15 11h12l6 6v20H15zM27 11v6h6M20 24h8M20 30h8"/>`,
+  Image: `<path d="M11 13h26v22H11zM11 31l8-8 6 6 4-4 8 8"/><circle cx="30" cy="19" r="2"/>`,
+};
+/** A picture only when it's inside the file: a platform's picture address stops working after a while. */
+function picture(r) {
+  if (/^data:image\/(png|jpeg|webp|gif|svg\+xml)[;,]/.test(r.image ?? "")) return `<span class="ppcd-pic"><img src="${esc(r.image)}" alt="">${r.format === "Video" ? `<i class="ppcd-play" aria-hidden="true"></i>` : ""}</span>`;
+  const format = r.format ?? "";
+  if (!/image|video|carousel|document/i.test(format)) return "";
+  const shape = SHAPES[Object.keys(SHAPES).find((k) => format.includes(k))] ?? SHAPES.Image;
+  return `<span class="ppcd-pic ppcd-nopic"><span aria-hidden="true"><svg viewBox="0 0 48 48">${shape}</svg></span>${esc(format)}</span>`;
+}
+function preview(data, r, look) {
+  const who = r.from ?? data.client;
+  const head = (under) => `<span class="ppcd-adhead"><i aria-hidden="true">${esc(who[0])}</i><span><b>${esc(who)}</b>${under ? `<small>${esc(under)}</small>` : ""}</span></span>`;
+  if (look === "search") return `<div class="ppcd-ad ppcd-ad-search"><small>Sponsored</small>${head(r.address)}<b class="ppcd-adtitle">${esc((r.headlines ?? [r.name]).slice(0, 3).join(" | "))}</b>${r.descriptions?.length ? `<p>${esc(r.descriptions.slice(0, 2).join(" "))}</p>` : ""}</div>`;
+  const foot = r.headline || r.button ? `<span class="ppcd-adfoot"><b>${esc(r.headline)}</b>${r.button ? `<span>${esc(r.button)}</span>` : ""}</span>` : "";
+  return `<div class="ppcd-ad">${head(look === "promoted" ? "Promoted" : "Sponsored")}${r.text ? `<p>${esc(r.text)}</p>` : foot ? "" : `<small>The ad's text isn't available</small>`}${picture(r)}${foot}</div>`;
+}
 const KINDS = {
+  ads: (data, st, id, r) => {
+    const M = metricsOf(data);
+    const on = `${id}-${r.id}`;
+    const name = (k) => (k === "conversions" ? "Conversions" : M[k][0]);
+    const all = r.rows.map((x) => ({ x, d: derive(x) }));
+    const beams = r.beams.filter((k) => all.some((a) => a.d[k] != null));
+    const sorts = [...beams, "ctr"].filter((k) => all.some((a) => a.d[k] != null));
+    const by = sorts.includes(st.tab?.[on]) ? st.tab[on] : sorts[0];
+    const up = M[by][2] === "down" ? 1 : -1;
+    const rows = [...all].sort((a, b) => (a.d[by] == null) - (b.d[by] == null) || up * (a.d[by] - b.d[by]));
+    const most = Object.fromEntries(beams.map((k) => [k, Math.max(...all.map((a) => a.d[k] ?? 0))]));
+    const open = st.all || st.open?.[on]; // a printed page has no button to show the rest
+    const tally = Object.keys(AD_VERDICTS).map((v) => [v, all.filter((a) => a.x.verdict === v).length]).filter(([, n]) => n);
+    const line = (a, k) => `<div><dt>${esc(name(k))}</dt><dd class="ppcd-beam" ${paint(data, id)}><i class="${k === "conversions" ? "" : "ppcd-pale"}" style="width:calc((100% - 62px) * ${(div(a.d[k], most[k]) ?? 0).toFixed(3)})"></i><b>${a.d[k] == null ? "none" : M[k][1](a.d[k])}</b></dd></div>`;
+    return `<div class="ppcd-adbar"><div class="ppcd-sort"><span>Sort by</span>${segment(`tab.${on}`, "Sort the ads by", sorts.map((k) => [k, name(k)]), by)}</div>${tally.length ? `<div class="ppcd-tally">${tally.map(([v, n]) => `<span><b>${n}</b> ${verdictOf(AD_VERDICTS, v)}</span>`).join("")}</div>` : ""}</div><ul class="ppcd-ads">${rows
+      .map((a, n) => `<li${r.top && n >= r.top ? ` data-more${open ? "" : " hidden"}` : ""}>${preview(data, a.x, r.look)}<div class="ppcd-adnums"><div class="ppcd-adtop"><b>${esc(a.x.name)}</b>${a.x.verdict ? verdictOf(AD_VERDICTS, a.x.verdict) : ""}<small>${esc([a.x.campaign, a.x.format].filter(Boolean).join(", "))}</small>${a.x.strength ? `<small>Ad strength ${tag(a.x.strength, TONES[a.x.strength])}</small>` : ""}</div><dl class="ppcd-adbeams">${beams.map((k) => line(a, k)).join("")}</dl><dl class="ppcd-adfacts">${r.cols.filter((k) => a.d[k] != null).map((k) => `<div><dt>${esc(name(k))}</dt><dd>${M[k][1](a.d[k])}</dd></div>`).join("")}</dl>${a.x.line ? `<p>${esc(a.x.line)}</p>` : ""}</div></li>`)
+      .join("")}</ul>${r.top && rows.length > r.top ? `<button type="button" class="ppcd-more" id="ppcd-open-${on}" data-open="${on}">${open ? "Show fewer" : `Show all ${rows.length}`}</button>` : ""}`;
+  },
   table: (data, st, id, r) => grid(st, `${id}-${r.id}`, reportCols(data, id, r.cols, r.rows, r.bar ?? (r.cols.includes("spend") ? "spend" : null), r.dim), r.rows, { top: r.top, search: r.search, total: r.total && { name: "Total", total: true, ...r.total } }),
   bars: (data, st, id, r) => KINDS.table(data, st, id, r),
   tabs: (data, st, id, r) => {
     const names = r.tabs.map((t) => t.name);
     const on = names.includes(st.tab?.[r.id]) ? st.tab[r.id] : names[0];
     const t = r.tabs.find((x) => x.name === on);
-    return `${segment(`tab.${r.id}`, "Split by", names.map((x) => [x, x]), on)}${grid(st, `${id}-${r.id}-${names.indexOf(on)}`, reportCols(data, id, r.cols, t.rows, r.cols.includes("spend") ? "spend" : "impressions", on, r.blank), t.rows)}`;
+    return `${segment(`tab.${r.id}`, "Split by", names.map((x) => [x, x]), on)}${grid(st, `${id}-${r.id}-${names.indexOf(on)}`, reportCols(data, id, r.cols, t.rows, r.cols.includes("spend") ? "spend" : "impressions", on, r.blank), t.rows, { top: r.top })}`;
   },
   split: (data, st, id, r) => {
     const k = r.cols[0];
@@ -2513,7 +2835,7 @@ const KINDS = {
     const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
     return `${options.length > 1 ? segment(`tab.${r.id}`, "Count", options.map((o) => [o, cap(o)]), k) : ""}<div class="ppcd-scroll" tabindex="0" role="region" aria-label="Hour by day"><div class="ppcd-heat ppcd-plot" data-plot tabindex="0" role="group" aria-label="${cap(k)} by hour and day. Use the left and right arrow keys to read each hour.">${days
       .map((d, i) => `<span>${d}</span>${r[k][i].map((v, h) => `<i ${tip(`${d}, ${hour(h)} to ${hour((h + 1) % 24)}`, [[k, num(v)]])} style="background:${v ? `color-mix(in srgb, ${colorOf(data, id)} ${Math.round(12 + (v / max) * 88)}%, #fff)` : "var(--ppcd-track)"}"></i>`).join("")}<b>${times[i] ? (add(r[k][i]) / times[i]).toFixed(1) : ""}</b>`)
-      .join("")}<span></span>${Array.from({ length: 24 }, (_, h) => `<em>${h % 3 ? "" : hour(h)}</em>`).join("")}<b>A day</b><div class="ppcd-tip" role="status" hidden></div></div></div><div class="ppcd-scale"><span>0</span>${[0, 0.25, 0.5, 0.75, 1].map((f) => `<i style="background:${f ? `color-mix(in srgb, ${colorOf(data, id)} ${Math.round(12 + f * 88)}%, #fff)` : "var(--ppcd-track)"}"></i>`).join("")}<span>${num(max)} ${k} in that hour, all month</span></div>`;
+      .join("")}<span></span>${Array.from({ length: 24 }, (_, h) => `<em>${h % 3 ? "" : hour(h)}</em>`).join("")}<b>A day</b><div class="ppcd-tip" role="status" hidden></div></div></div><div class="ppcd-scale"><span>0</span>${[0, 0.25, 0.5, 0.75, 1].map((f) => `<i style="background:${f ? `color-mix(in srgb, ${colorOf(data, id)} ${Math.round(12 + f * 88)}%, #fff)` : "var(--ppcd-track)"}"></i>`).join("")}<span>${num(max)} ${max === 1 ? k.slice(0, -1) : k} in that hour, all month</span></div>`;
   },
   weeks: (data, st, id, r) => {
     const M = metricsOf(data);
@@ -2536,10 +2858,11 @@ const KINDS = {
   },
   steps: (data, st, id, r) => `<ul class="ppcd-counts ppcd-pairs">${r.rows.map((x, i) => `<li ${paint(data, id)}><span>${esc(x.name)}</span><span><span class="ppcd-beam"><i style="width:${(x.value / r.rows[0].value) * 100}%"></i><b>${num(x.value)}${i ? ` <small>${pct(x.value / r.rows[0].value, 1)}</small>` : ""}</b></span></span></li>`).join("")}</ul>`,
 };
-function reportsOf(data, st, id) {
+function reportsOf(data, st, id, section) {
   // An older report has no list of reports, but its search campaigns can still have impression share.
   const list = data.reports?.[id] ?? (data.campaigns.some((c) => c.channel === id && c.now && c.searchShare) ? [{ id: "share", title: "Search impression share", kind: "share", note: "Lost to budget: the money ran out. Lost to rank: bids, ads and pages weren't strong enough." }] : []);
   const blocks = list
+    .filter((r) => r.section === section)
     .map((r) => {
       if ((r.rows && !r.rows.length) || (r.tabs && !r.tabs.length) || !KINDS[r.kind]) return null;
       const body = KINDS[r.kind](data, st, id, r);
@@ -2558,9 +2881,11 @@ function reportsOf(data, st, id) {
   return out;
 }
 function channelView(data, st, logos, ch) {
+  const ads = reportsOf(data, st, ch.id, "ads");
   return `<div class="ppcd-chead" ${paint(data, ch.id)}>${named(ch, logos)}<span class="ppcd-sub">Counts ${esc(ch.counts)}</span></div>
 ${tiles(data, st, ch.id)}
 ${trend(data, st, ch.id)}
+${ads ? `<h3 class="ppcd-part">Ads and assets</h3>${ads}` : ""}
 ${campaignGrid(data, st, logos, ch.id)}
 ${reportsOf(data, st, ch.id)}`;
 }

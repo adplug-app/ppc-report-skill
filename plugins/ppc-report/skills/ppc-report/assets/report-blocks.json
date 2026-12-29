@@ -1,10 +1,58 @@
 {
  "google": [
   {
+   "id": "ads",
+   "section": "ads",
+   "title": "Search ads",
+   "kind": "ads",
+   "look": "search",
+   "beams": [ "conversions", "costPerConversion", "spend" ],
+   "cols": [ "impressions", "ctr", "conversionRate" ],
+   "top": 4,
+   "of": [ "Search" ],
+   "note": "Google mixes the headlines and descriptions, so this is one way each ad can look.",
+   "ask": "the ads report, with ad strength" },
+  {
+   "id": "lines",
+   "section": "ads",
+   "title": "Headlines and descriptions",
+   "kind": "tabs",
+   "cols": [ "impressions", "clicks", "ctr", "conversions", "conversionRate", "campaign" ],
+   "top": 6,
+   "note": "Google counts the same click again for every part of the ad that was showing, so these rows can't be added up. Compare them with each other.",
+   "ask": "headlines and descriptions from the ad assets report" },
+  {
+   "id": "extras",
+   "section": "ads",
+   "title": "Sitelinks, callouts and other assets",
+   "kind": "tabs",
+   "cols": [ "impressions", "ownClicks", "adClicks", "conversions" ],
+   "note": "Google counts the same click again for every part of the ad that was showing, so these rows can't be added up. Compare them with each other.",
+   "ask": "the assets report: sitelinks, callouts, snippets, calls and images" },
+  {
+   "id": "groups",
+   "section": "ads",
+   "half": true,
+   "title": "Performance Max: asset groups",
+   "kind": "table",
+   "dim": "Asset group",
+   "cols": [ "strength", "spend", "conversions", "costPerConversion" ],
+   "of": [ "Performance Max" ],
+   "ask": "Performance Max asset groups" },
+  {
+   "id": "groupassets",
+   "section": "ads",
+   "half": true,
+   "title": "Performance Max: assets",
+   "kind": "tabs",
+   "cols": [ "impressions", "clicks", "conversions" ],
+   "note": "These can't be added up either.",
+   "ask": "the assets inside each Performance Max asset group" },
+  {
    "id": "types",
    "title": "Spend by campaign type",
    "kind": "types",
-   "ask": "a type for each campaign" },
+   "ask": "at least two types of campaign" },
   {
    "id": "actions",
    "title": "What Google counted as a conversion",
@@ -12,7 +60,6 @@
    "half": true,
    "dim": "Conversion",
    "cols": [ "conversions" ],
-   "note": "One person who asks twice counts twice here.",
    "ask": "conversions by conversion action" },
   {
    "id": "pmax",
@@ -66,15 +113,6 @@
    "dim": "Device",
    "cols": [ "spend", "clicks", "conversions", "costPerConversion" ],
    "ask": "campaigns by device" },
-  {
-   "id": "ads",
-   "title": "Search ads",
-   "kind": "table",
-   "dim": "Ad",
-   "cols": [ "campaign", "strength", "impressions", "clicks", "ctr", "spend", "conversions", "costPerConversion" ],
-   "of": [ "Search" ],
-   "note": "Ad strength is Google's view of the ad's text, not of its results.",
-   "ask": "ads with ad strength" },
   {
    "id": "hours",
    "title": "Hour by day",
@@ -142,18 +180,35 @@
    "kind": "table",
    "dim": "Keyword",
    "cols": [ "match", "quality", "clicks", "cpc", "spend", "conversions", "costPerConversion" ],
-   "ask": "keywords with Quality Score" }
- ],
- "meta": [
+   "ask": "keywords with Quality Score" },
   {
    "id": "ads",
    "title": "Ads",
    "kind": "table",
    "dim": "Ad",
-   "cols": [ "format", "impressions", "frequency", "ctr", "spend", "conversions", "costPerConversion" ],
-   "of": [ "" ],
+   "cols": [ "campaign", "impressions", "clicks", "ctr", "spend", "conversions", "costPerConversion" ],
+   "ask": "the ads report" }
+ ],
+ "meta": [
+  {
+   "id": "ads",
+   "section": "ads",
+   "title": "Ads",
+   "kind": "ads",
+   "look": "sponsored",
+   "beams": [ "conversions", "costPerConversion", "spend" ],
+   "cols": [ "frequency", "ctr", "cpm", "watched3", "watchedAll" ],
+   "top": 4,
    "note": "Frequency is how many times each person saw that ad. Clicks are link clicks.",
-   "ask": "ads with frequency" },
+   "ask": "the ads report, with frequency, primary text, headline and button" },
+  {
+   "id": "parts",
+   "section": "ads",
+   "title": "By part of the ad",
+   "kind": "tabs",
+   "cols": [ "impressions", "ctr", "spend", "conversions", "costPerConversion" ],
+   "note": "Meta gives this only for ads that mix several pictures or texts.",
+   "ask": "the ads report split by picture or video, text, headline and call to action" },
   {
    "id": "tired",
    "title": "How often people see the ads each week, and how many click",
@@ -195,9 +250,21 @@
  ],
  "linkedin": [
   {
+   "id": "ads",
+   "section": "ads",
+   "title": "Ads",
+   "kind": "ads",
+   "look": "promoted",
+   "beams": [ "conversions", "costPerConversion", "spend" ],
+   "cols": [ "impressions", "ctr", "engagementRate", "sentRate", "watchedAll", "messagesSent", "openRate" ],
+   "top": 4,
+   "note": "Engagement is every click, like, comment, share and follow. Clicks are all clicks on the ad.",
+   "ask": "the ad performance report" },
+  {
    "id": "who",
    "title": "Who saw the ads",
    "kind": "tabs",
+   "top": 10,
    "blank": "under 3",
    "cols": [ "impressions", "clicks", "ctr", "spend", "conversions" ],
    "note": "LinkedIn's estimates. It hides counts under 3, and one person can be in several groups, so the rows don't add up to the totals.",
@@ -261,6 +328,13 @@
    "half": true,
    "dim": "System",
    "cols": [ "spend", "clicks", "ctr", "cpc" ],
-   "ask": "a breakdown by operating system" }
+   "ask": "a breakdown by operating system" },
+  {
+   "id": "ads",
+   "title": "Ads",
+   "kind": "table",
+   "dim": "Ad",
+   "cols": [ "campaign", "impressions", "clicks", "ctr", "spend", "conversions" ],
+   "ask": "the ads report" }
  ]
 }

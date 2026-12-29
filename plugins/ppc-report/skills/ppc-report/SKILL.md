@@ -1,6 +1,6 @@
 ---
 name: ppc-report
-description: "Build a monthly PPC client report from live ad accounts (through AdPlug) or from ad platform exports: a filled-in dashboard the client can click through in a browser, with a page for each channel, and one page of text with findings, next steps and one ask. Works with Google Ads, Microsoft Ads, Meta Ads, LinkedIn Ads, Reddit Ads and any other platform that exports to CSV or Excel. Use it whenever someone wants a PPC report, a client report, a monthly or weekly ads report, a paid ads dashboard, a report from CSV exports, or asks why leads, sales or cost per lead moved last month, even if they never say 'report'. Leads and online shops."
+description: "Build a monthly PPC client report from live ad accounts (through AdPlug) or from ad platform exports: a filled-in dashboard the client can click through in a browser, with a page for each channel with its ads, headlines and sitelinks, and one page of text with findings, next steps and one ask. Works with Google Ads, Microsoft Ads, Meta Ads, LinkedIn Ads, Reddit Ads and any other platform that exports to CSV or Excel. Use it whenever someone wants a PPC report, a client report, a monthly or weekly ads report, a paid ads dashboard, an ad performance or ad creative report, a report from CSV exports, or asks why leads, sales or cost per lead moved last month, even if they never say 'report'. Leads and online shops."
 ---
 
 # PPC report
@@ -53,8 +53,9 @@ Read [references/ppc-rules.md](references/ppc-rules.md) before you write a findi
 
 1. Read [references/dashboard-data.md](references/dashboard-data.md) and [references/channel-reports.md](references/channel-reports.md). Write a short script that turns the files, or the saved AdPlug replies, into `report.json`.
 2. Run `python3 scripts/build_dashboard.py report.json client-report.html`. It fills in `assets/dashboard.html`, prints every total and rate it worked out, and lists the channel reports on the page, the ones left out and any problems.
-3. Look at "Left out". If you have that data, add it. If you don't, tell the user what would add it.
-4. Fix each problem and run it again. Write the text from the numbers it prints, not from memory.
+3. Check that the Google, Meta and LinkedIn pages have their ads, drawn from the real words, so the client can see which ones work and which to replace.
+4. Look at "Left out". If you have that data, add it. If you don't, tell the user what would add it.
+5. Fix each problem and run it again. Write the text from the numbers it prints, not from memory.
 
 Leave the dashboard's design as it is, so it looks the same every month. If something doesn't fit, put it in the note under that report, or in `notes.missing`.
 

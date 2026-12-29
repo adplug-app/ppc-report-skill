@@ -47,6 +47,17 @@ Cost per conversion is cost per click divided by conversion rate, when both use 
 - **No cause without evidence.** Change history, a date that matches, a rate that moved. Otherwise write "Cause not known yet" and say what you'll check and by when.
 - **"After" isn't "because of".** If a change and a result only share a date, say just that.
 
+**The same goes for one ad.** Divide its spend by the target cost per lead before you call it a winner or a loser.
+
+- Fewer than 10 conversions, on money that should have brought fewer than 10: `early`, whatever the percentages say. That includes an ad with no clicks.
+- Money for 10 or more, and less than half of them: `fix`. That's enough to replace it.
+- More than half, but over the target cost: `watch`.
+- Compare ads inside one campaign only. A brand ad always beats a non-brand one.
+- "Poor" ad strength isn't a reason on its own. It's Google's opinion of the text, not a result.
+- An ad that's tired is replaced with a new one for the same people. Say what the new one should try, from the ads that work.
+
+**Headlines, descriptions and sitelinks are only compared with each other.** One click counts for every part of the ad that was showing, so never add the rows and never give one headline credit for a lead. Look for a clear gap between two that were both shown a lot. A sitelink has two kinds of clicks: on the sitelink itself, and on the rest of the ad while it was there. Keep them apart.
+
 ## 5. Comparing months
 
 - Compare with the month before and with the same month last year. One of the two is often misleading.

@@ -21,7 +21,26 @@ Every channel gets its own page in the dashboard. Put the rows in `report.json` 
 - `campaign` is the campaign's `short` name, the same as in `campaigns`.
 - Use `null` for a value the platform hides, and `0` only when it really was zero.
 - To add a note under a report, write `{"rows": [...], "note": "One sentence."}` instead of the list. Only for something the client needs to know to read it.
-- Keep the 25 or so rows that spent the most in a long table. Take them as they are: never scale the rows up to match the total.
+- Keep the 25 or so rows that spent the most in a long table, or were shown the most if there's no spend. Take them as they are: never scale the rows up to match the total.
+
+## Ads and assets
+
+This is the section right after the trend on the Google, Meta and LinkedIn pages. It shows which ads, and which parts of them, brought the results, and which ones to replace. **It's near the top of the page, so always fill in `ads` for these three.** The other reports in it depend on what the account has.
+
+Each row in `ads` draws the ad next to its numbers:
+
+```json
+{"name": "Before and after", "campaign": "Meta whitening offer", "format": "Image", "text": "Two visits, no gel to sleep in.", "headline": "Whiter teeth by summer", "button": "Book now",
+ "spend": 1080, "impressions": 86000, "clicks": 690, "conversions": 24, "frequency": 4.2, "verdict": "fix", "line": "Seen 4.2 times each. Fewer people click it."}
+```
+
+- **The ad's own words, exactly.** Google: `headlines` (the 3 shown most), `descriptions` (2) and `address` ("acme.com › courses"). Meta and LinkedIn: `text`, `headline`, `button` and `format` ("Image", "Video", "Carousel", "Document"). Leave out a part you don't have. Never write one yourself.
+- `from` is the page or person the ad runs as, when it isn't the client.
+- `image` is optional: the picture itself, small (about 400 pixels wide), as `data:image/jpeg;base64,...`. Never a web address: Meta's and LinkedIn's picture addresses stop working after a while. Without it, the dashboard draws the format.
+- `verdict` is `keep`, `fix` (the client sees "Replace"), `watch` or `early`, and `line` says why, under 12 words with a number in it. Section 4 of [ppc-rules.md](ppc-rules.md) says when there's enough to judge. Leave both out if you can't tell.
+- Take the ads that spent the most, up to 25.
+
+**Rows in `lines`, `extras` and `groupassets` don't add up to the total, and you never add them.** The same click counts again for every headline, description and sitelink that was showing. The page already says so under each table.
 
 ## Google Ads (`google`)
 
@@ -35,7 +54,11 @@ Every channel gets its own page in the dashboard. Put the rows in `report.json` 
 | `keywords` | Keywords and Quality Score | `campaign`, `match`, `quality` (1 to 10), `expectedCtr`, `adRelevance`, `landingPage`, numbers | Keywords, with the Quality Score columns |
 | `scores` | Spend by Quality Score | nothing to add | worked out from `keywords` |
 | `devices` | Devices | numbers | Campaigns, split by device |
-| `ads` | Search ads | `campaign`, `strength`, numbers | Ads, with ad strength |
+| `ads` | Search ads, drawn | see "Ads and assets", with `strength` | Ads, with ad strength |
+| `lines` | Headlines and descriptions | `tabs`: Headlines, Descriptions. Each with `campaign`, `impressions`, `clicks`, `conversions` | Ad assets report |
+| `extras` | Sitelinks, callouts and other assets | `tabs`: Sitelinks, Callouts, Structured snippets, Calls, Images, whichever the account has. Each with `impressions`, `ownClicks` (on the asset itself), `adClicks` (on the rest of the ad while it was showing), `conversions`. Leave out `ownClicks` for callouts and snippets: nobody can click them | Assets report, split by "This asset vs. Other" |
+| `groups` | Performance Max asset groups | `strength`, numbers | Asset groups |
+| `groupassets` | Performance Max assets | `tabs`: Headlines, Descriptions, Images, Videos. Each with `group`, `impressions`, `clicks`, `conversions` | Assets inside the asset groups |
 | `hours` | Hour by day | `clicks` and `conversions`, each 7 lists of 24 numbers, Monday first | Ad schedule: day and hour |
 | `places` | Places | numbers | Locations |
 
@@ -50,12 +73,14 @@ Every channel gets its own page in the dashboard. Put the rows in `report.json` 
 | `profile` | LinkedIn profile data | `tabs`: Industry, Job function, Company. Each with `impressions`, `clicks`, `conversions` | Professional demographics report |
 | `terms` | Search terms | `campaign`, numbers | Search terms report |
 | `keywords` | Keywords and Quality Score | `campaign`, `match`, `quality`, numbers | Keyword report |
+| `ads` | Ads, in a plain table | `campaign`, numbers | Ads |
 
 ## Meta Ads (`meta`)
 
 | Id | What it shows | Each row | Where it comes from |
 |---|---|---|---|
-| `ads` | Ads | `campaign`, `format`, `frequency`, numbers | Ads |
+| `ads` | Ads, drawn | see "Ads and assets", with `frequency`. For videos, `views3` (3-second plays) and `viewsAll` (plays to the end) | Ads |
+| `parts` | The same ads by picture or video, primary text, headline and button | `tabs`: Picture or video, Primary text, Headline, Button. Each with numbers | Ads, with a breakdown by each of them. Meta gives it only for ads that mix several |
 | `tired` | How often people see one campaign's ads each week, and how many click | `name` (the day the week starts, "6 Oct"), `frequency`, `impressions`, `clicks`. Oldest first, 8 weeks if you have them | One campaign by week. Pick the one whose frequency rose the most |
 | `placements` | Placements | numbers | Breakdown by placement |
 | `people` | Age and gender | `sides`: two lists of numbers, women first, then men | Breakdown by age and gender |
@@ -66,6 +91,7 @@ Every channel gets its own page in the dashboard. Put the rows in `report.json` 
 
 | Id | What it shows | Each row | Where it comes from |
 |---|---|---|---|
+| `ads` | Ads, drawn | see "Ads and assets", with `engagements`. If the ad has them: `opens` and `sent` (lead form), `viewsAll` (videos), `messagesSent` and `messagesOpened` (message ads) | Ad performance report |
 | `who` | Who saw the ads | `tabs`: Job function, Seniority, Company size, Industry, whichever you have. Each with numbers | Demographics report. LinkedIn hides small groups, and one person can be in several, so the rows can add up to less or more than the total |
 | `formats` | Ad formats | numbers | Ads, by format |
 | `forms` | Lead forms | `campaign`, `opens`, `sent` | Lead form opens and leads |
@@ -79,6 +105,7 @@ Every channel gets its own page in the dashboard. Put the rows in `report.json` 
 | `keywords` | Keywords | numbers | Breakdown by keyword |
 | `placement` | Feed and conversation pages | numbers | Breakdown by placement |
 | `devices` | Devices, by operating system | numbers | Breakdown by operating system |
+| `ads` | Ads, in a plain table | `campaign`, numbers | Ads |
 
 ## Another platform
 

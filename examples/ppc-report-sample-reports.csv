@@ -1,340 +1,400 @@
-Channel,Report,Split,Row,Campaign,Spend,Impressions,Clicks,Conversions,Status,Match type,Quality Score,Expected click-through rate,Ad relevance,Landing page,Ad strength,Format,Frequency,People reached,Forms opened,Forms sent,Views,Impression share %,Overlap %,Position above %,Top of page %,Outranking share %,Note
-Google Ads,What Google counted as a conversion,,Quote form,,,,,128,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,What Google counted as a conversion,,Calls from ads,,,,,62,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,What Google counted as a conversion,,Calls from the website,,,,,48,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Where Performance Max spent its money,,Searches with Acme's name,,538,4563,429,14,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Where Performance Max spent its money,,Other searches,,2061,21902,755,20,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Where Performance Max spent its money,,"YouTube, Display and the rest",,1881,122535,1056,6,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,workplace safety training,Search | Non-brand | Health and safety training,1139,2595,156,14,Added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,acme safety training,Search | Brand,1085,2900,564,57,Added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,fabrikam safety,Search | Competitor names,1000,3071,115,3,Added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,osha 30 training online,Search | Non-brand | Health and safety training,983,1950,127,13,Added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,safety training for employees,Search | Non-brand | Health and safety training,725,1887,104,10,Added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,forklift certification near me,Search | Non-brand | Health and safety training,621,1647,99,3,Not added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,fabrikam safety login,Search | Competitor names,470,1481,61,0,Not added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,free safety training videos,Search | Non-brand | Health and safety training,466,1863,84,0,Not added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,first aid training for companies,Search | Non-brand | Health and safety training,414,1089,60,7,Added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,safety training companies,Search | Non-brand | Health and safety training,393,938,47,6,Not added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,acme safety,Search | Brand,393,1097,194,18,Added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,contoso training reviews,Search | Competitor names,353,1122,42,1,Added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,osha 10 card replacement,Search | Non-brand | Health and safety training,269,835,46,0,Not added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,construction safety course,Search | Non-brand | Health and safety training,248,617,34,3,Added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,safety officer jobs,Search | Non-brand | Health and safety training,186,898,36,0,Excluded,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search terms,,acme safety login,Search | Brand,112,390,62,1,Not added,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,workplace safety training,Search | Non-brand | Health and safety training,2484,6521,358,27,,Phrase,5,Average,Above average,Below average,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,osha 30 training,Search | Non-brand | Health and safety training,2174,4859,291,24,,Exact,8,Above average,Above average,Average,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,fabrikam safety,Search | Competitor names,1823,5704,217,4,,Exact,1,Below average,Below average,Below average,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,safety training for employees,Search | Non-brand | Health and safety training,1760,5290,264,20,,Phrase,4,Average,Average,Below average,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,safety training courses,Search | Non-brand | Health and safety training,1552,5485,219,11,,Broad,2,Below average,Average,Below average,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,acme safety training,Search | Brand,1328,3523,664,62,,Exact,10,Above average,Above average,Above average,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,contoso training,Search | Competitor names,1117,3496,133,3,,Exact,3,Below average,Below average,Average,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,first aid training for companies,Search | Non-brand | Health and safety training,931,2678,147,14,,Exact,8,Above average,Above average,Average,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,construction safety training,Search | Non-brand | Health and safety training,828,2705,135,9,,Phrase,7,Average,Above average,Average,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,health and safety course,Search | Non-brand | Health and safety training,621,2462,86,2,,Broad,1,Below average,Below average,Below average,,,,,,,,,,,,,Example data
-Google Ads,Keywords and Quality Score,,acme safety,Search | Brand,542,1677,271,22,,Phrase,8,Above average,Above average,Average,,,,,,,,,,,,,Example data
-Google Ads,Devices,,Computers,,11391,72332,2598,152,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Devices,,Phones,,7463,95778,2166,82,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Devices,,Tablets,,589,9504,177,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Devices,,TV screens,,197,15786,84,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Search ads,,OSHA Training for Your Team,Search | Non-brand | Health and safety training,4761,11684,670,57,,,,,,,Good,,,,,,,,,,,,Example data
-Google Ads,Search ads,,Workplace Safety Courses,Search | Non-brand | Health and safety training,3519,10766,510,35,,,,,,,Average,,,,,,,,,,,,Example data
-Google Ads,Search ads,,"Safety Training, Quote Today",Search | Non-brand | Health and safety training,2070,7550,320,15,,,,,,,Poor,,,,,,,,,,,,Example data
-Google Ads,Search ads,,Compare Safety Trainers,Search | Competitor names,2058,6133,245,6,,,,,,,Average,,,,,,,,,,,,Example data
-Google Ads,Search ads,,Acme Safety Training: Official Site,Search | Brand,1870,5200,935,84,,,,,,,Excellent,,,,,,,,,,,,Example data
-Google Ads,Search ads,,Switch to Acme in a Week,Search | Competitor names,882,3067,105,1,,,,,,,Average,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,00:00,,,,7,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,01:00,,,,5,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,02:00,,,,4,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,03:00,,,,3,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,04:00,,,,4,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,05:00,,,,11,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,06:00,,,,24,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,07:00,,,,35,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,08:00,,,,66,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,09:00,,,,80,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,10:00,,,,87,5,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,11:00,,,,89,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,12:00,,,,80,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,13:00,,,,77,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,14:00,,,,100,5,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,15:00,,,,70,5,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,16:00,,,,59,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,17:00,,,,44,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,18:00,,,,38,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,19:00,,,,39,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,20:00,,,,26,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,21:00,,,,29,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,22:00,,,,17,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Mon,23:00,,,,11,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,00:00,,,,6,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,01:00,,,,5,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,02:00,,,,3,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,03:00,,,,3,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,04:00,,,,4,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,05:00,,,,10,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,06:00,,,,16,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,07:00,,,,38,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,08:00,,,,58,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,09:00,,,,77,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,10:00,,,,63,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,11:00,,,,75,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,12:00,,,,64,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,13:00,,,,59,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,14:00,,,,57,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,15:00,,,,66,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,16:00,,,,56,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,17:00,,,,40,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,18:00,,,,26,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,19:00,,,,29,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,20:00,,,,21,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,21:00,,,,20,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,22:00,,,,18,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Tue,23:00,,,,9,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,00:00,,,,7,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,01:00,,,,4,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,02:00,,,,3,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,03:00,,,,3,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,04:00,,,,3,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,05:00,,,,11,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,06:00,,,,21,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,07:00,,,,30,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,08:00,,,,51,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,09:00,,,,67,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,10:00,,,,75,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,11:00,,,,79,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,12:00,,,,47,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,13:00,,,,57,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,14:00,,,,80,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,15:00,,,,52,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,16:00,,,,56,4,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,17:00,,,,42,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,18:00,,,,28,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,19:00,,,,31,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,20:00,,,,21,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,21:00,,,,19,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,22:00,,,,15,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Wed,23:00,,,,11,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,00:00,,,,6,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,01:00,,,,4,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,02:00,,,,3,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,03:00,,,,2,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,04:00,,,,3,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,05:00,,,,8,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,06:00,,,,15,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,07:00,,,,26,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,08:00,,,,46,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,09:00,,,,74,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,10:00,,,,61,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,11:00,,,,56,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,12:00,,,,55,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,13:00,,,,53,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,14:00,,,,55,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,15:00,,,,61,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,16:00,,,,55,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,17:00,,,,30,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,18:00,,,,23,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,19:00,,,,26,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,20:00,,,,18,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,21:00,,,,19,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,22:00,,,,12,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Thu,23:00,,,,10,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,00:00,,,,6,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,01:00,,,,3,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,02:00,,,,2,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,03:00,,,,2,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,04:00,,,,3,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,05:00,,,,7,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,06:00,,,,16,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,07:00,,,,27,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,08:00,,,,40,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,09:00,,,,48,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,10:00,,,,56,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,11:00,,,,57,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,12:00,,,,50,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,13:00,,,,54,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,14:00,,,,55,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,15:00,,,,53,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,16:00,,,,45,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,17:00,,,,27,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,18:00,,,,21,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,19:00,,,,23,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,20:00,,,,16,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,21:00,,,,16,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,22:00,,,,11,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Fri,23:00,,,,9,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,00:00,,,,11,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,01:00,,,,12,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,02:00,,,,8,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,03:00,,,,11,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,04:00,,,,9,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,05:00,,,,10,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,06:00,,,,16,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,07:00,,,,15,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,08:00,,,,25,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,09:00,,,,27,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,10:00,,,,31,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,11:00,,,,29,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,12:00,,,,27,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,13:00,,,,25,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,14:00,,,,28,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,15:00,,,,25,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,16:00,,,,26,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,17:00,,,,20,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,18:00,,,,15,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,19:00,,,,14,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,20:00,,,,13,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,21:00,,,,15,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,22:00,,,,15,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sat,23:00,,,,11,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,00:00,,,,12,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,01:00,,,,12,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,02:00,,,,13,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,03:00,,,,14,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,04:00,,,,13,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,05:00,,,,13,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,06:00,,,,19,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,07:00,,,,22,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,08:00,,,,34,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,09:00,,,,38,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,10:00,,,,45,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,11:00,,,,37,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,12:00,,,,31,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,13:00,,,,30,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,14:00,,,,42,3,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,15:00,,,,30,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,16:00,,,,30,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,17:00,,,,27,2,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,18:00,,,,25,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,19:00,,,,18,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,20:00,,,,22,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,21:00,,,,18,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,22:00,,,,15,1,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Hour by day,Sun,23:00,,,,18,0,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Places,,Texas,,2880,8046,528,42,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Places,,California,,2577,7108,422,25,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Places,,Florida,,1819,5553,347,25,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Places,,Ohio,,1213,3520,242,22,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Places,,Georgia,,1061,3280,205,15,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Places,,Pennsylvania,,910,2720,170,12,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Places,,North Carolina,,758,2368,148,11,,,,,,,,,,,,,,,,,,,Example data
-Google Ads,Places,,Other states,,3942,11805,723,46,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Share of voice against rivals,,Acme,,,,,,,,,,,,,,,,,,,53,,,71,,Example data
-Microsoft Ads,Share of voice against rivals,,fabrikamsafety.example,,,,,,,,,,,,,,,,,,,47,58,44,76,41,Example data
-Microsoft Ads,Share of voice against rivals,,contosotraining.example,,,,,,,,,,,,,,,,,,,31,39,28,62,47,Example data
-Microsoft Ads,Share of voice against rivals,,northwindcourses.example,,,,,,,,,,,,,,,,,,,26,33,21,55,49,Example data
-Microsoft Ads,Microsoft's own sites and search partners,,Bing and Microsoft sites,,2873,9340,632,51,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Microsoft's own sites and search partners,,Search partners,,547,6060,164,6,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Devices,,Computers,,2702,10471,604,49,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Devices,,Phones,,616,4221,166,7,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Devices,,Tablets,,102,708,26,1,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Industry,Construction,,,2192,128,12,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Industry,Manufacturing,,,2130,119,10,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Industry,Transport and logistics,,,1457,74,5,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Industry,Healthcare,,,1430,69,4,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Industry,Retail,,,1181,54,2,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Industry,Education,,,1158,50,2,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Job function,Operations,,,2681,148,14,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Job function,Human resources,,,2148,124,12,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Job function,Engineering,,,1762,84,4,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Job function,Administrative,,,1574,79,4,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,LinkedIn profile data,Job function,Education,,,1383,59,1,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Search terms,,workplace safety training,Search | Non-brand | Health and safety training,541,2050,107,9,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Search terms,,osha 30 online,Search | Non-brand | Health and safety training,445,1486,84,8,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Search terms,,safety training for employees,Search | Non-brand | Health and safety training,350,1442,69,5,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Search terms,,acme safety training,Search | Brand,178,611,119,11,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Search terms,,osha 10 answers,Search | Non-brand | Health and safety training,159,1022,40,0,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Search terms,,forklift training,Search | Non-brand | Health and safety training,159,759,33,1,,,,,,,,,,,,,,,,,,,Example data
-Microsoft Ads,Keywords and Quality Score,,workplace safety training,Search | Non-brand | Health and safety training,1209,5298,242,18,,Phrase,7,Above average,Average,Average,,,,,,,,,,,,,Example data
-Microsoft Ads,Keywords and Quality Score,,osha 30 training,Search | Non-brand | Health and safety training,1081,4118,206,16,,Exact,8,Above average,Above average,Average,,,,,,,,,,,,,Example data
-Microsoft Ads,Keywords and Quality Score,,safety training courses,Search | Non-brand | Health and safety training,890,5084,188,9,,Broad,4,Average,Average,Below average,,,,,,,,,,,,,Example data
-Microsoft Ads,Keywords and Quality Score,,acme safety training,Search | Brand,240,900,160,14,,Exact,8,Above average,Above average,Average,,,,,,,,,,,,,Example data
-Meta Ads,Ads,,Checklist: the 10 things inspectors look for,Leads | Safety checklist | Small businesses,2583,69871,625,28,,,,,,,,Image,3.1,,,,,,,,,,Example data
-Meta Ads,Ads,,Checklist: site manager on video,Leads | Safety checklist | Small businesses,1701,45506,431,21,,,,,,,,Video,2.4,,,,,,,,,,Example data
-Meta Ads,Ads,,Checklist: before and after,Leads | Safety checklist | Small businesses,1197,29251,354,20,,,,,,,,Carousel,1.9,,,,,,,,,,Example data
-Meta Ads,Ads,,Get a quote in one day,Retargeting | Website visitors | 30 days,1178,29527,366,22,,,,,,,,Image,3.4,,,,,,,,,,Example data
-Meta Ads,Ads,,Checklist: free download,Leads | Safety checklist | Small businesses,819,18372,290,21,,,,,,,,Image,1.6,,,,,,,,,,Example data
-Meta Ads,Ads,,"Course tour, 30 seconds",Retargeting | Website visitors | 30 days,722,19973,224,9,,,,,,,,Video,2.8,,,,,,,,,,Example data
-Meta Ads,Safety checklist ads by week,,6 Oct,,,38597,555,,,,,,,,,,1.28,,,,,,,,,,Example data
-Meta Ads,Safety checklist ads by week,,13 Oct,,,38155,532,,,,,,,,,,1.3,,,,,,,,,,Example data
-Meta Ads,Safety checklist ads by week,,20 Oct,,,35686,483,,,,,,,,,,1.33,,,,,,,,,,Example data
-Meta Ads,Safety checklist ads by week,,27 Oct,,,37657,490,,,,,,,,,,1.37,,,,,,,,,,Example data
-Meta Ads,Safety checklist ads by week,,3 Nov,,,39276,462,,,,,,,,,,1.46,,,,,,,,,,Example data
-Meta Ads,Safety checklist ads by week,,10 Nov,,,39486,424,,,,,,,,,,1.58,,,,,,,,,,Example data
-Meta Ads,Safety checklist ads by week,,17 Nov,,,39248,381,,,,,,,,,,1.71,,,,,,,,,,Example data
-Meta Ads,Safety checklist ads by week,,24 Nov,,,34117,298,,,,,,,,,,1.82,,,,,,,,,,Example data
-Meta Ads,Placements,,Facebook Feed,,3116,57694,774,51,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Placements,,Instagram Feed,,1722,38164,448,27,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Placements,,Instagram Reels,,1148,41623,349,15,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Placements,,Instagram Stories,,902,28834,274,13,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Placements,,Facebook Reels,,738,28265,237,9,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Placements,,Facebook Marketplace,,410,11728,118,5,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Placements,,Audience Network,,164,6192,90,1,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Women,18 to 24,,189,5520,67,1,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Men,18 to 24,,221,6432,75,2,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Women,25 to 34,,641,17434,202,9,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Men,25 to 34,,753,20481,228,10,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Women,35 to 44,,1018,26099,288,19,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Men,35 to 44,,1196,30748,326,19,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Women,45 to 54,,981,24016,265,18,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Men,45 to 54,,1151,28109,298,18,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Women,55 to 64,,641,16503,173,10,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Men,55 to 64,,753,19361,195,10,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Women,65 and over,,302,8156,81,2,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,Age and gender,Men,65 and over,,354,9641,92,3,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,What Meta counted as a conversion,,"A click, within 7 days",,,,,86,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,What Meta counted as a conversion,,"A view, within 1 day",,,,,35,,,,,,,,,,,,,,,,,,,Example data
-Meta Ads,How far people watched the video ads,,Shown,,,,,,,,,,,,,,,,,,65479,,,,,,Example data
-Meta Ads,How far people watched the video ads,,3 seconds,,,,,,,,,,,,,,,,,,17286,,,,,,Example data
-Meta Ads,How far people watched the video ads,,25%,,,,,,,,,,,,,,,,,,7727,,,,,,Example data
-Meta Ads,How far people watched the video ads,,50%,,,,,,,,,,,,,,,,,,4387,,,,,,Example data
-Meta Ads,How far people watched the video ads,,75%,,,,,,,,,,,,,,,,,,2816,,,,,,Example data
-Meta Ads,How far people watched the video ads,,The whole video,,,,,,,,,,,,,,,,,,1899,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Job function,Human resources,,5721,90415,416,26,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Job function,Operations,,3640,58248,268,13,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Job function,Business development,,416,7321,32,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Job function,Administrative,,312,5720,25,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Job function,Engineering,,208,3622,15,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Job function,Education,,104,1932,8,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Seniority,Director,,9354,149498,685,39,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Seniority,Manager,,532,8522,41,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Seniority,Senior,,319,5743,25,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Seniority,Owner,,213,3676,16,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Seniority,VP,,106,1698,7,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Seniority,CXO,,106,1797,7,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Company size,51 to 200 employees,,3891,60574,292,19,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Company size,201 to 500 employees,,3575,56197,258,16,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Company size,11 to 50 employees,,1262,21346,98,3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Company size,"501 to 1,000 employees",,1052,17910,74,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Company size,"1,001 to 5,000 employees",,736,13069,51,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Industry,Construction,,2593,39016,190,14,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Industry,Manufacturing,,2400,37086,172,12,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Industry,Transportation and logistics,,1632,25874,120,6,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Industry,Hospitals and health care,,1344,22469,99,4,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Industry,Retail,,864,15812,66,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Who saw the ads,Industry,Education,,768,14135,59,under 3,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Ad formats,,Single image,,5944,99571,428,21,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Ad formats,,Document,,3543,50832,276,20,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Ad formats,,Video,,1943,33397,136,4,,,,,,,,,,,,,,,,,,,Example data
-LinkedIn Ads,Lead forms: opened and sent,,Book a safety review,Lead gen | HR directors | 50 to 500 staff,,,,,,,,,,,,,,,212,33,,,,,,,Example data
-LinkedIn Ads,Lead forms: opened and sent,,Plan training for your sites,Lead gen | Operations directors,,,,,,,,,,,,,,,118,12,,,,,,,Example data
-LinkedIn Ads,Lead forms: opened and sent,,Download the safety guide,Lead gen | Safety guide,,,,,,,,,,,,,,,47,0,,,,,,,Example data
-LinkedIn Ads,People reached,,Lead gen | HR directors | 50 to 500 staff,,,97800,,,,,,,,,,,,19600,,,,,,,,,Example data
-LinkedIn Ads,People reached,,Lead gen | Operations directors,,,64300,,,,,,,,,,,,14300,,,,,,,,,Example data
-LinkedIn Ads,People reached,,Lead gen | Safety guide,,,21700,,,,,,,,,,,,7200,,,,,,,,,Example data
-LinkedIn Ads,People reached,,All campaigns,,,183800,,,,,,,,,,,,37400,,,,,,,,,Example data
-Reddit Ads,Communities,,r/smallbusiness,,428,67673,355,3,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Communities,,r/Construction,,277,40942,225,2,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Communities,,r/humanresources,,202,32026,160,1,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Communities,,r/Entrepreneur,,189,37808,170,1,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Communities,,r/restaurateur,,101,18541,88,0,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Communities,,"Other, or not reported",,63,13010,52,0,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Keywords,,osha inspection,,189,26573,122,1,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Keywords,,safety training,,151,25298,101,1,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Keywords,,workplace injury,,114,21987,79,0,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Keywords,,safety compliance,,86,16142,58,0,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Feed and conversation pages,,Feed,,1278,215273,955,6,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,Feed and conversation pages,,Conversation pages,,522,84727,455,3,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,"Devices, by operating system",,iOS,,792,125075,587,4,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,"Devices, by operating system",,Android,,594,113715,507,2,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,"Devices, by operating system",,Windows,,270,40290,208,2,,,,,,,,,,,,,,,,,,,Example data
-Reddit Ads,"Devices, by operating system",,macOS,,144,20920,108,1,,,,,,,,,,,,,,,,,,,Example data
+Channel,Report,Split,Row,Campaign,Spend,Impressions,Clicks,Conversions,Status,Match type,Quality Score,Expected click-through rate,Ad relevance,Landing page,Ad strength,Asset group,Clicks on it,Clicks on the rest of the ad,Engagements,3-second views,Watched to the end,Headlines,Descriptions,Primary text,Headline,Button,Format,Frequency,People reached,Forms opened,Forms sent,Views,Impression share %,Overlap %,Position above %,Top of page %,Outranking share %,Note
+Google Ads,Search ads,,OSHA Training for Your Team,Search | Non-brand | Health and safety training,4761,11684,670,57,,,,,,,Good,,,,,,,OSHA Training for Your Team | Quote in One Working Day | Trainers Who Come to You,"OSHA 10 and OSHA 30 for teams of 5 to 500, at your site or online. | One price for the whole team.",,,,,,,,,,,,,,,Example data
+Google Ads,Search ads,,Workplace Safety Courses,Search | Non-brand | Health and safety training,3519,10766,510,35,,,,,,,Average,,,,,,,Workplace Safety Courses | On Site or Online | Courses for Every Shift,"Fire, first aid, forklift and manual handling. See dates and prices.",,,,,,,,,,,,,,,Example data
+Google Ads,Search ads,,"Safety Training, Quote Today",Search | Non-brand | Health and safety training,2070,7550,320,15,,,,,,,Poor,,,,,,,"Safety Training, Quote Today | Safety Training Company | Call Us Today",Safety training for companies. Contact us for more information.,,,,,,,,,,,,,,,Example data
+Google Ads,Search ads,,Compare Safety Trainers,Search | Competitor names,2058,6133,245,6,,,,,,,Average,,,,,,,Compare Safety Trainers | See Prices Side by Side | Switch in One Week,"What each course costs, how long it takes and who teaches it.",,,,,,,,,,,,,,,Example data
+Google Ads,Search ads,,Acme Safety: Official Site,Search | Brand,1870,5200,935,84,,,,,,,Excellent,,,,,,,Acme Safety: Official Site | Book Your Next Course | Quote in One Working Day,Safety training for US companies. Book a course or ask for a quote.,,,,,,,,,,,,,,,Example data
+Google Ads,Search ads,,Switch to Acme in a Week,Search | Competitor names,882,3067,105,1,,,,,,,Average,,,,,,,Switch to Acme in a Week | We Move Your Records | Keep Your Training Dates,We move your training records and keep the dates you've booked.,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,OSHA Training for Your Team,Search | Non-brand | Health and safety training,,10048,593,51,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,Workplace Safety Courses,Search | Non-brand | Health and safety training,,8720,421,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,Quote in One Working Day,Search | Non-brand | Health and safety training,,6426,435,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,"Safety Training, Quote Today",Search | Non-brand | Health and safety training,,5889,250,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,Compare Safety Trainers,Search | Competitor names,,5090,203,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,On Site or Online,Search | Non-brand | Health and safety training,,5060,235,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,Trainers Who Come to You,Search | Non-brand | Health and safety training,,4790,258,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,Acme Safety: Official Site,Search | Brand,,4680,850,76,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,Safety Training Company,Search | Non-brand | Health and safety training,,4530,173,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,See Prices Side by Side,Search | Competitor names,,3189,153,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,Courses for Every Shift,Search | Non-brand | Health and safety training,,2369,90,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Headlines,Book Your Next Course,Search | Brand,,2288,391,35,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Descriptions,"OSHA 10 and OSHA 30 for teams of 5 to 500, at your site or online.",Search | Non-brand | Health and safety training,,10282,601,53,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Descriptions,"Fire, first aid, forklift and manual handling. See dates and prices.",Search | Non-brand | Health and safety training,,9797,464,32,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Descriptions,Safety training for companies. Contact us for more information.,Search | Non-brand | Health and safety training,,7022,298,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Descriptions,"What each course costs, how long it takes and who teaches it.",Search | Competitor names,,5520,221,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Descriptions,One price for the whole team.,Search | Non-brand | Health and safety training,,5375,327,29,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Headlines and descriptions,Descriptions,Safety training for US companies. Book a course or ask for a quote.,Search | Brand,,4888,879,79,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Sitelinks,Get a quote,,,20424,,113,,,,,,,,,208,1176,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Sitelinks,OSHA 30 for your team,,,18204,,91,,,,,,,,,136,1097,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Sitelinks,Course dates,,,16428,,72,,,,,,,,,100,1013,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Sitelinks,Prices,,,14652,,71,,,,,,,,,129,864,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Sitelinks,About us,,,9324,,36,,,,,,,,,13,619,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Callouts,Quote in one working day,,,27528,,130,,,,,,,,,,1865,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Callouts,Trainers in every state,,,24420,,111,,,,,,,,,,1654,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Callouts,Courses in Spanish,,,13764,,59,,,,,,,,,,932,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Structured snippets,"Courses: OSHA 10, OSHA 30, Forklift, First aid",,,16872,,78,,,,,,,,,,1143,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Calls,Phone number,,,12876,,63,,,,,,,,,70,802,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Images,Trainer with a team on site,,,7992,,37,,,,,,,,,27,514,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,"Sitelinks, callouts and other assets",Images,Classroom,,,3996,,16,,,,,,,,,8,263,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: asset groups,,Construction companies,,2598,82748,1299,28,,,,,,,Good,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: asset groups,,Offices and warehouses,,1882,66252,941,12,,,,,,,Average,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: assets,Headlines,Safety Training for Crews,,,34754,600,14,,,,,,,,Construction companies,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: assets,Headlines,Quote in One Working Day,,,29789,538,12,,,,,,,,Construction companies,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: assets,Headlines,Workplace Safety Courses,,,29151,414,5,,,,,,,,Offices and warehouses,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: assets,Headlines,Train Your Whole Team,,,19213,232,3,,,,,,,,Offices and warehouses,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: assets,Descriptions,"OSHA 10 and OSHA 30, taught on your site.",,,32272,532,12,,,,,,,,Construction companies,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: assets,Descriptions,"Fire, first aid and forklift courses for your staff.",,,27163,386,5,,,,,,,,Offices and warehouses,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: assets,Images,Trainer with a crew,,,38892,672,14,,,,,,,,Construction companies,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: assets,Images,Classroom,,,25176,340,4,,,,,,,,Offices and warehouses,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: assets,Images,Hard hats on a wall,,,18205,229,4,,,,,,,,Construction companies,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Performance Max: assets,Videos,"Course tour, 30 seconds",,,17226,122,1,,,,,,,,Offices and warehouses,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,What Google counted as a conversion,,Quote form,,,,,128,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,What Google counted as a conversion,,Calls from ads,,,,,62,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,What Google counted as a conversion,,Calls from the website,,,,,48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Where Performance Max spent its money,,Searches with Acme's name,,538,4563,429,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Where Performance Max spent its money,,Other searches,,2061,21902,755,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Where Performance Max spent its money,,"YouTube, Display and the rest",,1881,122535,1056,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,workplace safety training,Search | Non-brand | Health and safety training,1139,2595,156,14,Added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,acme safety training,Search | Brand,1085,2900,564,57,Added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,fabrikam safety,Search | Competitor names,1000,3071,115,3,Added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,osha 30 training online,Search | Non-brand | Health and safety training,983,1950,127,13,Added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,safety training for employees,Search | Non-brand | Health and safety training,725,1887,104,10,Added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,forklift certification near me,Search | Non-brand | Health and safety training,621,1647,99,3,Not added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,fabrikam safety login,Search | Competitor names,470,1481,61,0,Not added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,free safety training videos,Search | Non-brand | Health and safety training,466,1863,84,0,Not added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,first aid training for companies,Search | Non-brand | Health and safety training,414,1089,60,7,Added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,safety training companies,Search | Non-brand | Health and safety training,393,938,47,6,Not added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,acme safety,Search | Brand,393,1097,194,18,Added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,contoso training reviews,Search | Competitor names,353,1122,42,1,Added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,osha 10 card replacement,Search | Non-brand | Health and safety training,269,835,46,0,Not added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,construction safety course,Search | Non-brand | Health and safety training,248,617,34,3,Added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,safety officer jobs,Search | Non-brand | Health and safety training,186,898,36,0,Excluded,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Search terms,,acme safety login,Search | Brand,112,390,62,1,Not added,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,workplace safety training,Search | Non-brand | Health and safety training,2484,6521,358,27,,Phrase,5,Average,Above average,Below average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,osha 30 training,Search | Non-brand | Health and safety training,2174,4859,291,24,,Exact,8,Above average,Above average,Average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,fabrikam safety,Search | Competitor names,1823,5704,217,4,,Exact,1,Below average,Below average,Below average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,safety training for employees,Search | Non-brand | Health and safety training,1760,5290,264,20,,Phrase,4,Average,Average,Below average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,safety training courses,Search | Non-brand | Health and safety training,1552,5485,219,11,,Broad,2,Below average,Average,Below average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,acme safety training,Search | Brand,1328,3523,664,62,,Exact,10,Above average,Above average,Above average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,contoso training,Search | Competitor names,1117,3496,133,3,,Exact,3,Below average,Below average,Average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,first aid training for companies,Search | Non-brand | Health and safety training,931,2678,147,14,,Exact,8,Above average,Above average,Average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,construction safety training,Search | Non-brand | Health and safety training,828,2705,135,9,,Phrase,7,Average,Above average,Average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,health and safety course,Search | Non-brand | Health and safety training,621,2462,86,2,,Broad,1,Below average,Below average,Below average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Keywords and Quality Score,,acme safety,Search | Brand,542,1677,271,22,,Phrase,8,Above average,Above average,Average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Devices,,Computers,,11391,72332,2598,152,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Devices,,Phones,,7463,95778,2166,82,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Devices,,Tablets,,589,9504,177,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Devices,,TV screens,,197,15786,84,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,00:00,,,,7,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,01:00,,,,5,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,02:00,,,,4,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,03:00,,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,04:00,,,,4,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,05:00,,,,11,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,06:00,,,,24,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,07:00,,,,35,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,08:00,,,,66,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,09:00,,,,80,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,10:00,,,,87,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,11:00,,,,89,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,12:00,,,,80,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,13:00,,,,77,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,14:00,,,,100,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,15:00,,,,70,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,16:00,,,,59,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,17:00,,,,44,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,18:00,,,,38,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,19:00,,,,39,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,20:00,,,,26,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,21:00,,,,29,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,22:00,,,,17,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Mon,23:00,,,,11,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,00:00,,,,6,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,01:00,,,,5,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,02:00,,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,03:00,,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,04:00,,,,4,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,05:00,,,,10,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,06:00,,,,16,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,07:00,,,,38,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,08:00,,,,58,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,09:00,,,,77,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,10:00,,,,63,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,11:00,,,,75,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,12:00,,,,64,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,13:00,,,,59,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,14:00,,,,57,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,15:00,,,,66,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,16:00,,,,56,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,17:00,,,,40,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,18:00,,,,26,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,19:00,,,,29,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,20:00,,,,21,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,21:00,,,,20,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,22:00,,,,18,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Tue,23:00,,,,9,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,00:00,,,,7,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,01:00,,,,4,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,02:00,,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,03:00,,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,04:00,,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,05:00,,,,11,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,06:00,,,,21,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,07:00,,,,30,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,08:00,,,,51,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,09:00,,,,67,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,10:00,,,,75,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,11:00,,,,79,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,12:00,,,,47,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,13:00,,,,57,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,14:00,,,,80,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,15:00,,,,52,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,16:00,,,,56,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,17:00,,,,42,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,18:00,,,,28,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,19:00,,,,31,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,20:00,,,,21,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,21:00,,,,19,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,22:00,,,,15,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Wed,23:00,,,,11,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,00:00,,,,6,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,01:00,,,,4,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,02:00,,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,03:00,,,,2,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,04:00,,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,05:00,,,,8,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,06:00,,,,15,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,07:00,,,,26,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,08:00,,,,46,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,09:00,,,,74,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,10:00,,,,61,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,11:00,,,,56,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,12:00,,,,55,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,13:00,,,,53,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,14:00,,,,55,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,15:00,,,,61,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,16:00,,,,55,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,17:00,,,,30,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,18:00,,,,23,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,19:00,,,,26,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,20:00,,,,18,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,21:00,,,,19,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,22:00,,,,12,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Thu,23:00,,,,10,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,00:00,,,,6,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,01:00,,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,02:00,,,,2,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,03:00,,,,2,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,04:00,,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,05:00,,,,7,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,06:00,,,,16,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,07:00,,,,27,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,08:00,,,,40,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,09:00,,,,48,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,10:00,,,,56,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,11:00,,,,57,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,12:00,,,,50,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,13:00,,,,54,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,14:00,,,,55,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,15:00,,,,53,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,16:00,,,,45,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,17:00,,,,27,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,18:00,,,,21,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,19:00,,,,23,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,20:00,,,,16,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,21:00,,,,16,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,22:00,,,,11,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Fri,23:00,,,,9,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,00:00,,,,11,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,01:00,,,,12,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,02:00,,,,8,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,03:00,,,,11,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,04:00,,,,9,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,05:00,,,,10,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,06:00,,,,16,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,07:00,,,,15,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,08:00,,,,25,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,09:00,,,,27,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,10:00,,,,31,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,11:00,,,,29,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,12:00,,,,27,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,13:00,,,,25,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,14:00,,,,28,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,15:00,,,,25,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,16:00,,,,26,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,17:00,,,,20,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,18:00,,,,15,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,19:00,,,,14,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,20:00,,,,13,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,21:00,,,,15,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,22:00,,,,15,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sat,23:00,,,,11,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,00:00,,,,12,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,01:00,,,,12,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,02:00,,,,13,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,03:00,,,,14,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,04:00,,,,13,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,05:00,,,,13,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,06:00,,,,19,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,07:00,,,,22,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,08:00,,,,34,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,09:00,,,,38,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,10:00,,,,45,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,11:00,,,,37,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,12:00,,,,31,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,13:00,,,,30,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,14:00,,,,42,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,15:00,,,,30,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,16:00,,,,30,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,17:00,,,,27,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,18:00,,,,25,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,19:00,,,,18,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,20:00,,,,22,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,21:00,,,,18,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,22:00,,,,15,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Hour by day,Sun,23:00,,,,18,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Places,,Texas,,2880,8046,528,42,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Places,,California,,2577,7108,422,25,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Places,,Florida,,1819,5553,347,25,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Places,,Ohio,,1213,3520,242,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Places,,Georgia,,1061,3280,205,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Places,,Pennsylvania,,910,2720,170,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Places,,North Carolina,,758,2368,148,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Google Ads,Places,,Other states,,3942,11805,723,46,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Share of voice against rivals,,Acme,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,53,,,71,,Example data
+Microsoft Ads,Share of voice against rivals,,fabrikamsafety.example,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,47,58,44,76,41,Example data
+Microsoft Ads,Share of voice against rivals,,contosotraining.example,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,31,39,28,62,47,Example data
+Microsoft Ads,Share of voice against rivals,,northwindcourses.example,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,26,33,21,55,49,Example data
+Microsoft Ads,Microsoft's own sites and search partners,,Bing and Microsoft sites,,2873,9340,632,51,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Microsoft's own sites and search partners,,Search partners,,547,6060,164,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Devices,,Computers,,2702,10471,604,49,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Devices,,Phones,,616,4221,166,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Devices,,Tablets,,102,708,26,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Industry,Construction,,,2192,128,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Industry,Manufacturing,,,2130,119,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Industry,Transport and logistics,,,1457,74,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Industry,Healthcare,,,1430,69,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Industry,Retail,,,1181,54,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Industry,Education,,,1158,50,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Job function,Operations,,,2681,148,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Job function,Human resources,,,2148,124,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Job function,Engineering,,,1762,84,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Job function,Administrative,,,1574,79,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,LinkedIn profile data,Job function,Education,,,1383,59,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Search terms,,workplace safety training,Search | Non-brand | Health and safety training,541,2050,107,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Search terms,,osha 30 online,Search | Non-brand | Health and safety training,445,1486,84,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Search terms,,safety training for employees,Search | Non-brand | Health and safety training,350,1442,69,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Search terms,,acme safety training,Search | Brand,178,611,119,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Search terms,,osha 10 answers,Search | Non-brand | Health and safety training,159,1022,40,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Search terms,,forklift training,Search | Non-brand | Health and safety training,159,759,33,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Keywords and Quality Score,,workplace safety training,Search | Non-brand | Health and safety training,1209,5298,242,18,,Phrase,7,Above average,Average,Average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Keywords and Quality Score,,osha 30 training,Search | Non-brand | Health and safety training,1081,4118,206,16,,Exact,8,Above average,Above average,Average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Keywords and Quality Score,,safety training courses,Search | Non-brand | Health and safety training,890,5084,188,9,,Broad,4,Average,Average,Below average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Keywords and Quality Score,,acme safety training,Search | Brand,240,900,160,14,,Exact,8,Above average,Above average,Average,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Ads,,OSHA Training for Your Team,Search | Non-brand | Health and safety training,1940,7830,380,30,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Ads,,Workplace Safety Courses,Search | Non-brand | Health and safety training,1240,6670,256,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Microsoft Ads,Ads,,Acme Safety: Official Site,Search | Brand,240,900,160,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Ads,,Checklist: the 10 things inspectors look for,Leads | Safety checklist | Small businesses,2583,69871,625,28,,,,,,,,,,,,,,,,An inspector can walk in on any Tuesday. These are the 10 things they look at first.,The 10-point safety checklist,Download,Image,3.1,,,,,,,,,,Example data
+Meta Ads,Ads,,Checklist: site manager on video,Leads | Safety checklist | Small businesses,1701,45506,431,21,,,,,,,,,,,,13160,1446,,,""We failed on the fire doors." A site manager on what he checks every Monday now.",What we check every Monday,Learn more,Video,2.4,,,,,,,,,,Example data
+Meta Ads,Ads,,Checklist: before and after,Leads | Safety checklist | Small businesses,1197,29251,354,20,,,,,,,,,,,,,,,,"Same site, two weeks apart. Swipe to see what changed.",Before and after the checklist,Download,Carousel,1.9,,,,,,,,,,Example data
+Meta Ads,Ads,,Get a quote in one day,Retargeting | Website visitors | 30 days,1178,29527,366,22,,,,,,,,,,,,,,,,Still comparing safety trainers? Send us your headcount and get a price tomorrow.,A quote in one working day,Get quote,Image,3.4,,,,,,,,,,Example data
+Meta Ads,Ads,,Checklist: free download,Leads | Safety checklist | Small businesses,819,18372,290,21,,,,,,,,,,,,,,,,"Ten checks, one page, no email course. Print it and walk your site.",Free safety checklist,Download,Image,1.6,,,,,,,,,,Example data
+Meta Ads,Ads,,"Course tour, 30 seconds",Retargeting | Website visitors | 30 days,722,19973,224,9,,,,,,,,,,,,4126,453,,,"What a training day at your site looks like, in 30 seconds.",See a training day,Learn more,Video,2.8,,,,,,,,,,Example data
+Meta Ads,By part of the ad,Picture or video,Checklist and a hard hat,,1498,40551,381,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,By part of the ad,Picture or video,Inspector at the door,,1085,29320,244,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,By part of the ad,Primary text,An inspector can walk in on any Tuesday. These are the 10 things they look at first.,,1627,44048,378,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,By part of the ad,Primary text,Would you pass if the inspector came today?,,956,25823,247,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,By part of the ad,Headline,The 10-point safety checklist,,1834,49636,435,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,By part of the ad,Headline,Would your site pass?,,749,20235,190,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Safety checklist ads by week,,6 Oct,,,38597,555,,,,,,,,,,,,,,,,,,,,,1.28,,,,,,,,,,Example data
+Meta Ads,Safety checklist ads by week,,13 Oct,,,38155,532,,,,,,,,,,,,,,,,,,,,,1.3,,,,,,,,,,Example data
+Meta Ads,Safety checklist ads by week,,20 Oct,,,35686,483,,,,,,,,,,,,,,,,,,,,,1.33,,,,,,,,,,Example data
+Meta Ads,Safety checklist ads by week,,27 Oct,,,37657,490,,,,,,,,,,,,,,,,,,,,,1.37,,,,,,,,,,Example data
+Meta Ads,Safety checklist ads by week,,3 Nov,,,39276,462,,,,,,,,,,,,,,,,,,,,,1.46,,,,,,,,,,Example data
+Meta Ads,Safety checklist ads by week,,10 Nov,,,39486,424,,,,,,,,,,,,,,,,,,,,,1.58,,,,,,,,,,Example data
+Meta Ads,Safety checklist ads by week,,17 Nov,,,39248,381,,,,,,,,,,,,,,,,,,,,,1.71,,,,,,,,,,Example data
+Meta Ads,Safety checklist ads by week,,24 Nov,,,34117,298,,,,,,,,,,,,,,,,,,,,,1.82,,,,,,,,,,Example data
+Meta Ads,Placements,,Facebook Feed,,3116,57694,774,51,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Placements,,Instagram Feed,,1722,38164,448,27,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Placements,,Instagram Reels,,1148,41623,349,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Placements,,Instagram Stories,,902,28834,274,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Placements,,Facebook Reels,,738,28265,237,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Placements,,Facebook Marketplace,,410,11728,118,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Placements,,Audience Network,,164,6192,90,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Women,18 to 24,,189,5520,67,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Men,18 to 24,,221,6432,75,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Women,25 to 34,,641,17434,202,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Men,25 to 34,,753,20481,228,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Women,35 to 44,,1018,26099,288,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Men,35 to 44,,1196,30748,326,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Women,45 to 54,,981,24016,265,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Men,45 to 54,,1151,28109,298,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Women,55 to 64,,641,16503,173,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Men,55 to 64,,753,19361,195,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Women,65 and over,,302,8156,81,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,Age and gender,Men,65 and over,,354,9641,92,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,What Meta counted as a conversion,,"A click, within 7 days",,,,,86,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,What Meta counted as a conversion,,"A view, within 1 day",,,,,35,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Meta Ads,How far people watched the video ads,,Shown,,,,,,,,,,,,,,,,,,,,,,,,,,,,,65479,,,,,,Example data
+Meta Ads,How far people watched the video ads,,3 seconds,,,,,,,,,,,,,,,,,,,,,,,,,,,,,17286,,,,,,Example data
+Meta Ads,How far people watched the video ads,,25%,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7727,,,,,,Example data
+Meta Ads,How far people watched the video ads,,50%,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4387,,,,,,Example data
+Meta Ads,How far people watched the video ads,,75%,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2816,,,,,,Example data
+Meta Ads,How far people watched the video ads,,The whole video,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1899,,,,,,Example data
+LinkedIn Ads,Ads,,Guide: what HR gets asked after an accident,Lead gen | HR directors | 50 to 500 staff,2763,29132,146,20,,,,,,,,,,,391,,,,,"After an accident, HR gets the first call. Here's what you'll be asked, and which training records to have ready.",7 questions after an accident,Download,Document,,,96,20,,,,,,,Example data
+LinkedIn Ads,Ads,,Book a safety review,Lead gen | HR directors | 50 to 500 staff,2302,40514,185,9,,,,,,,,,,,342,,,,,Not sure who on your team needs training this year? We go through it with you in 30 minutes.,Book a safety review,Book now,Single image,,,72,9,,,,,,,Example data
+LinkedIn Ads,Ads,,Training plan for next year,Lead gen | Operations directors,2107,30903,134,8,,,,,,,,,,,208,,,,,"Three sites, three training calendars. We put them on one page.",Plan training for all your sites,Learn more,Single image,,,70,8,,,,,,,Example data
+LinkedIn Ads,Ads,,"A day on site, on video",Lead gen | Operations directors,1943,33397,136,4,,,,,,,,,,,254,,1370,,,We followed a trainer for a day at a warehouse. This is what the crew learned before lunch.,A training day in 45 seconds,Learn more,Video,,,48,4,,,,,,,Example data
+LinkedIn Ads,Ads,,"Your team, trained by March",Lead gen | HR directors | 50 to 500 staff,1535,28154,109,4,,,,,,,,,,,147,,,,,Book in January and your whole team has its certificates by March.,Trained by March,Get quote,Single image,,,44,4,,,,,,,Example data
+LinkedIn Ads,Ads,,The safety guide,Lead gen | Safety guide,780,21700,130,0,,,,,,,,,,,159,,,,,Our 40-page guide to workplace safety.,Download the safety guide,Download,Document,,,47,0,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Job function,Human resources,,5721,90415,416,26,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Job function,Operations,,3640,58248,268,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Job function,Business development,,416,7321,32,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Job function,Administrative,,312,5720,25,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Job function,Engineering,,208,3622,15,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Job function,Education,,104,1932,8,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Seniority,Director,,9354,149498,685,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Seniority,Manager,,532,8522,41,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Seniority,Senior,,319,5743,25,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Seniority,Owner,,213,3676,16,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Seniority,VP,,106,1698,7,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Seniority,CXO,,106,1797,7,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Company size,51 to 200 employees,,3891,60574,292,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Company size,201 to 500 employees,,3575,56197,258,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Company size,11 to 50 employees,,1262,21346,98,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Company size,"501 to 1,000 employees",,1052,17910,74,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Company size,"1,001 to 5,000 employees",,736,13069,51,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Industry,Construction,,2593,39016,190,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Industry,Manufacturing,,2400,37086,172,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Industry,Transportation and logistics,,1632,25874,120,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Industry,Hospitals and health care,,1344,22469,99,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Industry,Retail,,864,15812,66,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Who saw the ads,Industry,Education,,768,14135,59,under 3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Ad formats,,Single image,,5944,99571,428,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Ad formats,,Document,,3543,50832,276,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Ad formats,,Video,,1943,33397,136,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+LinkedIn Ads,Lead forms: opened and sent,,Book a safety review,Lead gen | HR directors | 50 to 500 staff,,,,,,,,,,,,,,,,,,,,,,,,,,212,33,,,,,,,Example data
+LinkedIn Ads,Lead forms: opened and sent,,Plan training for your sites,Lead gen | Operations directors,,,,,,,,,,,,,,,,,,,,,,,,,,118,12,,,,,,,Example data
+LinkedIn Ads,Lead forms: opened and sent,,Download the safety guide,Lead gen | Safety guide,,,,,,,,,,,,,,,,,,,,,,,,,,47,0,,,,,,,Example data
+LinkedIn Ads,People reached,,Lead gen | HR directors | 50 to 500 staff,,,97800,,,,,,,,,,,,,,,,,,,,,,,19600,,,,,,,,,Example data
+LinkedIn Ads,People reached,,Lead gen | Operations directors,,,64300,,,,,,,,,,,,,,,,,,,,,,,14300,,,,,,,,,Example data
+LinkedIn Ads,People reached,,Lead gen | Safety guide,,,21700,,,,,,,,,,,,,,,,,,,,,,,7200,,,,,,,,,Example data
+LinkedIn Ads,People reached,,All campaigns,,,183800,,,,,,,,,,,,,,,,,,,,,,,37400,,,,,,,,,Example data
+Reddit Ads,Communities,,r/smallbusiness,,428,67673,355,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Communities,,r/Construction,,277,40942,225,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Communities,,r/humanresources,,202,32026,160,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Communities,,r/Entrepreneur,,189,37808,170,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Communities,,r/restaurateur,,101,18541,88,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Communities,,"Other, or not reported",,63,13010,52,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Keywords,,osha inspection,,189,26573,122,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Keywords,,safety training,,151,25298,101,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Keywords,,workplace injury,,114,21987,79,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Keywords,,safety compliance,,86,16142,58,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Feed and conversation pages,,Feed,,1278,215273,955,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Feed and conversation pages,,Conversation pages,,522,84727,455,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,"Devices, by operating system",,iOS,,792,125075,587,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,"Devices, by operating system",,Android,,594,113715,507,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,"Devices, by operating system",,Windows,,270,40290,208,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,"Devices, by operating system",,macOS,,144,20920,108,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Ads,,Who does your safety training?,Communities | Small business owners,718,114415,598,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Ads,,Ask a safety trainer anything,Communities | Small business owners,542,95585,452,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
+Reddit Ads,Ads,,What an inspector checks first,Keywords | Safety questions,540,90000,360,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Example data
